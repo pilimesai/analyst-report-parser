@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026-11-28 05:30:33",
+  "updateTime": "2026-11-29 21:26:44",
   "tradeDate": "2026-11-27",
   "totalStocks": 660,
   "totalCallValue": 1383062760,
@@ -29780,7 +29780,7 @@
       "max_single_warrant_wan": 0.7,
       "max_single_warrant_name": "皇昌永豐67購01",
       "max_single_warrant_code": "089838",
-      "max_single_warrant_strike": "57.7500",
+      "max_single_warrant_strike": "56.5900",
       "max_single_warrant_expiry": "2027-07-05",
       "top_warrants": [
         {
@@ -29788,7 +29788,7 @@
           "name": "皇昌永豐67購01",
           "value": 6820,
           "volume": 11000,
-          "strike": "57.7500",
+          "strike": "56.5900",
           "expiry": "2027-07-05"
         }
       ],
