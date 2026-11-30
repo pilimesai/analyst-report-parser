@@ -910,7 +910,28 @@ def parse_report_with_gemini(text, api_key, source_name="未知來源", _rate_pl
                         raw_text = re.sub(r"^```(?:json)?\s*", "", raw_text, flags=re.IGNORECASE)
                         raw_text = re.sub(r"\s*```$", "", raw_text)
                     parsed_res = json.loads(raw_text)
-                    return parsed_res if isinstance(parsed_res, list) else [parsed_res]
+                    items = parsed_res if isinstance(parsed_res, list) else [parsed_res]
+                    try:
+                        _sn_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "stock_names.json")
+                        _sn_map = {}
+                        if os.path.exists(_sn_path):
+                            with open(_sn_path, 'r', encoding='utf-8') as _sn_f:
+                                _sn_map = json.load(_sn_f)
+                        for it in items:
+                            if isinstance(it, dict):
+                                # 1. 統一日期為 YYYY-MM-DD
+                                if it.get('date'):
+                                    d_m = re.search(r'(\d{4})[./\-](\d{1,2})[./\-](\d{1,2})', str(it['date']))
+                                    if d_m:
+                                        it['date'] = f"{d_m.group(1)}-{int(d_m.group(2)):02d}-{int(d_m.group(3)):02d}"
+                                # 2. 校準股票名稱為官方標準簡稱 (例如 2887 台新新光金 -> 2887 台新金)
+                                if it.get('stock'):
+                                    c_m = re.search(r'\b\d{4}\b', str(it['stock']))
+                                    if c_m and c_m.group(0) in _sn_map:
+                                        it['stock'] = f"{c_m.group(0)} {_sn_map[c_m.group(0)]}"
+                    except Exception:
+                        pass
+                    return items
                 except json.JSONDecodeError:
                     st.error("JSON 解析失敗，模型回傳的值可能不符預期。")
                     with st.expander("檢視原始回傳內容"):

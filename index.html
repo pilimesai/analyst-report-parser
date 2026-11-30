@@ -755,6 +755,31 @@
             letter-spacing: -0.2px;
         }
 
+        .stock-cell {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            line-height: 1.25;
+            gap: 2px;
+        }
+
+        .stock-cell .stock-code {
+            color: #38bdf8;
+            font-family: monospace, Outfit, sans-serif;
+            font-weight: 800;
+            font-size: 0.82rem;
+            letter-spacing: 0.4px;
+        }
+
+        .stock-cell .stock-name {
+            color: #f1f5f9;
+            font-weight: 600;
+            font-size: 0.78rem;
+            letter-spacing: -0.2px;
+            white-space: nowrap;
+        }
+
         .rep-col-broker {
             white-space: normal !important;
             word-break: break-word;
@@ -2113,6 +2138,14 @@
                 letter-spacing: -0.3px;
                 padding: 0.3rem 0.1rem !important;
                 white-space: nowrap !important;
+            }
+
+            .stock-cell .stock-code {
+                font-size: 0.76rem !important;
+            }
+
+            .stock-cell .stock-name {
+                font-size: 0.72rem !important;
             }
 
             .rep-col-broker {
@@ -4956,6 +4989,51 @@ JSON 欄位：
             throw new Error(`AI 解析失敗: ${lastError ? lastError.message : '所有模型均未能正常產出資料'}`);
         }
 
+        // Helper: 標準化日期為 YYYY-MM-DD (統一斜線與橫線)
+        function normalizeStandardDate(val) {
+            if (!val || val === 'N/A' || val === '未知') return val || 'N/A';
+            const s = String(val).trim();
+            const m = s.match(/^(\d{4})[./\-](\d{1,2})[./\-](\d{1,2})/);
+            if (m) {
+                return `${m[1]}-${String(m[2]).padStart(2, '0')}-${String(m[3]).padStart(2, '0')}`;
+            }
+            return s;
+        }
+
+        // Helper: 標準化個股代號與名稱（強制校準為官方標準簡稱，例如 2887 台新新光金 -> 2887 台新金）
+        function normalizeStockInfo(stockStr) {
+            if (!stockStr || stockStr === 'N/A') return { code: '', name: 'N/A', fullText: 'N/A' };
+            const s = String(stockStr).trim();
+            const m = s.match(/\b\d{4}\b/);
+            if (m) {
+                const code = m[0];
+                let officialName = '';
+                if (typeof stockNameMap !== 'undefined' && stockNameMap && stockNameMap[code]) {
+                    officialName = stockNameMap[code];
+                }
+                if (!officialName && typeof window.stockNamesMap !== 'undefined' && window.stockNamesMap && window.stockNamesMap[code]) {
+                    officialName = window.stockNamesMap[code];
+                }
+                if (!officialName) {
+                    try {
+                        const cached = JSON.parse(localStorage.getItem('stock_names_cache') || '{}');
+                        if (cached && cached[code]) officialName = cached[code];
+                    } catch (e) { }
+                }
+
+                let name = officialName;
+                if (!name) {
+                    name = s.replace(code, '').replace(/[\(\)（）\-\.]/g, '').trim();
+                }
+                return {
+                    code: code,
+                    name: name || code,
+                    fullText: `${code} ${name || code}`
+                };
+            }
+            return { code: '', name: s, fullText: s };
+        }
+
         // Helper: Format stock id to 4-digit TW/TWO tickers
         function getStockId(stockStr) {
             const match = String(stockStr).match(/\d{4}/);
@@ -5128,7 +5206,14 @@ JSON 欄位：
                 }
             });
 
-            return Array.from(map.values());
+            return Array.from(map.values()).map(r => {
+                if (r.date) r.date = normalizeStandardDate(r.date);
+                if (r.stock) {
+                    const info = normalizeStockInfo(r.stock);
+                    if (info.code) r.stock = info.fullText;
+                }
+                return r;
+            });
         }
 
         // Render reports database inside Table
@@ -5155,7 +5240,8 @@ JSON 欄位：
             let filteredData = reportsData;
             if (searchKeyword) {
                 filteredData = reportsData.filter(row => {
-                    const stockStr = String(row.stock || '').toLowerCase();
+                    const stockInfo = normalizeStockInfo(row.stock);
+                    const stockStr = `${stockInfo.code} ${stockInfo.name} ${String(row.stock || '')}`.toLowerCase();
                     return stockStr.includes(searchKeyword);
                 });
             }
@@ -5179,6 +5265,15 @@ JSON 欄位：
             });
 
             reportsTbody.innerHTML = filteredData.map((row, index) => {
+                // 標準化日期格式為 YYYY-MM-DD
+                const standardDate = normalizeStandardDate(row.date);
+
+                // 標準化個股代號與公司名稱 (自動查對照表校準，並分行呈現)
+                const stockInfo = normalizeStockInfo(row.stock);
+                const stockDisplay = stockInfo.code
+                    ? `<div class="stock-cell"><span class="stock-code">${stockInfo.code}</span><span class="stock-name">${stockInfo.name}</span></div>`
+                    : `<strong>${row.stock || 'N/A'}</strong>`;
+
                 // Rating styling
                 let ratingClass = 'rating-neutral';
                 const rat = String(row.rating).toLowerCase();
@@ -5203,8 +5298,8 @@ JSON 欄位：
                     : (row.target_price || 'N/A');
 
                 return `<tr>
-                    <td class="rep-col-date">${row.date || 'N/A'}</td>
-                    <td class="rep-col-stock"><strong>${row.stock || 'N/A'}</strong></td>
+                    <td class="rep-col-date">${standardDate}</td>
+                    <td class="rep-col-stock">${stockDisplay}</td>
                     <td class="rep-col-broker">${brokerDisplay}</td>
                     <td class="rep-col-rating"><span class="rating-badge ${ratingClass}">${(row.rating || 'N/A').toString().trim()}</span></td>
                     <td class="rep-col-tp">${tpDisplay}</td>
