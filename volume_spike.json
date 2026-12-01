@@ -1,7 +1,7 @@
 {
-  "updateTime": "2026-12-01T09:47:21.286791+08:00",
+  "updateTime": "2026-12-01T10:49:57.754814+08:00",
   "tradeDate": "2026-11-30",
-  "totalCount": 0,
+  "totalCount": 1,
   "conditions": [
     "[日] 成交量大於 2000 張 (>= 2000 張)",
     "[日] 成交金額大於 0.5 億 (>= 5000 萬元)",
@@ -9,7 +9,49 @@
     "[日] 成交量大於 10 日均量的 3 倍 (>= 3x)",
     "[日] 收盤價大於開盤價 (實體紅K棒)"
   ],
-  "twse": [],
+  "twse": [
+    {
+      "market": "twse",
+      "code": "2413",
+      "name": "環科",
+      "volume_shares": 49421628,
+      "volume_lots": 49421,
+      "trade_value": 2786508704,
+      "trade_value_yi": 27.87,
+      "open_price": 53.1,
+      "close_price": 59.4,
+      "change": 5.4,
+      "transaction": 28619,
+      "date": "2026-11-30",
+      "today_vol_lots": 40228,
+      "ma10_vol_lots": 13077,
+      "ma10w_vol_lots": 5144,
+      "vol_multiple": 3.08,
+      "vol_week_multiple": 7.82,
+      "rank": 1
+    }
+  ],
   "tpex": [],
-  "stocks": []
+  "stocks": [
+    {
+      "market": "twse",
+      "code": "2413",
+      "name": "環科",
+      "volume_shares": 49421628,
+      "volume_lots": 49421,
+      "trade_value": 2786508704,
+      "trade_value_yi": 27.87,
+      "open_price": 53.1,
+      "close_price": 59.4,
+      "change": 5.4,
+      "transaction": 28619,
+      "date": "2026-11-30",
+      "today_vol_lots": 40228,
+      "ma10_vol_lots": 13077,
+      "ma10w_vol_lots": 5144,
+      "vol_multiple": 3.08,
+      "vol_week_multiple": 7.82,
+      "rank": 1
+    }
+  ]
 }

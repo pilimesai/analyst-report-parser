@@ -1,11 +1,11 @@
 {
-  "updateTime": "2026-12-01 08:22:06",
+  "updateTime": "2026-12-01 10:49:32",
   "tradeDate": "2026-11-30",
   "totalStocks": 700,
-  "totalCallValue": 1883708460,
-  "totalCallValueYi": 18.84,
-  "totalCallVolume": 2322040000,
-  "totalWarrants": 17154,
+  "totalCallValue": 1892643480,
+  "totalCallValueYi": 18.93,
+  "totalCallVolume": 2328450000,
+  "totalWarrants": 17168,
   "stocks": [
     {
       "code": "2454",
@@ -435,7 +435,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "0050",
+      "code": "",
       "name": "元大台灣50",
       "market": "上市",
       "total_call_value": 31836170,
@@ -491,9 +491,9 @@
         }
       ],
       "rank": 8,
-      "close_price": "96.90",
-      "change": "+4.50",
-      "stock_trade_value": 17527312760
+      "close_price": "",
+      "change": "",
+      "stock_trade_value": 0
     },
     {
       "code": "6442",
@@ -618,7 +618,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00631L",
+      "code": "",
       "name": "元大台灣50正2",
       "market": "上市",
       "total_call_value": 35216970,
@@ -674,9 +674,9 @@
         }
       ],
       "rank": 11,
-      "close_price": "27.73",
-      "change": "+2.33",
-      "stock_trade_value": 15856111015
+      "close_price": "",
+      "change": "",
+      "stock_trade_value": 0
     },
     {
       "code": "6274",
@@ -984,20 +984,28 @@
       "stock_trade_value": 0
     },
     {
-      "code": "IX0001",
+      "code": "",
       "name": "臺股指數",
       "market": "上市",
-      "total_call_value": 44347690,
-      "total_call_value_yi": 0.44,
-      "total_call_volume": 49311000,
-      "call_warrant_count": 234,
-      "max_single_warrant_value": 3169300,
-      "max_single_warrant_wan": 316.9,
-      "max_single_warrant_name": "臺股指群益62購01",
-      "max_single_warrant_code": "049040",
-      "max_single_warrant_strike": "40000.0000",
-      "max_single_warrant_expiry": "2027-02-17",
+      "total_call_value": 53163350,
+      "total_call_value_yi": 0.53,
+      "total_call_volume": 55693000,
+      "call_warrant_count": 245,
+      "max_single_warrant_value": 3280370,
+      "max_single_warrant_wan": 328.0,
+      "max_single_warrant_name": "臺股指元大64牛15",
+      "max_single_warrant_code": "04015C",
+      "max_single_warrant_strike": "33383.3400",
+      "max_single_warrant_expiry": "2027-04-27",
       "top_warrants": [
+        {
+          "code": "04015C",
+          "name": "臺股指元大64牛15",
+          "value": 3280370,
+          "volume": 3638000,
+          "strike": "33383.3400",
+          "expiry": "2027-04-27"
+        },
         {
           "code": "049040",
           "name": "臺股指群益62購01",
@@ -1029,14 +1037,6 @@
           "volume": 1166000,
           "strike": "41888.0000",
           "expiry": "2027-05-24"
-        },
-        {
-          "code": "034356",
-          "name": "臺股指群益65購12",
-          "value": 1664270,
-          "volume": 1533000,
-          "strike": "58000.0000",
-          "expiry": "2027-05-19"
         }
       ],
       "rank": 17,
@@ -1228,7 +1228,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00981A",
+      "code": "",
       "name": "主動統一台股增長",
       "market": "上市",
       "total_call_value": 10448630,
@@ -1284,9 +1284,9 @@
         }
       ],
       "rank": 21,
-      "close_price": "23.04",
-      "change": "+1.46",
-      "stock_trade_value": 10751090584
+      "close_price": "",
+      "change": "",
+      "stock_trade_value": 0
     },
     {
       "code": "2383",
@@ -1350,7 +1350,7 @@
       "stock_trade_value": 20290720200
     },
     {
-      "code": "00673R",
+      "code": "",
       "name": "期元大S&P原油反1(原名：元大S&P原油反1)",
       "market": "上市",
       "total_call_value": 3541430,
@@ -1411,7 +1411,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00637L",
+      "code": "",
       "name": "元大滬深300正2",
       "market": "上市",
       "total_call_value": 15782280,
@@ -1838,7 +1838,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00632R",
+      "code": "",
       "name": "元大台灣50反1",
       "market": "上市",
       "total_call_value": 21665490,
@@ -2936,7 +2936,7 @@
       "stock_trade_value": 6482935000
     },
     {
-      "code": "00633L",
+      "code": "",
       "name": "富邦上証正2",
       "market": "上市",
       "total_call_value": 2716330,
@@ -3851,7 +3851,7 @@
       "stock_trade_value": 12745623500
     },
     {
-      "code": "00685L",
+      "code": "",
       "name": "群益臺灣加權正2",
       "market": "上市",
       "total_call_value": 6318040,
@@ -3912,7 +3912,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00665L",
+      "code": "",
       "name": "富邦恒生國企正2",
       "market": "上市",
       "total_call_value": 2171570,
@@ -4949,7 +4949,7 @@
       "stock_trade_value": 4583122000
     },
     {
-      "code": "00664R",
+      "code": "",
       "name": "國泰臺灣加權反1",
       "market": "上市",
       "total_call_value": 1343060,
@@ -6033,12 +6033,12 @@
           "expiry": "2027-08-26"
         },
         {
-          "code": "036062",
-          "name": "晶豪科元大6A購01",
+          "code": "042427",
+          "name": "晶豪科中信65購05",
           "value": 539370,
-          "volume": 460000,
-          "strike": "267.0000",
-          "expiry": "2027-10-26"
+          "volume": 449000,
+          "strike": "324.0000",
+          "expiry": "2027-05-18"
         }
       ],
       "rank": 99,
@@ -6267,7 +6267,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00708L",
+      "code": "",
       "name": "期元大S&P黃金正2(原名：元大S&P黃金正2)",
       "market": "上市",
       "total_call_value": 2268680,
@@ -6328,7 +6328,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00830",
+      "code": "",
       "name": "國泰費城半導體",
       "market": "上市",
       "total_call_value": 3078510,
@@ -7487,7 +7487,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00715L",
+      "code": "",
       "name": "期街口布蘭特正2",
       "market": "上市",
       "total_call_value": 1313410,
@@ -8683,7 +8683,7 @@
       "stock_trade_value": 5223896000
     },
     {
-      "code": "00655L",
+      "code": "",
       "name": "國泰中國A50正2",
       "market": "上市",
       "total_call_value": 1292310,
@@ -8866,7 +8866,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00635U",
+      "code": "",
       "name": "期元大S&P黃金(原名：元大S&P黃金)",
       "market": "上市",
       "total_call_value": 1623430,
@@ -8927,7 +8927,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00753L",
+      "code": "",
       "name": "中信中國50正2",
       "market": "上市",
       "total_call_value": 1448720,
@@ -9052,10 +9052,10 @@
       "code": "2882",
       "name": "國泰金",
       "market": "上市",
-      "total_call_value": 3295020,
+      "total_call_value": 3368020,
       "total_call_value_yi": 0.03,
-      "total_call_volume": 4536000,
-      "call_warrant_count": 34,
+      "total_call_volume": 4537000,
+      "call_warrant_count": 35,
       "max_single_warrant_value": 514420,
       "max_single_warrant_wan": 51.4,
       "max_single_warrant_name": "國泰金富邦67購01",
@@ -9110,7 +9110,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00663L",
+      "code": "",
       "name": "國泰臺灣加權正2",
       "market": "上市",
       "total_call_value": 2334100,
@@ -9590,7 +9590,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00648R",
+      "code": "",
       "name": "元大S&P500反1",
       "market": "上市",
       "total_call_value": 987410,
@@ -10916,7 +10916,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00738U",
+      "code": "",
       "name": "期元大道瓊白銀(原名：元大道瓊白銀)",
       "market": "上市",
       "total_call_value": 2009580,
@@ -11282,7 +11282,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "IX0027",
+      "code": "",
       "name": "電子類",
       "market": "上市",
       "total_call_value": 984860,
@@ -11587,7 +11587,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00669R",
+      "code": "",
       "name": "國泰美國道瓊反1",
       "market": "上市",
       "total_call_value": 538320,
@@ -13605,7 +13605,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00650L",
+      "code": "",
       "name": "復華香港正2",
       "market": "上市",
       "total_call_value": 459020,
@@ -14703,7 +14703,7 @@
       "stock_trade_value": 1330614000
     },
     {
-      "code": "00642U",
+      "code": "",
       "name": "期元大S&P石油(原名：元大S&P石油)",
       "market": "上市",
       "total_call_value": 427710,
@@ -16135,7 +16135,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "0052",
+      "code": "",
       "name": "富邦科技",
       "market": "上市",
       "total_call_value": 495190,
@@ -17209,7 +17209,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00641R",
+      "code": "",
       "name": "富邦日本反1",
       "market": "上市",
       "total_call_value": 194570,
@@ -17962,7 +17962,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00881",
+      "code": "",
       "name": "國泰台灣科技龍頭",
       "market": "上市",
       "total_call_value": 181360,
@@ -18121,7 +18121,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00670L",
+      "code": "",
       "name": "富邦NASDAQ正2",
       "market": "上市",
       "total_call_value": 525570,
@@ -19094,7 +19094,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00885",
+      "code": "",
       "name": "富邦越南",
       "market": "上市",
       "total_call_value": 284050,
@@ -19131,7 +19131,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00693U",
+      "code": "",
       "name": "期街口S&P黃豆",
       "market": "上市",
       "total_call_value": 195580,
@@ -19192,51 +19192,6 @@
       "stock_trade_value": 0
     },
     {
-      "code": "3483",
-      "name": "力致",
-      "market": "上櫃",
-      "total_call_value": 157610,
-      "total_call_value_yi": 0.0,
-      "total_call_volume": 435000,
-      "call_warrant_count": 3,
-      "max_single_warrant_value": 149720,
-      "max_single_warrant_wan": 15.0,
-      "max_single_warrant_name": "力致統一74購02",
-      "max_single_warrant_code": "719090",
-      "max_single_warrant_strike": "",
-      "max_single_warrant_expiry": "2028/04",
-      "top_warrants": [
-        {
-          "code": "719090",
-          "name": "力致統一74購02",
-          "value": 149720,
-          "volume": 394000,
-          "strike": "",
-          "expiry": "2028/04"
-        },
-        {
-          "code": "707575",
-          "name": "力致統一74購01",
-          "value": 5800,
-          "volume": 30000,
-          "strike": "",
-          "expiry": "2028/04"
-        },
-        {
-          "code": "713847",
-          "name": "力致國票66購01",
-          "value": 2090,
-          "volume": 11000,
-          "strike": "",
-          "expiry": "2027/06"
-        }
-      ],
-      "rank": 321,
-      "close_price": "",
-      "change": "",
-      "stock_trade_value": 0
-    },
-    {
       "code": "7751",
       "name": "竑騰",
       "market": "上櫃",
@@ -19290,6 +19245,51 @@
           "volume": 37000,
           "strike": "",
           "expiry": "2027/07"
+        }
+      ],
+      "rank": 321,
+      "close_price": "",
+      "change": "",
+      "stock_trade_value": 0
+    },
+    {
+      "code": "3483",
+      "name": "力致",
+      "market": "上櫃",
+      "total_call_value": 157610,
+      "total_call_value_yi": 0.0,
+      "total_call_volume": 435000,
+      "call_warrant_count": 3,
+      "max_single_warrant_value": 149720,
+      "max_single_warrant_wan": 15.0,
+      "max_single_warrant_name": "力致統一74購02",
+      "max_single_warrant_code": "719090",
+      "max_single_warrant_strike": "",
+      "max_single_warrant_expiry": "2028/04",
+      "top_warrants": [
+        {
+          "code": "719090",
+          "name": "力致統一74購02",
+          "value": 149720,
+          "volume": 394000,
+          "strike": "",
+          "expiry": "2028/04"
+        },
+        {
+          "code": "707575",
+          "name": "力致統一74購01",
+          "value": 5800,
+          "volume": 30000,
+          "strike": "",
+          "expiry": "2028/04"
+        },
+        {
+          "code": "713847",
+          "name": "力致國票66購01",
+          "value": 2090,
+          "volume": 11000,
+          "strike": "",
+          "expiry": "2027/06"
         }
       ],
       "rank": 322,
@@ -19457,7 +19457,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00878",
+      "code": "",
       "name": "國泰永續高股息",
       "market": "上市",
       "total_call_value": 148530,
@@ -19910,7 +19910,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "7822",
+      "code": "",
       "name": "倍利科",
       "market": "上市",
       "total_call_value": 177530,
@@ -20000,13 +20000,13 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00680L",
+      "code": "",
       "name": "元大美債20正2",
       "market": "上市",
-      "total_call_value": 303850,
+      "total_call_value": 350210,
       "total_call_value_yi": 0.0,
-      "total_call_volume": 502000,
-      "call_warrant_count": 10,
+      "total_call_volume": 529000,
+      "call_warrant_count": 12,
       "max_single_warrant_value": 134900,
       "max_single_warrant_wan": 13.5,
       "max_single_warrant_name": "元債2X永豐64購02",
@@ -20031,6 +20031,14 @@
           "expiry": "2027-03-04"
         },
         {
+          "code": "04030C",
+          "name": "元債2X富邦6A牛01",
+          "value": 30360,
+          "volume": 17000,
+          "strike": "4.8500",
+          "expiry": "2027-10-04"
+        },
+        {
           "code": "030889",
           "name": "元債2X永豐64購01",
           "value": 21000,
@@ -20045,14 +20053,6 @@
           "volume": 10000,
           "strike": "5.8000",
           "expiry": "2027-04-12"
-        },
-        {
-          "code": "086361",
-          "name": "元債2X永豐65購01",
-          "value": 17420,
-          "volume": 16000,
-          "strike": "6.6000",
-          "expiry": "2027-05-17"
         }
       ],
       "rank": 337,
@@ -20220,7 +20220,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00991A",
+      "code": "",
       "name": "主動復華未來50",
       "market": "上市",
       "total_call_value": 167260,
@@ -20379,7 +20379,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00405A",
+      "code": "",
       "name": "主動富邦台灣龍耀",
       "market": "上市",
       "total_call_value": 125740,
@@ -20408,7 +20408,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00651R",
+      "code": "",
       "name": "復華香港反1",
       "market": "上市",
       "total_call_value": 126550,
@@ -23341,7 +23341,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00640L",
+      "code": "",
       "name": "富邦日本正2",
       "market": "上市",
       "total_call_value": 216410,
@@ -23969,7 +23969,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00406A",
+      "code": "",
       "name": "主動中信台灣收益",
       "market": "上市",
       "total_call_value": 87340,
@@ -24947,7 +24947,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00852L",
+      "code": "",
       "name": "國泰美國道瓊正2",
       "market": "上市",
       "total_call_value": 75660,
@@ -27871,7 +27871,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00992A",
+      "code": "",
       "name": "主動群益科技創新",
       "market": "上市",
       "total_call_value": 39250,
@@ -28880,7 +28880,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00674R",
+      "code": "",
       "name": "期元大S&P黃金反1(原名：元大S&P黃金反1)",
       "market": "上市",
       "total_call_value": 31840,
@@ -28991,7 +28991,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00757",
+      "code": "",
       "name": "統一FANG+",
       "market": "上市",
       "total_call_value": 30700,
@@ -29653,7 +29653,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "2072",
+      "code": "",
       "name": "世紀能源",
       "market": "上市",
       "total_call_value": 27500,
@@ -29891,7 +29891,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00647L",
+      "code": "",
       "name": "元大S&P500正2",
       "market": "上市",
       "total_call_value": 22460,
@@ -29920,7 +29920,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00675L",
+      "code": "",
       "name": "FB臺灣加權正2",
       "market": "上市",
       "total_call_value": 24800,
@@ -30232,7 +30232,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "0056",
+      "code": "",
       "name": "元大高股息",
       "market": "上市",
       "total_call_value": 20810,
@@ -30335,7 +30335,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00763U",
+      "code": "",
       "name": "期街口道瓊銅",
       "market": "上市",
       "total_call_value": 21020,
@@ -30772,43 +30772,6 @@
       "stock_trade_value": 0
     },
     {
-      "code": "6462",
-      "name": "神盾",
-      "market": "上櫃",
-      "total_call_value": 16100,
-      "total_call_value_yi": 0.0,
-      "total_call_volume": 170000,
-      "call_warrant_count": 2,
-      "max_single_warrant_value": 16000,
-      "max_single_warrant_wan": 1.6,
-      "max_single_warrant_name": "神盾統一64購02",
-      "max_single_warrant_code": "706981",
-      "max_single_warrant_strike": "",
-      "max_single_warrant_expiry": "2027/04",
-      "top_warrants": [
-        {
-          "code": "706981",
-          "name": "神盾統一64購02",
-          "value": 16000,
-          "volume": 160000,
-          "strike": "",
-          "expiry": "2027/04"
-        },
-        {
-          "code": "706878",
-          "name": "神盾國票62購01",
-          "value": 100,
-          "volume": 10000,
-          "strike": "",
-          "expiry": "2027/02"
-        }
-      ],
-      "rank": 557,
-      "close_price": "",
-      "change": "",
-      "stock_trade_value": 0
-    },
-    {
       "code": "5432",
       "name": "新門",
       "market": "上櫃",
@@ -30838,6 +30801,43 @@
           "volume": 1000,
           "strike": "",
           "expiry": "2027/09"
+        }
+      ],
+      "rank": 557,
+      "close_price": "",
+      "change": "",
+      "stock_trade_value": 0
+    },
+    {
+      "code": "6462",
+      "name": "神盾",
+      "market": "上櫃",
+      "total_call_value": 16100,
+      "total_call_value_yi": 0.0,
+      "total_call_volume": 170000,
+      "call_warrant_count": 2,
+      "max_single_warrant_value": 16000,
+      "max_single_warrant_wan": 1.6,
+      "max_single_warrant_name": "神盾統一64購02",
+      "max_single_warrant_code": "706981",
+      "max_single_warrant_strike": "",
+      "max_single_warrant_expiry": "2027/04",
+      "top_warrants": [
+        {
+          "code": "706981",
+          "name": "神盾統一64購02",
+          "value": 16000,
+          "volume": 160000,
+          "strike": "",
+          "expiry": "2027/04"
+        },
+        {
+          "code": "706878",
+          "name": "神盾國票62購01",
+          "value": 100,
+          "volume": 10000,
+          "strike": "",
+          "expiry": "2027/02"
         }
       ],
       "rank": 558,
@@ -31272,7 +31272,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00982A",
+      "code": "",
       "name": "主動群益台灣強棒",
       "market": "上市",
       "total_call_value": 13300,
@@ -31375,7 +31375,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "006208",
+      "code": "",
       "name": "富邦台50",
       "market": "上市",
       "total_call_value": 12560,
@@ -32203,7 +32203,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00403A",
+      "code": "",
       "name": "主動統一升級50",
       "market": "上市",
       "total_call_value": 9980,
@@ -32298,7 +32298,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00688L",
+      "code": "",
       "name": "國泰20年美債正2",
       "market": "上市",
       "total_call_value": 8900,
@@ -32859,7 +32859,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "009816",
+      "code": "",
       "name": "凱基台灣TOP50",
       "market": "上市",
       "total_call_value": 6960,
@@ -33443,7 +33443,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00662",
+      "code": "",
       "name": "富邦NASDAQ",
       "market": "上市",
       "total_call_value": 4500,
@@ -33509,7 +33509,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "IX0039",
+      "code": "",
       "name": "金融類",
       "market": "上市",
       "total_call_value": 4480,
@@ -33966,7 +33966,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00891",
+      "code": "",
       "name": "中信關鍵半導體",
       "market": "上市",
       "total_call_value": 4390,
@@ -34325,6 +34325,35 @@
       "stock_trade_value": 0
     },
     {
+      "code": "7749",
+      "name": "意騰-KY",
+      "market": "上市",
+      "total_call_value": 2400,
+      "total_call_value_yi": 0.0,
+      "total_call_volume": 20000,
+      "call_warrant_count": 1,
+      "max_single_warrant_value": 2400,
+      "max_single_warrant_wan": 0.2,
+      "max_single_warrant_name": "意騰國票64購01",
+      "max_single_warrant_code": "082688",
+      "max_single_warrant_strike": "500.0000",
+      "max_single_warrant_expiry": "2027-04-26",
+      "top_warrants": [
+        {
+          "code": "082688",
+          "name": "意騰國票64購01",
+          "value": 2400,
+          "volume": 20000,
+          "strike": "500.0000",
+          "expiry": "2027-04-26"
+        }
+      ],
+      "rank": 650,
+      "close_price": "",
+      "change": "",
+      "stock_trade_value": 0
+    },
+    {
       "code": "2401",
       "name": "凌陽",
       "market": "上市",
@@ -34354,35 +34383,6 @@
           "volume": 2000,
           "strike": "28.5700",
           "expiry": "2027-03-10"
-        }
-      ],
-      "rank": 650,
-      "close_price": "",
-      "change": "",
-      "stock_trade_value": 0
-    },
-    {
-      "code": "7749",
-      "name": "意騰-KY",
-      "market": "上市",
-      "total_call_value": 2400,
-      "total_call_value_yi": 0.0,
-      "total_call_volume": 20000,
-      "call_warrant_count": 1,
-      "max_single_warrant_value": 2400,
-      "max_single_warrant_wan": 0.2,
-      "max_single_warrant_name": "意騰國票64購01",
-      "max_single_warrant_code": "082688",
-      "max_single_warrant_strike": "500.0000",
-      "max_single_warrant_expiry": "2027-04-26",
-      "top_warrants": [
-        {
-          "code": "082688",
-          "name": "意騰國票64購01",
-          "value": 2400,
-          "volume": 20000,
-          "strike": "500.0000",
-          "expiry": "2027-04-26"
         }
       ],
       "rank": 651,
@@ -34457,7 +34457,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00706L",
+      "code": "",
       "name": "期元大S&P日圓正2(原名：元大S&P日圓正2)",
       "market": "上市",
       "total_call_value": 4930,
