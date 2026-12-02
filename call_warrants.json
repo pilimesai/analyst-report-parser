@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026-12-02 17:25:56",
+  "updateTime": "2026-12-02 19:04:09",
   "tradeDate": "2026-12-02",
   "totalStocks": 711,
   "totalCallValue": 2532125890,
@@ -64,9 +64,9 @@
         }
       ],
       "rank": 1,
-      "close_price": "267.00",
-      "change": "+8.00",
-      "stock_trade_value": 32248540506
+      "close_price": "254.00",
+      "change": "-13.00",
+      "stock_trade_value": 22155583594
     },
     {
       "code": "2059",
@@ -125,9 +125,9 @@
         }
       ],
       "rank": 2,
-      "close_price": "7845.00",
-      "change": "+240.00",
-      "stock_trade_value": 8219000710
+      "close_price": "",
+      "change": "",
+      "stock_trade_value": 0
     },
     {
       "code": "4916",
@@ -247,9 +247,9 @@
         }
       ],
       "rank": 4,
-      "close_price": "4160.00",
-      "change": "+165.00",
-      "stock_trade_value": 52538561710
+      "close_price": "3925.00",
+      "change": "-235.00",
+      "stock_trade_value": 54428479465
     },
     {
       "code": "2484",
@@ -369,9 +369,9 @@
         }
       ],
       "rank": 6,
-      "close_price": "",
-      "change": "",
-      "stock_trade_value": 0
+      "close_price": "6380.00",
+      "change": "+230.00",
+      "stock_trade_value": 31292806755
     },
     {
       "code": "2383",
@@ -430,9 +430,9 @@
         }
       ],
       "rank": 7,
-      "close_price": "4150.00",
-      "change": "+185.00",
-      "stock_trade_value": 42888840495
+      "close_price": "4180.00",
+      "change": "+30.00",
+      "stock_trade_value": 30141530735
     },
     {
       "code": "3661",
@@ -491,9 +491,9 @@
         }
       ],
       "rank": 8,
-      "close_price": "4230.00",
-      "change": "+280.00",
-      "stock_trade_value": 25689708685
+      "close_price": "3930.00",
+      "change": "-300.00",
+      "stock_trade_value": 22336701400
     },
     {
       "code": "2330",
@@ -552,9 +552,9 @@
         }
       ],
       "rank": 9,
-      "close_price": "2280.00",
-      "change": "0.00",
-      "stock_trade_value": 92405821913
+      "close_price": "2310.00",
+      "change": "+30.00",
+      "stock_trade_value": 69851855069
     },
     {
       "code": "00632R",
@@ -796,9 +796,9 @@
         }
       ],
       "rank": 13,
-      "close_price": "407.50",
-      "change": "+26.50",
-      "stock_trade_value": 12102263224
+      "close_price": "408.00",
+      "change": "+0.50",
+      "stock_trade_value": 12158783342
     },
     {
       "code": "6669",
@@ -857,9 +857,9 @@
         }
       ],
       "rank": 14,
-      "close_price": "1660.00",
-      "change": "-75.00",
-      "stock_trade_value": 9758229415
+      "close_price": "1555.00",
+      "change": "-105.00",
+      "stock_trade_value": 9288315670
     },
     {
       "code": "2303",
@@ -918,9 +918,9 @@
         }
       ],
       "rank": 15,
-      "close_price": "94.80",
-      "change": "+3.20",
-      "stock_trade_value": 18150827855
+      "close_price": "92.90",
+      "change": "-1.90",
+      "stock_trade_value": 12393880802
     },
     {
       "code": "",
@@ -1040,9 +1040,9 @@
         }
       ],
       "rank": 17,
-      "close_price": "28.34",
-      "change": "+0.61",
-      "stock_trade_value": 15293929690
+      "close_price": "27.94",
+      "change": "-0.40",
+      "stock_trade_value": 16414783489
     },
     {
       "code": "0050",
@@ -1101,9 +1101,9 @@
         }
       ],
       "rank": 18,
-      "close_price": "97.90",
-      "change": "+1.00",
-      "stock_trade_value": 15539089939
+      "close_price": "97.30",
+      "change": "-0.60",
+      "stock_trade_value": 13135711775
     },
     {
       "code": "6213",
@@ -1162,9 +1162,9 @@
         }
       ],
       "rank": 19,
-      "close_price": "479.00",
-      "change": "+32.00",
-      "stock_trade_value": 12246395513
+      "close_price": "516.00",
+      "change": "+37.00",
+      "stock_trade_value": 27222157242
     },
     {
       "code": "5536",
@@ -1345,9 +1345,9 @@
         }
       ],
       "rank": 22,
-      "close_price": "989.00",
-      "change": "-31.00",
-      "stock_trade_value": 14595766729
+      "close_price": "921.00",
+      "change": "-68.00",
+      "stock_trade_value": 12840863515
     },
     {
       "code": "3037",
@@ -1406,9 +1406,9 @@
         }
       ],
       "rank": 23,
-      "close_price": "781.00",
-      "change": "+71.00",
-      "stock_trade_value": 17154767815
+      "close_price": "759.00",
+      "change": "-22.00",
+      "stock_trade_value": 44026934089
     },
     {
       "code": "6672",
@@ -1528,9 +1528,9 @@
         }
       ],
       "rank": 25,
-      "close_price": "918.00",
-      "change": "+46.00",
-      "stock_trade_value": 6632914000
+      "close_price": "894.00",
+      "change": "-24.00",
+      "stock_trade_value": 5000521000
     },
     {
       "code": "IX0001",
@@ -1650,9 +1650,9 @@
         }
       ],
       "rank": 27,
-      "close_price": "23.48",
-      "change": "+0.44",
-      "stock_trade_value": 10485008889
+      "close_price": "22.90",
+      "change": "-0.58",
+      "stock_trade_value": 9897819133
     },
     {
       "code": "2317",
@@ -1833,9 +1833,9 @@
         }
       ],
       "rank": 30,
-      "close_price": "1,720.00",
-      "change": "+95.00",
-      "stock_trade_value": 9785855000
+      "close_price": "1,635.00",
+      "change": "-85.00",
+      "stock_trade_value": 7251060000
     },
     {
       "code": "2313",
@@ -1894,9 +1894,9 @@
         }
       ],
       "rank": 31,
-      "close_price": "",
-      "change": "",
-      "stock_trade_value": 0
+      "close_price": "226.00",
+      "change": "+3.50",
+      "stock_trade_value": 26209002380
     },
     {
       "code": "2355",
@@ -1955,9 +1955,9 @@
         }
       ],
       "rank": 32,
-      "close_price": "",
-      "change": "",
-      "stock_trade_value": 0
+      "close_price": "69.80",
+      "change": "-1.80",
+      "stock_trade_value": 12371813854
     },
     {
       "code": "5274",
@@ -2016,9 +2016,9 @@
         }
       ],
       "rank": 33,
-      "close_price": "11,190.00",
-      "change": "+630.00",
-      "stock_trade_value": 7097415000
+      "close_price": "11,165.00",
+      "change": "-25.00",
+      "stock_trade_value": 7366130000
     },
     {
       "code": "",
@@ -2114,9 +2114,9 @@
         }
       ],
       "rank": 35,
-      "close_price": "68.20",
-      "change": "+6.20",
-      "stock_trade_value": 20207744956
+      "close_price": "66.10",
+      "change": "-2.10",
+      "stock_trade_value": 18274577429
     },
     {
       "code": "3221",
@@ -2358,9 +2358,9 @@
         }
       ],
       "rank": 39,
-      "close_price": "537.00",
-      "change": "+48.50",
-      "stock_trade_value": 14225488000
+      "close_price": "564.00",
+      "change": "+27.00",
+      "stock_trade_value": 29372363000
     },
     {
       "code": "3665",
@@ -2419,9 +2419,9 @@
         }
       ],
       "rank": 40,
-      "close_price": "",
-      "change": "",
-      "stock_trade_value": 0
+      "close_price": "1695.00",
+      "change": "-130.00",
+      "stock_trade_value": 10519055405
     },
     {
       "code": "",
@@ -2663,9 +2663,9 @@
         }
       ],
       "rank": 44,
-      "close_price": "1165.00",
-      "change": "0.00",
-      "stock_trade_value": 21661522740
+      "close_price": "1125.00",
+      "change": "-40.00",
+      "stock_trade_value": 18956774210
     },
     {
       "code": "2409",
@@ -2785,9 +2785,9 @@
         }
       ],
       "rank": 46,
-      "close_price": "369.00",
-      "change": "+30.50",
-      "stock_trade_value": 20042636284
+      "close_price": "357.50",
+      "change": "-11.50",
+      "stock_trade_value": 19958887659
     },
     {
       "code": "6488",
@@ -2846,9 +2846,9 @@
         }
       ],
       "rank": 47,
-      "close_price": "618.00",
-      "change": "+56.00",
-      "stock_trade_value": 5287873000
+      "close_price": "565.00",
+      "change": "-53.00",
+      "stock_trade_value": 9487401000
     },
     {
       "code": "2449",
@@ -2968,9 +2968,9 @@
         }
       ],
       "rank": 49,
-      "close_price": "822.00",
-      "change": "+22.00",
-      "stock_trade_value": 23111525000
+      "close_price": "784.00",
+      "change": "-38.00",
+      "stock_trade_value": 15591574000
     },
     {
       "code": "2327",
@@ -3029,9 +3029,9 @@
         }
       ],
       "rank": 50,
-      "close_price": "387.00",
-      "change": "+14.00",
-      "stock_trade_value": 23784428802
+      "close_price": "374.00",
+      "change": "-13.00",
+      "stock_trade_value": 17168558345
     },
     {
       "code": "3008",
@@ -3090,9 +3090,9 @@
         }
       ],
       "rank": 51,
-      "close_price": "4755.00",
-      "change": "+165.00",
-      "stock_trade_value": 13870057250
+      "close_price": "4405.00",
+      "change": "-350.00",
+      "stock_trade_value": 9971043285
     },
     {
       "code": "2344",
@@ -3151,9 +3151,9 @@
         }
       ],
       "rank": 52,
-      "close_price": "122.00",
-      "change": "+8.00",
-      "stock_trade_value": 13480649816
+      "close_price": "114.00",
+      "change": "-8.00",
+      "stock_trade_value": 12225239542
     },
     {
       "code": "3711",
@@ -3212,9 +3212,9 @@
         }
       ],
       "rank": 53,
-      "close_price": "571.00",
-      "change": "+8.00",
-      "stock_trade_value": 20399672679
+      "close_price": "564.00",
+      "change": "-7.00",
+      "stock_trade_value": 12111905323
     },
     {
       "code": "3617",
@@ -3334,9 +3334,9 @@
         }
       ],
       "rank": 55,
-      "close_price": "213.50",
-      "change": "-2.50",
-      "stock_trade_value": 9556844094
+      "close_price": "",
+      "change": "",
+      "stock_trade_value": 0
     },
     {
       "code": "2881",
@@ -3456,9 +3456,9 @@
         }
       ],
       "rank": 57,
-      "close_price": "818.00",
-      "change": "+8.00",
-      "stock_trade_value": 1786825000
+      "close_price": "817.00",
+      "change": "-1.00",
+      "stock_trade_value": 1597127000
     },
     {
       "code": "3715",
@@ -3517,9 +3517,9 @@
         }
       ],
       "rank": 58,
-      "close_price": "164.50",
-      "change": "+11.50",
-      "stock_trade_value": 9637318680
+      "close_price": "",
+      "change": "",
+      "stock_trade_value": 0
     },
     {
       "code": "8042",
@@ -3700,9 +3700,9 @@
         }
       ],
       "rank": 61,
-      "close_price": "5305.00",
-      "change": "+95.00",
-      "stock_trade_value": 17146391875
+      "close_price": "5155.00",
+      "change": "-150.00",
+      "stock_trade_value": 10285026280
     },
     {
       "code": "2610",
@@ -3822,9 +3822,9 @@
         }
       ],
       "rank": 63,
-      "close_price": "2900.00",
-      "change": "-120.00",
-      "stock_trade_value": 15230989620
+      "close_price": "2830.00",
+      "change": "-70.00",
+      "stock_trade_value": 11105396550
     },
     {
       "code": "00664R",
@@ -4005,9 +4005,9 @@
         }
       ],
       "rank": 66,
-      "close_price": "792.00",
-      "change": "+45.00",
-      "stock_trade_value": 18608996775
+      "close_price": "733.00",
+      "change": "-59.00",
+      "stock_trade_value": 19657278642
     },
     {
       "code": "6269",
@@ -4226,8 +4226,8 @@
       ],
       "rank": 70,
       "close_price": "123.00",
-      "change": "-5.50",
-      "stock_trade_value": 2442068000
+      "change": "0.00",
+      "stock_trade_value": 2741767000
     },
     {
       "code": "8299",
@@ -4286,9 +4286,9 @@
         }
       ],
       "rank": 71,
-      "close_price": "1,830.00",
-      "change": "+95.00",
-      "stock_trade_value": 12147965000
+      "close_price": "1,770.00",
+      "change": "-60.00",
+      "stock_trade_value": 6953460000
     },
     {
       "code": "6223",
@@ -4347,9 +4347,9 @@
         }
       ],
       "rank": 72,
-      "close_price": "4,750.00",
-      "change": "+430.00",
-      "stock_trade_value": 1505750000
+      "close_price": "4,600.00",
+      "change": "-150.00",
+      "stock_trade_value": 7655955000
     },
     {
       "code": "2027",
@@ -4705,9 +4705,9 @@
         }
       ],
       "rank": 78,
-      "close_price": "1650.00",
-      "change": "+30.00",
-      "stock_trade_value": 13651655975
+      "close_price": "",
+      "change": "",
+      "stock_trade_value": 0
     },
     {
       "code": "6922",
@@ -4888,9 +4888,9 @@
         }
       ],
       "rank": 81,
-      "close_price": "",
-      "change": "",
-      "stock_trade_value": 0
+      "close_price": "176.00",
+      "change": "+3.00",
+      "stock_trade_value": 2861113000
     },
     {
       "code": "2603",
@@ -4949,9 +4949,9 @@
         }
       ],
       "rank": 82,
-      "close_price": "254.00",
-      "change": "-0.50",
-      "stock_trade_value": 8532098250
+      "close_price": "",
+      "change": "",
+      "stock_trade_value": 0
     },
     {
       "code": "7610",
@@ -5559,9 +5559,9 @@
         }
       ],
       "rank": 92,
-      "close_price": "",
-      "change": "",
-      "stock_trade_value": 0
+      "close_price": "1250.00",
+      "change": "-40.00",
+      "stock_trade_value": 9650351845
     },
     {
       "code": "8099",
@@ -5742,9 +5742,9 @@
         }
       ],
       "rank": 95,
-      "close_price": "124.50",
-      "change": "+11.00",
-      "stock_trade_value": 5204435000
+      "close_price": "120.50",
+      "change": "-4.00",
+      "stock_trade_value": 12018166500
     },
     {
       "code": "8039",
@@ -6222,9 +6222,9 @@
         }
       ],
       "rank": 103,
-      "close_price": "153.00",
-      "change": "+13.50",
-      "stock_trade_value": 4198039500
+      "close_price": "145.00",
+      "change": "-8.00",
+      "stock_trade_value": 3690999500
     },
     {
       "code": "2615",
@@ -6861,9 +6861,9 @@
         }
       ],
       "rank": 114,
-      "close_price": "126.50",
-      "change": "-2.00",
-      "stock_trade_value": 3070982000
+      "close_price": "124.00",
+      "change": "-2.50",
+      "stock_trade_value": 1623625000
     },
     {
       "code": "6197",
@@ -7288,9 +7288,9 @@
         }
       ],
       "rank": 121,
-      "close_price": "73.00",
-      "change": "-0.60",
-      "stock_trade_value": 1591186300
+      "close_price": "",
+      "change": "",
+      "stock_trade_value": 0
     },
     {
       "code": "5483",
@@ -7349,9 +7349,9 @@
         }
       ],
       "rank": 122,
-      "close_price": "154.00",
-      "change": "+5.00",
-      "stock_trade_value": 1518283500
+      "close_price": "",
+      "change": "",
+      "stock_trade_value": 0
     },
     {
       "code": "2359",
@@ -7532,9 +7532,9 @@
         }
       ],
       "rank": 125,
-      "close_price": "383.00",
-      "change": "+20.50",
-      "stock_trade_value": 7426144500
+      "close_price": "362.00",
+      "change": "-21.00",
+      "stock_trade_value": 6283098500
     },
     {
       "code": "8155",
@@ -7960,8 +7960,8 @@
       ],
       "rank": 132,
       "close_price": "175.00",
-      "change": "+11.00",
-      "stock_trade_value": 3613990000
+      "change": "0.00",
+      "stock_trade_value": 3335826000
     },
     {
       "code": "3701",
@@ -8744,9 +8744,9 @@
         }
       ],
       "rank": 145,
-      "close_price": "",
-      "change": "",
-      "stock_trade_value": 0
+      "close_price": "2,170.00",
+      "change": "-85.00",
+      "stock_trade_value": 2169800000
     },
     {
       "code": "7769",
@@ -9582,9 +9582,9 @@
         }
       ],
       "rank": 159,
-      "close_price": "838.00",
-      "change": "+76.00",
-      "stock_trade_value": 2898583000
+      "close_price": "814.00",
+      "change": "-24.00",
+      "stock_trade_value": 4075642000
     },
     {
       "code": "3305",
@@ -9887,9 +9887,9 @@
         }
       ],
       "rank": 164,
-      "close_price": "95.30",
-      "change": "+1.20",
-      "stock_trade_value": 1295174800
+      "close_price": "",
+      "change": "",
+      "stock_trade_value": 0
     },
     {
       "code": "2492",
@@ -12523,9 +12523,9 @@
         }
       ],
       "rank": 208,
-      "close_price": "410.50",
-      "change": "+19.50",
-      "stock_trade_value": 5275970000
+      "close_price": "401.00",
+      "change": "-9.50",
+      "stock_trade_value": 2150962000
     },
     {
       "code": "2061",
@@ -13133,9 +13133,9 @@
         }
       ],
       "rank": 218,
-      "close_price": "888.00",
-      "change": "+39.00",
-      "stock_trade_value": 1947185000
+      "close_price": "874.00",
+      "change": "-14.00",
+      "stock_trade_value": 1686469000
     },
     {
       "code": "4966",
@@ -13499,9 +13499,9 @@
         }
       ],
       "rank": 224,
-      "close_price": "286.00",
-      "change": "+4.00",
-      "stock_trade_value": 2569782500
+      "close_price": "273.50",
+      "change": "-12.50",
+      "stock_trade_value": 1605204000
     },
     {
       "code": "6207",
@@ -13621,9 +13621,9 @@
         }
       ],
       "rank": 226,
-      "close_price": "",
-      "change": "",
-      "stock_trade_value": 0
+      "close_price": "283.50",
+      "change": "-11.50",
+      "stock_trade_value": 1600685000
     },
     {
       "code": "2887",
@@ -13804,9 +13804,9 @@
         }
       ],
       "rank": 229,
-      "close_price": "2,865.00",
-      "change": "+260.00",
-      "stock_trade_value": 1334850000
+      "close_price": "2,700.00",
+      "change": "-165.00",
+      "stock_trade_value": 1949900000
     },
     {
       "code": "3583",
@@ -14520,9 +14520,9 @@
         }
       ],
       "rank": 241,
-      "close_price": "607.00",
-      "change": "+28.00",
-      "stock_trade_value": 33451938009
+      "close_price": "580.00",
+      "change": "-27.00",
+      "stock_trade_value": 20139877148
     },
     {
       "code": "2481",
@@ -21697,9 +21697,9 @@
         }
       ],
       "rank": 366,
-      "close_price": "315.50",
-      "change": "+28.50",
-      "stock_trade_value": 2763522000
+      "close_price": "313.00",
+      "change": "-2.50",
+      "stock_trade_value": 7760156000
     },
     {
       "code": "2233",
@@ -24431,9 +24431,9 @@
         }
       ],
       "rank": 420,
-      "close_price": "72.30",
-      "change": "+3.30",
-      "stock_trade_value": 2325228700
+      "close_price": "70.70",
+      "change": "-1.60",
+      "stock_trade_value": 1987463800
     },
     {
       "code": "3014",
@@ -24733,9 +24733,9 @@
         }
       ],
       "rank": 426,
-      "close_price": "325.50",
-      "change": "+29.50",
-      "stock_trade_value": 2975329000
+      "close_price": "304.00",
+      "change": "-21.50",
+      "stock_trade_value": 3304992000
     },
     {
       "code": "4961",
@@ -31406,9 +31406,9 @@
         }
       ],
       "rank": 567,
-      "close_price": "174.50",
+      "close_price": "175.00",
       "change": "+0.50",
-      "stock_trade_value": 1781481000
+      "stock_trade_value": 1754576000
     },
     {
       "code": "2342",
