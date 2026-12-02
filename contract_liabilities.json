@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026-12-02T19:02:54.317449+08:00",
+  "updateTime": "2026-12-02T20:00:05.872547+08:00",
   "tradeDate": "2026-12-02",
   "totalScanned": 300,
   "totalMatched": 46,
@@ -221,7 +221,7 @@
       "market": "tpex",
       "close": 283.5,
       "change": -11.5,
-      "capital_yi": 12.14,
+      "capital_yi": 12.15,
       "trade_val_yi": 16.01,
       "latest_report_date": "2026-06-30",
       "latest_contract_liab_yi": 0.71,
