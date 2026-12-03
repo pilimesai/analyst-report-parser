@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026-12-03 23:11:03",
+  "updateTime": "2026-12-03 23:15:17",
   "totalFunds": 14,
   "funds": [
     {
@@ -509,9 +509,9 @@
       "maxRatio": 1.18
     },
     {
-      "symbol": "3702",
-      "name": "大聯大",
-      "industry": "電子通路",
+      "symbol": "8016",
+      "name": "矽創",
+      "industry": "半導體業",
       "funds": [
         {
           "fundSymbol": "00982A",
@@ -523,9 +523,9 @@
       "maxRatio": 1.11
     },
     {
-      "symbol": "8016",
-      "name": "矽創",
-      "industry": "半導體業",
+      "symbol": "3702",
+      "name": "大聯大",
+      "industry": "電子通路",
       "funds": [
         {
           "fundSymbol": "00982A",
