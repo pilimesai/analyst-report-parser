@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026-12-05 05:04:09",
+  "updateTime": "2026-12-05 21:58:22",
   "tradeDate": "2026-12-04",
   "totalStocks": 706,
   "totalCallValue": 2705838000,
@@ -21636,7 +21636,7 @@
       "max_single_warrant_wan": 17.5,
       "max_single_warrant_name": "星宇國票68購01",
       "max_single_warrant_code": "081082",
-      "max_single_warrant_strike": "28.0000",
+      "max_single_warrant_strike": "27.6200",
       "max_single_warrant_expiry": "2027-08-18",
       "top_warrants": [
         {
@@ -21644,7 +21644,7 @@
           "name": "星宇國票68購01",
           "value": 175100,
           "volume": 180000,
-          "strike": "28.0000",
+          "strike": "27.6200",
           "expiry": "2027-08-18"
         },
         {
@@ -21652,7 +21652,7 @@
           "name": "星宇永豐65購01",
           "value": 470,
           "volume": 1000,
-          "strike": "31.5700",
+          "strike": "31.1500",
           "expiry": "2027-05-05"
         }
       ],
