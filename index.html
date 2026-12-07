@@ -3453,8 +3453,11 @@
                 <div class="reports-section" style="margin-top: 0; min-width: 0; width: 100%; display: flex; flex-direction: column; gap: 1rem;">
                     <div class="section-header" style="flex-wrap: wrap; gap: 0.75rem; align-items: center;">
                         <div style="min-width: 240px; flex: 1;">
-                            <h2 style="font-size: 1.25rem;">🎯 主動型 ETF 獨家重押篩選</h2>
-                            <p style="font-size:0.82rem; color:var(--text-secondary); margin-top:4px; line-height: 1.4;">統計各檔股票被主動型 ETF 持有之檔數（由少到多），找出經理人獨門重押且籌碼集中的潛力股</p>
+                            <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap;">
+                                <h2 style="font-size: 1.25rem; margin: 0;">🎯 主動型 ETF 獨家重押篩選</h2>
+                                <span id="etf-data-date-badge" style="font-size: 0.78rem; padding: 0.2rem 0.65rem; background: rgba(56, 189, 248, 0.15); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 9999px; font-weight: 700; white-space: nowrap;">📅 資料日期：—</span>
+                            </div>
+                            <p style="font-size:0.82rem; color:var(--text-secondary); margin-top:4px; line-height: 1.4;">統計各檔股票被主動型 ETF 持有之檔數（由少到多），找出經理人獨門重押且籌碼集中的潛力股 <span id="etf-update-time-text" style="color:#64748b; font-size:0.75rem; margin-left:6px;"></span></p>
                         </div>
                         <div class="action-buttons" style="flex-shrink: 0;">
                             <button class="btn" id="export-etf-json-btn">📤 導出 JSON</button>
@@ -3804,11 +3807,14 @@
                             
                             activeEtfFundsList = (payload.funds || []).filter(f => !ACTIVE_ETF_EXCLUDED.includes(f.symbol));
                             activeEtfStocksData.sort((a, b) => a.funds.length - b.funds.length || b.maxRatio - a.maxRatio);
+                            activeEtfDataDate = payload.dataDate || (payload.updateTime ? String(payload.updateTime).slice(0, 10) : '');
+                            activeEtfUpdateTime = payload.updateTime || new Date().toISOString();
                             
                             localStorage.setItem('active_etf_cache', JSON.stringify({
                                 funds: activeEtfFundsList,
                                 stocks: activeEtfStocksData,
-                                updateTime: payload.updateTime || new Date().toISOString()
+                                dataDate: activeEtfDataDate,
+                                updateTime: activeEtfUpdateTime
                             }));
                             
                             scheduleTabRender('active-etf', renderActiveEtfView);
@@ -3976,6 +3982,8 @@
                             return s;
                         }).filter(s => s.funds.length > 0);
                         activeEtfFundsList = (savedEtf.funds || []).filter(f => !ACTIVE_ETF_EXCLUDED.includes(f.symbol));
+                        activeEtfDataDate = savedEtf.dataDate || (savedEtf.updateTime ? String(savedEtf.updateTime).slice(0, 10) : '');
+                        activeEtfUpdateTime = savedEtf.updateTime || '';
                         activeEtfStocksData.sort((a, b) => a.funds.length - b.funds.length || b.maxRatio - a.maxRatio);
                         scheduleTabRender('active-etf', renderActiveEtfView);
                     }
@@ -7349,6 +7357,8 @@ JSON 欄位：
         let activeEtfStocksData = [];
         let activeEtfFundsList = [];
         let activeEtfFilter = 'all';
+        let activeEtfDataDate = '';
+        let activeEtfUpdateTime = '';
 
         async function fetchGoalStarActiveFunds(preferCloud = false) {
             const progressContainer = document.getElementById('etf-progress-container');
@@ -7397,11 +7407,14 @@ JSON 欄位：
                                     
                                     activeEtfFundsList = (payload.funds || []).filter(f => !EXCLUDED_ETFS.includes(f.symbol));
                                     activeEtfStocksData.sort((a, b) => a.funds.length - b.funds.length || b.maxRatio - a.maxRatio);
+                                    activeEtfDataDate = payload.dataDate || (payload.updateTime ? String(payload.updateTime).slice(0, 10) : '');
+                                    activeEtfUpdateTime = payload.updateTime || new Date().toISOString();
                                     
                                     localStorage.setItem('active_etf_cache', JSON.stringify({
                                         funds: activeEtfFundsList,
                                         stocks: activeEtfStocksData,
-                                        updateTime: payload.updateTime || new Date().toISOString()
+                                        dataDate: activeEtfDataDate,
+                                        updateTime: activeEtfUpdateTime
                                     }));
                                     
                                     updateEtfProgress(100, "✅ 成功獲取最新主動型 ETF 資料！");
@@ -7483,6 +7496,9 @@ JSON 欄位：
 
                         if (sharesData && sharesData.items) {
                             for (const item of sharesData.items) {
+                                if (item.date && String(item.date) > (activeEtfDataDate || '')) {
+                                    activeEtfDataDate = String(item.date).slice(0, 10);
+                                }
                                 const sid = item.stock_symbol;
                                 const ratio = parseFloat(item.ratio) || 0;
                                 if (!sid || ratio <= 1.0) continue; // 權重要超過 1% 才留下
@@ -7527,10 +7543,13 @@ JSON 欄位：
                 activeEtfStocksData.sort((a, b) => a.funds.length - b.funds.length || b.maxRatio - a.maxRatio);
 
                 // 儲存至本地快取
+                activeEtfUpdateTime = new Date().toISOString();
+                if (!activeEtfDataDate) activeEtfDataDate = activeEtfUpdateTime.slice(0, 10);
                 localStorage.setItem('active_etf_cache', JSON.stringify({
                     funds: activeEtfFundsList,
                     stocks: activeEtfStocksData,
-                    updateTime: new Date().toISOString()
+                    dataDate: activeEtfDataDate,
+                    updateTime: activeEtfUpdateTime
                 }));
 
                 updateEtfProgress(100, "✅ 主動型 ETF 資料抓取與篩選完畢！");
@@ -7643,6 +7662,17 @@ ${text.slice(0, 30000)}`;
             const statStocks = document.getElementById('etf-stat-stocks');
             const statSingle = document.getElementById('etf-stat-single');
             const statDouble = document.getElementById('etf-stat-double');
+            const dateBadge = document.getElementById('etf-data-date-badge');
+            const updateTimeText = document.getElementById('etf-update-time-text');
+
+            if (dateBadge) {
+                const displayDate = activeEtfDataDate || (activeEtfUpdateTime ? String(activeEtfUpdateTime).slice(0, 10) : '—');
+                dateBadge.innerText = `📅 資料日期：${displayDate}`;
+            }
+            if (updateTimeText) {
+                const ut = activeEtfUpdateTime ? String(activeEtfUpdateTime).replace('T', ' ').slice(0, 16) : '';
+                updateTimeText.innerText = ut ? `(最後更新：${ut})` : '';
+            }
 
             const countAll = document.getElementById('count-all');
             const count1 = document.getElementById('count-1');

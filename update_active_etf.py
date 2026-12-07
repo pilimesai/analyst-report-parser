@@ -109,6 +109,7 @@ def fetch_goal_star_data():
     }
 
     stock_map = {}
+    fund_dates = set()
     for idx, fund in enumerate(filtered_funds, 1):
         sym = fund.get('symbol')
         name = fund.get('name', '')
@@ -119,6 +120,11 @@ def fetch_goal_star_data():
             with urllib.request.urlopen(f_req, timeout=15) as f_resp:
                 shares_data = json.loads(f_resp.read().decode('utf-8'))
                 items = shares_data.get('items', [])
+                etf_dates = [str(it.get('date', '')).strip() for it in items if it.get('date')]
+                if etf_dates:
+                    etf_latest = max(etf_dates)
+                    fund['dataDate'] = etf_latest
+                    fund_dates.add(etf_latest)
                 for item in items:
                     sid = str(item.get('stock_symbol', '')).strip()
                     sname = str(item.get('stock_name', '')).strip()
@@ -164,7 +170,9 @@ def fetch_goal_star_data():
     # 最少 ETF 持有數優先，次依最高單一權重排序
     stocks_list.sort(key=lambda s: (len(s['funds']), -s['maxRatio']))
     
+    latest_data_date = max(fund_dates) if fund_dates else datetime.datetime.now(TZ_TW).strftime('%Y-%m-%d')
     output_payload = {
+        'dataDate': latest_data_date,
         'updateTime': datetime.datetime.now(TZ_TW).strftime('%Y-%m-%d %H:%M:%S'),
         'totalFunds': len(filtered_funds),
         'funds': filtered_funds,

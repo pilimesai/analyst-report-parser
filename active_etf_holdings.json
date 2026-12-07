@@ -1,5 +1,6 @@
 {
-  "updateTime": "2026-12-08 00:14:24",
+  "dataDate": "2026-12-07",
+  "updateTime": "2026-12-08 00:16:07",
   "totalFunds": 14,
   "funds": [
     {
@@ -7,98 +8,112 @@
       "name": "主動國泰動能高息",
       "fund_type": "active",
       "manager": "梁恩溢",
-      "has_foreign": false
+      "has_foreign": false,
+      "dataDate": "2026-12-07"
     },
     {
       "symbol": "00401A",
       "name": "主動摩根台灣鑫收",
       "fund_type": "active",
       "manager": "沈馨/魏伯宇",
-      "has_foreign": false
+      "has_foreign": false,
+      "dataDate": "2026-12-07"
     },
     {
       "symbol": "00403A",
       "name": "主動統一升級50",
       "fund_type": "active",
       "manager": "張哲瑋",
-      "has_foreign": false
+      "has_foreign": false,
+      "dataDate": "2026-12-07"
     },
     {
       "symbol": "00980A",
       "name": "主動野村臺灣優選",
       "fund_type": "active",
       "manager": "游景德",
-      "has_foreign": false
+      "has_foreign": false,
+      "dataDate": "2026-12-07"
     },
     {
       "symbol": "00981A",
       "name": "主動統一台股增長",
       "fund_type": "active",
       "manager": "陳釧瑤",
-      "has_foreign": false
+      "has_foreign": false,
+      "dataDate": "2026-12-07"
     },
     {
       "symbol": "00982A",
       "name": "主動群益台灣強棒",
       "fund_type": "active",
       "manager": "陳沅易",
-      "has_foreign": false
+      "has_foreign": false,
+      "dataDate": "2026-12-07"
     },
     {
       "symbol": "00985A",
       "name": "主動野村台灣50",
       "fund_type": "active",
       "manager": "林浩詳",
-      "has_foreign": false
+      "has_foreign": false,
+      "dataDate": "2026-12-07"
     },
     {
       "symbol": "00987A",
       "name": "主動台新優勢成長",
       "fund_type": "active",
       "manager": "魏永祥",
-      "has_foreign": false
+      "has_foreign": false,
+      "dataDate": "2026-12-07"
     },
     {
       "symbol": "00991A",
       "name": "主動復華未來50",
       "fund_type": "active",
       "manager": "呂宏宇",
-      "has_foreign": false
+      "has_foreign": false,
+      "dataDate": "2026-12-07"
     },
     {
       "symbol": "00992A",
       "name": "主動群益科技創新",
       "fund_type": "active",
       "manager": "陳朝政",
-      "has_foreign": false
+      "has_foreign": false,
+      "dataDate": "2026-12-07"
     },
     {
       "symbol": "00993A",
       "name": "主動安聯台灣",
       "fund_type": "active",
       "manager": "施政廷",
-      "has_foreign": false
+      "has_foreign": false,
+      "dataDate": "2026-12-07"
     },
     {
       "symbol": "00994A",
       "name": "主動第一金台股優",
       "fund_type": "active",
       "manager": "張正中",
-      "has_foreign": false
+      "has_foreign": false,
+      "dataDate": "2026-12-07"
     },
     {
       "symbol": "00995A",
       "name": "主動中信台灣卓越",
       "fund_type": "active",
       "manager": "張書廷",
-      "has_foreign": false
+      "has_foreign": false,
+      "dataDate": "2026-12-07"
     },
     {
       "symbol": "00996A",
       "name": "主動兆豐台灣豐收",
       "fund_type": "active",
       "manager": "王仲良",
-      "has_foreign": false
+      "has_foreign": false,
+      "dataDate": "2026-12-07"
     }
   ],
   "stocks": [
