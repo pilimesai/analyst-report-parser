@@ -1,6 +1,6 @@
 {
-  "dataDate": "2026-12-08",
-  "updateTime": "2026-12-09 07:43:45",
+  "dataDate": "2026-12-09",
+  "updateTime": "2026-12-09 22:51:18",
   "totalFunds": 14,
   "funds": [
     {
@@ -9,7 +9,7 @@
       "fund_type": "active",
       "manager": "梁恩溢",
       "has_foreign": false,
-      "dataDate": "2026-12-08"
+      "dataDate": "2026-12-09"
     },
     {
       "symbol": "00401A",
@@ -17,7 +17,7 @@
       "fund_type": "active",
       "manager": "沈馨/魏伯宇",
       "has_foreign": false,
-      "dataDate": "2026-12-08"
+      "dataDate": "2026-12-09"
     },
     {
       "symbol": "00403A",
@@ -25,7 +25,7 @@
       "fund_type": "active",
       "manager": "張哲瑋",
       "has_foreign": false,
-      "dataDate": "2026-12-08"
+      "dataDate": "2026-12-09"
     },
     {
       "symbol": "00980A",
@@ -33,7 +33,7 @@
       "fund_type": "active",
       "manager": "游景德",
       "has_foreign": false,
-      "dataDate": "2026-12-08"
+      "dataDate": "2026-12-09"
     },
     {
       "symbol": "00981A",
@@ -41,7 +41,7 @@
       "fund_type": "active",
       "manager": "陳釧瑤",
       "has_foreign": false,
-      "dataDate": "2026-12-08"
+      "dataDate": "2026-12-09"
     },
     {
       "symbol": "00982A",
@@ -49,7 +49,7 @@
       "fund_type": "active",
       "manager": "陳沅易",
       "has_foreign": false,
-      "dataDate": "2026-12-08"
+      "dataDate": "2026-12-09"
     },
     {
       "symbol": "00985A",
@@ -57,7 +57,7 @@
       "fund_type": "active",
       "manager": "林浩詳",
       "has_foreign": false,
-      "dataDate": "2026-12-08"
+      "dataDate": "2026-12-09"
     },
     {
       "symbol": "00987A",
@@ -65,7 +65,7 @@
       "fund_type": "active",
       "manager": "魏永祥",
       "has_foreign": false,
-      "dataDate": "2026-12-08"
+      "dataDate": "2026-12-09"
     },
     {
       "symbol": "00991A",
@@ -73,7 +73,7 @@
       "fund_type": "active",
       "manager": "呂宏宇",
       "has_foreign": false,
-      "dataDate": "2026-12-08"
+      "dataDate": "2026-12-09"
     },
     {
       "symbol": "00992A",
@@ -81,7 +81,7 @@
       "fund_type": "active",
       "manager": "陳朝政",
       "has_foreign": false,
-      "dataDate": "2026-12-08"
+      "dataDate": "2026-12-09"
     },
     {
       "symbol": "00993A",
@@ -89,7 +89,7 @@
       "fund_type": "active",
       "manager": "施政廷",
       "has_foreign": false,
-      "dataDate": "2026-12-08"
+      "dataDate": "2026-12-09"
     },
     {
       "symbol": "00994A",
@@ -97,7 +97,7 @@
       "fund_type": "active",
       "manager": "張正中",
       "has_foreign": false,
-      "dataDate": "2026-12-08"
+      "dataDate": "2026-12-09"
     },
     {
       "symbol": "00995A",
@@ -105,7 +105,7 @@
       "fund_type": "active",
       "manager": "張書廷",
       "has_foreign": false,
-      "dataDate": "2026-12-08"
+      "dataDate": "2026-12-09"
     },
     {
       "symbol": "00996A",
@@ -113,7 +113,7 @@
       "fund_type": "active",
       "manager": "王仲良",
       "has_foreign": false,
-      "dataDate": "2026-12-08"
+      "dataDate": "2026-12-09"
     }
   ],
   "stocks": [
@@ -125,11 +125,11 @@
         {
           "fundSymbol": "00982A",
           "fundName": "主動群益台灣強棒",
-          "ratio": 5.78
+          "ratio": 5.84
         }
       ],
-      "totalRatio": 5.78,
-      "maxRatio": 5.78
+      "totalRatio": 5.84,
+      "maxRatio": 5.84
     },
     {
       "symbol": "8358",
@@ -139,11 +139,11 @@
         {
           "fundSymbol": "00987A",
           "fundName": "主動台新優勢成長",
-          "ratio": 3.22
+          "ratio": 3.16
         }
       ],
-      "totalRatio": 3.22,
-      "maxRatio": 3.22
+      "totalRatio": 3.16,
+      "maxRatio": 3.16
     },
     {
       "symbol": "6442",
@@ -153,11 +153,11 @@
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 2.95
+          "ratio": 3.01
         }
       ],
-      "totalRatio": 2.95,
-      "maxRatio": 2.95
+      "totalRatio": 3.01,
+      "maxRatio": 3.01
     },
     {
       "symbol": "1477",
@@ -167,39 +167,11 @@
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 2.94
+          "ratio": 2.88
         }
       ],
-      "totalRatio": 2.94,
-      "maxRatio": 2.94
-    },
-    {
-      "symbol": "1476",
-      "name": "儒鴻",
-      "industry": "成衣製造",
-      "funds": [
-        {
-          "fundSymbol": "00401A",
-          "fundName": "主動摩根台灣鑫收",
-          "ratio": 2.53
-        }
-      ],
-      "totalRatio": 2.53,
-      "maxRatio": 2.53
-    },
-    {
-      "symbol": "6672",
-      "name": "騰輝電子-KY",
-      "industry": "電子零組件",
-      "funds": [
-        {
-          "fundSymbol": "00982A",
-          "fundName": "主動群益台灣強棒",
-          "ratio": 2.46
-        }
-      ],
-      "totalRatio": 2.46,
-      "maxRatio": 2.46
+      "totalRatio": 2.88,
+      "maxRatio": 2.88
     },
     {
       "symbol": "2379",
@@ -209,39 +181,39 @@
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 2.36
+          "ratio": 2.57
         }
       ],
-      "totalRatio": 2.36,
-      "maxRatio": 2.36
+      "totalRatio": 2.57,
+      "maxRatio": 2.57
     },
     {
-      "symbol": "6515",
-      "name": "穎崴",
-      "industry": "半導體業",
+      "symbol": "6672",
+      "name": "騰輝電子-KY",
+      "industry": "電子零組件",
       "funds": [
         {
-          "fundSymbol": "00987A",
-          "fundName": "主動台新優勢成長",
-          "ratio": 2.32
+          "fundSymbol": "00982A",
+          "fundName": "主動群益台灣強棒",
+          "ratio": 2.44
         }
       ],
-      "totalRatio": 2.32,
-      "maxRatio": 2.32
+      "totalRatio": 2.44,
+      "maxRatio": 2.44
     },
     {
-      "symbol": "6770",
-      "name": "力積電",
-      "industry": "半導體業",
+      "symbol": "1476",
+      "name": "儒鴻",
+      "industry": "成衣製造",
       "funds": [
         {
-          "fundSymbol": "00996A",
-          "fundName": "主動兆豐台灣豐收",
-          "ratio": 2.29
+          "fundSymbol": "00401A",
+          "fundName": "主動摩根台灣鑫收",
+          "ratio": 2.43
         }
       ],
-      "totalRatio": 2.29,
-      "maxRatio": 2.29
+      "totalRatio": 2.43,
+      "maxRatio": 2.43
     },
     {
       "symbol": "2472",
@@ -265,11 +237,11 @@
         {
           "fundSymbol": "00982A",
           "fundName": "主動群益台灣強棒",
-          "ratio": 2.1
+          "ratio": 2.11
         }
       ],
-      "totalRatio": 2.1,
-      "maxRatio": 2.1
+      "totalRatio": 2.11,
+      "maxRatio": 2.11
     },
     {
       "symbol": "2886",
@@ -279,11 +251,11 @@
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 2.07
+          "ratio": 2.05
         }
       ],
-      "totalRatio": 2.07,
-      "maxRatio": 2.07
+      "totalRatio": 2.05,
+      "maxRatio": 2.05
     },
     {
       "symbol": "5904",
@@ -293,11 +265,11 @@
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.81
+          "ratio": 1.96
         }
       ],
-      "totalRatio": 1.81,
-      "maxRatio": 1.81
+      "totalRatio": 1.96,
+      "maxRatio": 1.96
     },
     {
       "symbol": "1605",
@@ -307,11 +279,11 @@
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 1.8
+          "ratio": 1.79
         }
       ],
-      "totalRatio": 1.8,
-      "maxRatio": 1.8
+      "totalRatio": 1.79,
+      "maxRatio": 1.79
     },
     {
       "symbol": "5347",
@@ -321,25 +293,11 @@
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.78
+          "ratio": 1.74
         }
       ],
-      "totalRatio": 1.78,
-      "maxRatio": 1.78
-    },
-    {
-      "symbol": "2881",
-      "name": "富邦金",
-      "industry": "人壽保險",
-      "funds": [
-        {
-          "fundSymbol": "00401A",
-          "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.55
-        }
-      ],
-      "totalRatio": 1.55,
-      "maxRatio": 1.55
+      "totalRatio": 1.74,
+      "maxRatio": 1.74
     },
     {
       "symbol": "2395",
@@ -349,11 +307,39 @@
         {
           "fundSymbol": "00982A",
           "fundName": "主動群益台灣強棒",
-          "ratio": 1.49
+          "ratio": 1.57
         }
       ],
-      "totalRatio": 1.49,
-      "maxRatio": 1.49
+      "totalRatio": 1.57,
+      "maxRatio": 1.57
+    },
+    {
+      "symbol": "6271",
+      "name": "同欣電",
+      "industry": "半導體設備與材料",
+      "funds": [
+        {
+          "fundSymbol": "00995A",
+          "fundName": "主動中信台灣卓越",
+          "ratio": 1.53
+        }
+      ],
+      "totalRatio": 1.53,
+      "maxRatio": 1.53
+    },
+    {
+      "symbol": "2881",
+      "name": "富邦金",
+      "industry": "人壽保險",
+      "funds": [
+        {
+          "fundSymbol": "00401A",
+          "fundName": "主動摩根台灣鑫收",
+          "ratio": 1.51
+        }
+      ],
+      "totalRatio": 1.51,
+      "maxRatio": 1.51
     },
     {
       "symbol": "8299",
@@ -377,11 +363,11 @@
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.42
+          "ratio": 1.38
         }
       ],
-      "totalRatio": 1.42,
-      "maxRatio": 1.42
+      "totalRatio": 1.38,
+      "maxRatio": 1.38
     },
     {
       "symbol": "7788",
@@ -405,44 +391,16 @@
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 1.36
+          "ratio": 1.37
         }
       ],
-      "totalRatio": 1.36,
-      "maxRatio": 1.36
+      "totalRatio": 1.37,
+      "maxRatio": 1.37
     },
     {
       "symbol": "2313",
       "name": "華通",
       "industry": "電子零組件",
-      "funds": [
-        {
-          "fundSymbol": "00401A",
-          "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.35
-        }
-      ],
-      "totalRatio": 1.35,
-      "maxRatio": 1.35
-    },
-    {
-      "symbol": "2610",
-      "name": "華航",
-      "industry": "航空業",
-      "funds": [
-        {
-          "fundSymbol": "00985A",
-          "fundName": "主動野村台灣50",
-          "ratio": 1.3
-        }
-      ],
-      "totalRatio": 1.3,
-      "maxRatio": 1.3
-    },
-    {
-      "symbol": "2890",
-      "name": "永豐金",
-      "industry": "銀行業",
       "funds": [
         {
           "fundSymbol": "00401A",
@@ -468,18 +426,32 @@
       "maxRatio": 1.26
     },
     {
-      "symbol": "6505",
-      "name": "台塑化",
-      "industry": "油品煉製",
+      "symbol": "2610",
+      "name": "華航",
+      "industry": "航空業",
       "funds": [
         {
-          "fundSymbol": "00993A",
-          "fundName": "主動安聯台灣",
+          "fundSymbol": "00985A",
+          "fundName": "主動野村台灣50",
           "ratio": 1.26
         }
       ],
       "totalRatio": 1.26,
       "maxRatio": 1.26
+    },
+    {
+      "symbol": "2890",
+      "name": "永豐金",
+      "industry": "銀行業",
+      "funds": [
+        {
+          "fundSymbol": "00401A",
+          "fundName": "主動摩根台灣鑫收",
+          "ratio": 1.23
+        }
+      ],
+      "totalRatio": 1.23,
+      "maxRatio": 1.23
     },
     {
       "symbol": "2883",
@@ -489,11 +461,25 @@
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.24
+          "ratio": 1.22
         }
       ],
-      "totalRatio": 1.24,
-      "maxRatio": 1.24
+      "totalRatio": 1.22,
+      "maxRatio": 1.22
+    },
+    {
+      "symbol": "6505",
+      "name": "台塑化",
+      "industry": "油品煉製",
+      "funds": [
+        {
+          "fundSymbol": "00993A",
+          "fundName": "主動安聯台灣",
+          "ratio": 1.21
+        }
+      ],
+      "totalRatio": 1.21,
+      "maxRatio": 1.21
     },
     {
       "symbol": "3702",
@@ -503,11 +489,25 @@
         {
           "fundSymbol": "00982A",
           "fundName": "主動群益台灣強棒",
-          "ratio": 1.18
+          "ratio": 1.2
         }
       ],
-      "totalRatio": 1.18,
-      "maxRatio": 1.18
+      "totalRatio": 1.2,
+      "maxRatio": 1.2
+    },
+    {
+      "symbol": "6770",
+      "name": "力積電",
+      "industry": "半導體業",
+      "funds": [
+        {
+          "fundSymbol": "00996A",
+          "fundName": "主動兆豐台灣豐收",
+          "ratio": 1.17
+        }
+      ],
+      "totalRatio": 1.17,
+      "maxRatio": 1.17
     },
     {
       "symbol": "3026",
@@ -517,11 +517,25 @@
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 1.11
+          "ratio": 1.08
         }
       ],
-      "totalRatio": 1.11,
-      "maxRatio": 1.11
+      "totalRatio": 1.08,
+      "maxRatio": 1.08
+    },
+    {
+      "symbol": "5536",
+      "name": "聖暉*",
+      "industry": "營造工程",
+      "funds": [
+        {
+          "fundSymbol": "00982A",
+          "fundName": "主動群益台灣強棒",
+          "ratio": 1.06
+        }
+      ],
+      "totalRatio": 1.06,
+      "maxRatio": 1.06
     },
     {
       "symbol": "6531",
@@ -531,16 +545,16 @@
         {
           "fundSymbol": "00982A",
           "fundName": "主動群益台灣強棒",
-          "ratio": 5.8
+          "ratio": 5.1
         },
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 3.02
+          "ratio": 2.95
         }
       ],
-      "totalRatio": 8.82,
-      "maxRatio": 5.8
+      "totalRatio": 8.05,
+      "maxRatio": 5.1
     },
     {
       "symbol": "6278",
@@ -550,16 +564,16 @@
         {
           "fundSymbol": "00996A",
           "fundName": "主動兆豐台灣豐收",
-          "ratio": 3.8
+          "ratio": 3.91
         },
         {
           "fundSymbol": "00400A",
           "fundName": "主動國泰動能高息",
-          "ratio": 2.26
+          "ratio": 2.3
         }
       ],
-      "totalRatio": 6.06,
-      "maxRatio": 3.8
+      "totalRatio": 6.21,
+      "maxRatio": 3.91
     },
     {
       "symbol": "1815",
@@ -569,16 +583,16 @@
         {
           "fundSymbol": "00987A",
           "fundName": "主動台新優勢成長",
-          "ratio": 3.65
+          "ratio": 3.6
         },
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 3.6
+          "ratio": 3.51
         }
       ],
-      "totalRatio": 7.25,
-      "maxRatio": 3.65
+      "totalRatio": 7.11,
+      "maxRatio": 3.6
     },
     {
       "symbol": "3036",
@@ -588,16 +602,16 @@
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 3.11
+          "ratio": 3.08
         },
         {
           "fundSymbol": "00400A",
           "fundName": "主動國泰動能高息",
-          "ratio": 1.28
+          "ratio": 1.27
         }
       ],
-      "totalRatio": 4.39,
-      "maxRatio": 3.11
+      "totalRatio": 4.35,
+      "maxRatio": 3.08
     },
     {
       "symbol": "2317",
@@ -626,16 +640,16 @@
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 2.44
+          "ratio": 2.42
         },
         {
           "fundSymbol": "00400A",
           "fundName": "主動國泰動能高息",
-          "ratio": 1.24
+          "ratio": 1.23
         }
       ],
-      "totalRatio": 3.68,
-      "maxRatio": 2.44
+      "totalRatio": 3.65,
+      "maxRatio": 2.42
     },
     {
       "symbol": "2603",
@@ -645,16 +659,16 @@
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 2.15
+          "ratio": 2.35
         },
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 1.36
+          "ratio": 1.4
         }
       ],
-      "totalRatio": 3.51,
-      "maxRatio": 2.15
+      "totalRatio": 3.75,
+      "maxRatio": 2.35
     },
     {
       "symbol": "3529",
@@ -664,54 +678,16 @@
         {
           "fundSymbol": "00400A",
           "fundName": "主動國泰動能高息",
-          "ratio": 2.14
+          "ratio": 2.28
         },
         {
           "fundSymbol": "00991A",
           "fundName": "主動復華未來50",
-          "ratio": 1.56
+          "ratio": 1.67
         }
       ],
-      "totalRatio": 3.7,
-      "maxRatio": 2.14
-    },
-    {
-      "symbol": "2455",
-      "name": "全新",
-      "industry": "半導體設備與材料",
-      "funds": [
-        {
-          "fundSymbol": "00987A",
-          "fundName": "主動台新優勢成長",
-          "ratio": 2.12
-        },
-        {
-          "fundSymbol": "00982A",
-          "fundName": "主動群益台灣強棒",
-          "ratio": 1.43
-        }
-      ],
-      "totalRatio": 3.55,
-      "maxRatio": 2.12
-    },
-    {
-      "symbol": "1560",
-      "name": "中砂",
-      "industry": "工具五金",
-      "funds": [
-        {
-          "fundSymbol": "00992A",
-          "fundName": "主動群益科技創新",
-          "ratio": 1.93
-        },
-        {
-          "fundSymbol": "00995A",
-          "fundName": "主動中信台灣卓越",
-          "ratio": 1.43
-        }
-      ],
-      "totalRatio": 3.36,
-      "maxRatio": 1.93
+      "totalRatio": 3.95,
+      "maxRatio": 2.28
     },
     {
       "symbol": "2884",
@@ -721,16 +697,54 @@
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.89
+          "ratio": 2.18
         },
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 1.28
+          "ratio": 1.31
         }
       ],
-      "totalRatio": 3.17,
-      "maxRatio": 1.89
+      "totalRatio": 3.49,
+      "maxRatio": 2.18
+    },
+    {
+      "symbol": "2455",
+      "name": "全新",
+      "industry": "半導體設備與材料",
+      "funds": [
+        {
+          "fundSymbol": "00987A",
+          "fundName": "主動台新優勢成長",
+          "ratio": 2.1
+        },
+        {
+          "fundSymbol": "00982A",
+          "fundName": "主動群益台灣強棒",
+          "ratio": 1.42
+        }
+      ],
+      "totalRatio": 3.52,
+      "maxRatio": 2.1
+    },
+    {
+      "symbol": "1560",
+      "name": "中砂",
+      "industry": "工具五金",
+      "funds": [
+        {
+          "fundSymbol": "00992A",
+          "fundName": "主動群益科技創新",
+          "ratio": 1.94
+        },
+        {
+          "fundSymbol": "00995A",
+          "fundName": "主動中信台灣卓越",
+          "ratio": 1.53
+        }
+      ],
+      "totalRatio": 3.47,
+      "maxRatio": 1.94
     },
     {
       "symbol": "2360",
@@ -740,16 +754,16 @@
         {
           "fundSymbol": "00996A",
           "fundName": "主動兆豐台灣豐收",
-          "ratio": 1.82
+          "ratio": 1.81
         },
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.3
+          "ratio": 1.46
         }
       ],
-      "totalRatio": 3.12,
-      "maxRatio": 1.82
+      "totalRatio": 3.27,
+      "maxRatio": 1.81
     },
     {
       "symbol": "2382",
@@ -764,10 +778,10 @@
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 1.36
+          "ratio": 1.39
         }
       ],
-      "totalRatio": 3.05,
+      "totalRatio": 3.08,
       "maxRatio": 1.69
     },
     {
@@ -790,6 +804,25 @@
       "maxRatio": 1.61
     },
     {
+      "symbol": "6691",
+      "name": "洋基工程",
+      "industry": "營造工程",
+      "funds": [
+        {
+          "fundSymbol": "00982A",
+          "fundName": "主動群益台灣強棒",
+          "ratio": 1.45
+        },
+        {
+          "fundSymbol": "00995A",
+          "fundName": "主動中信台灣卓越",
+          "ratio": 1.15
+        }
+      ],
+      "totalRatio": 2.6,
+      "maxRatio": 1.45
+    },
+    {
       "symbol": "7828",
       "name": "創新服務",
       "industry": "特殊工業機械",
@@ -797,16 +830,16 @@
         {
           "fundSymbol": "00982A",
           "fundName": "主動群益台灣強棒",
-          "ratio": 1.43
+          "ratio": 1.36
         },
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.28
+          "ratio": 1.18
         }
       ],
-      "totalRatio": 2.71,
-      "maxRatio": 1.43
+      "totalRatio": 2.54,
+      "maxRatio": 1.36
     },
     {
       "symbol": "6187",
@@ -816,16 +849,16 @@
         {
           "fundSymbol": "00400A",
           "fundName": "主動國泰動能高息",
-          "ratio": 1.2
+          "ratio": 1.19
         },
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.09
+          "ratio": 1.07
         }
       ],
-      "totalRatio": 2.29,
-      "maxRatio": 1.2
+      "totalRatio": 2.26,
+      "maxRatio": 1.19
     },
     {
       "symbol": "6446",
@@ -835,16 +868,16 @@
         {
           "fundSymbol": "00995A",
           "fundName": "主動中信台灣卓越",
-          "ratio": 1.11
+          "ratio": 1.09
         },
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 1.08
+          "ratio": 1.06
         }
       ],
-      "totalRatio": 2.19,
-      "maxRatio": 1.11
+      "totalRatio": 2.15,
+      "maxRatio": 1.09
     },
     {
       "symbol": "4958",
@@ -854,7 +887,31 @@
         {
           "fundSymbol": "00996A",
           "fundName": "主動兆豐台灣豐收",
-          "ratio": 6.52
+          "ratio": 6.41
+        },
+        {
+          "fundSymbol": "00987A",
+          "fundName": "主動台新優勢成長",
+          "ratio": 3.16
+        },
+        {
+          "fundSymbol": "00991A",
+          "fundName": "主動復華未來50",
+          "ratio": 1.52
+        }
+      ],
+      "totalRatio": 11.09,
+      "maxRatio": 6.41
+    },
+    {
+      "symbol": "6510",
+      "name": "精測",
+      "industry": "半導體設備與材料",
+      "funds": [
+        {
+          "fundSymbol": "00996A",
+          "fundName": "主動兆豐台灣豐收",
+          "ratio": 5.31
         },
         {
           "fundSymbol": "00987A",
@@ -862,13 +919,13 @@
           "ratio": 3.21
         },
         {
-          "fundSymbol": "00991A",
-          "fundName": "主動復華未來50",
-          "ratio": 1.54
+          "fundSymbol": "00995A",
+          "fundName": "主動中信台灣卓越",
+          "ratio": 2.27
         }
       ],
-      "totalRatio": 11.27,
-      "maxRatio": 6.52
+      "totalRatio": 10.79,
+      "maxRatio": 5.31
     },
     {
       "symbol": "6213",
@@ -878,21 +935,21 @@
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 3.22
+          "ratio": 3.31
         },
         {
           "fundSymbol": "00982A",
           "fundName": "主動群益台灣強棒",
-          "ratio": 1.86
+          "ratio": 1.93
         },
         {
           "fundSymbol": "00996A",
           "fundName": "主動兆豐台灣豐收",
-          "ratio": 1.8
+          "ratio": 1.86
         }
       ],
-      "totalRatio": 6.88,
-      "maxRatio": 3.22
+      "totalRatio": 7.1,
+      "maxRatio": 3.31
     },
     {
       "symbol": "2408",
@@ -902,21 +959,21 @@
         {
           "fundSymbol": "00993A",
           "fundName": "主動安聯台灣",
-          "ratio": 2.75
+          "ratio": 2.66
         },
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 2.18
+          "ratio": 2.11
         },
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 1.07
+          "ratio": 1.03
         }
       ],
-      "totalRatio": 6.0,
-      "maxRatio": 2.75
+      "totalRatio": 5.8,
+      "maxRatio": 2.66
     },
     {
       "symbol": "2891",
@@ -926,21 +983,21 @@
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 2.35
+          "ratio": 2.55
         },
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 1.66
+          "ratio": 1.64
         },
         {
           "fundSymbol": "00400A",
           "fundName": "主動國泰動能高息",
-          "ratio": 1.44
+          "ratio": 1.42
         }
       ],
-      "totalRatio": 5.45,
-      "maxRatio": 2.35
+      "totalRatio": 5.61,
+      "maxRatio": 2.55
     },
     {
       "symbol": "2344",
@@ -950,21 +1007,45 @@
         {
           "fundSymbol": "00993A",
           "fundName": "主動安聯台灣",
-          "ratio": 2.23
+          "ratio": 2.22
         },
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 1.48
+          "ratio": 1.46
         },
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 1.2
+          "ratio": 1.19
         }
       ],
-      "totalRatio": 4.91,
-      "maxRatio": 2.23
+      "totalRatio": 4.87,
+      "maxRatio": 2.22
+    },
+    {
+      "symbol": "2376",
+      "name": "技嘉",
+      "industry": "電腦及週邊設備",
+      "funds": [
+        {
+          "fundSymbol": "00985A",
+          "fundName": "主動野村台灣50",
+          "ratio": 2.03
+        },
+        {
+          "fundSymbol": "00980A",
+          "fundName": "主動野村臺灣優選",
+          "ratio": 1.19
+        },
+        {
+          "fundSymbol": "00982A",
+          "fundName": "主動群益台灣強棒",
+          "ratio": 1.13
+        }
+      ],
+      "totalRatio": 4.35,
+      "maxRatio": 2.03
     },
     {
       "symbol": "3231",
@@ -979,39 +1060,15 @@
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 1.81
+          "ratio": 1.79
         },
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.8
+          "ratio": 1.75
         }
       ],
-      "totalRatio": 5.62,
-      "maxRatio": 2.01
-    },
-    {
-      "symbol": "2376",
-      "name": "技嘉",
-      "industry": "電腦及週邊設備",
-      "funds": [
-        {
-          "fundSymbol": "00985A",
-          "fundName": "主動野村台灣50",
-          "ratio": 2.01
-        },
-        {
-          "fundSymbol": "00980A",
-          "fundName": "主動野村臺灣優選",
-          "ratio": 1.18
-        },
-        {
-          "fundSymbol": "00982A",
-          "fundName": "主動群益台灣強棒",
-          "ratio": 1.11
-        }
-      ],
-      "totalRatio": 4.3,
+      "totalRatio": 5.55,
       "maxRatio": 2.01
     },
     {
@@ -1020,23 +1077,23 @@
       "industry": "通信網路",
       "funds": [
         {
+          "fundSymbol": "00401A",
+          "fundName": "主動摩根台灣鑫收",
+          "ratio": 1.55
+        },
+        {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 1.49
+          "ratio": 1.48
         },
         {
           "fundSymbol": "00982A",
           "fundName": "主動群益台灣強棒",
           "ratio": 1.3
-        },
-        {
-          "fundSymbol": "00401A",
-          "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.13
         }
       ],
-      "totalRatio": 3.92,
-      "maxRatio": 1.49
+      "totalRatio": 4.33,
+      "maxRatio": 1.55
     },
     {
       "symbol": "3105",
@@ -1046,55 +1103,26 @@
         {
           "fundSymbol": "00982A",
           "fundName": "主動群益台灣強棒",
-          "ratio": 10.14
+          "ratio": 10.04
         },
         {
           "fundSymbol": "00993A",
           "fundName": "主動安聯台灣",
-          "ratio": 6.34
+          "ratio": 6.23
         },
         {
           "fundSymbol": "00995A",
           "fundName": "主動中信台灣卓越",
-          "ratio": 1.17
+          "ratio": 1.15
         },
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 1.1
+          "ratio": 1.08
         }
       ],
-      "totalRatio": 18.75,
-      "maxRatio": 10.14
-    },
-    {
-      "symbol": "6510",
-      "name": "精測",
-      "industry": "半導體設備與材料",
-      "funds": [
-        {
-          "fundSymbol": "00996A",
-          "fundName": "主動兆豐台灣豐收",
-          "ratio": 5.38
-        },
-        {
-          "fundSymbol": "00987A",
-          "fundName": "主動台新優勢成長",
-          "ratio": 3.25
-        },
-        {
-          "fundSymbol": "00995A",
-          "fundName": "主動中信台灣卓越",
-          "ratio": 2.3
-        },
-        {
-          "fundSymbol": "00994A",
-          "fundName": "主動第一金台股優",
-          "ratio": 1.2
-        }
-      ],
-      "totalRatio": 12.13,
-      "maxRatio": 5.38
+      "totalRatio": 18.5,
+      "maxRatio": 10.04
     },
     {
       "symbol": "3044",
@@ -1104,26 +1132,26 @@
         {
           "fundSymbol": "00400A",
           "fundName": "主動國泰動能高息",
-          "ratio": 4.3
+          "ratio": 4.77
         },
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 2.46
+          "ratio": 2.73
         },
         {
           "fundSymbol": "00994A",
           "fundName": "主動第一金台股優",
-          "ratio": 2.11
+          "ratio": 2.34
         },
         {
           "fundSymbol": "00982A",
           "fundName": "主動群益台灣強棒",
-          "ratio": 2.02
+          "ratio": 2.26
         }
       ],
-      "totalRatio": 10.89,
-      "maxRatio": 4.3
+      "totalRatio": 12.1,
+      "maxRatio": 4.77
     },
     {
       "symbol": "2327",
@@ -1133,26 +1161,26 @@
         {
           "fundSymbol": "00996A",
           "fundName": "主動兆豐台灣豐收",
-          "ratio": 4.03
+          "ratio": 4.07
         },
         {
           "fundSymbol": "00981A",
           "fundName": "主動統一台股增長",
-          "ratio": 3.22
+          "ratio": 3.25
         },
         {
           "fundSymbol": "00403A",
           "fundName": "主動統一升級50",
-          "ratio": 2.72
+          "ratio": 2.73
         },
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 2.61
+          "ratio": 2.63
         }
       ],
-      "totalRatio": 12.58,
-      "maxRatio": 4.03
+      "totalRatio": 12.68,
+      "maxRatio": 4.07
     },
     {
       "symbol": "2303",
@@ -1162,55 +1190,26 @@
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 3.65
+          "ratio": 3.59
         },
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 2.12
+          "ratio": 2.05
         },
         {
           "fundSymbol": "00981A",
           "fundName": "主動統一台股增長",
-          "ratio": 2.05
+          "ratio": 2.03
         },
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 1.31
+          "ratio": 1.29
         }
       ],
-      "totalRatio": 9.13,
-      "maxRatio": 3.65
-    },
-    {
-      "symbol": "6805",
-      "name": "富世達",
-      "industry": "電腦及週邊設備",
-      "funds": [
-        {
-          "fundSymbol": "00987A",
-          "fundName": "主動台新優勢成長",
-          "ratio": 3.23
-        },
-        {
-          "fundSymbol": "00996A",
-          "fundName": "主動兆豐台灣豐收",
-          "ratio": 1.94
-        },
-        {
-          "fundSymbol": "00994A",
-          "fundName": "主動第一金台股優",
-          "ratio": 1.89
-        },
-        {
-          "fundSymbol": "00981A",
-          "fundName": "主動統一台股增長",
-          "ratio": 1.16
-        }
-      ],
-      "totalRatio": 8.22,
-      "maxRatio": 3.23
+      "totalRatio": 8.96,
+      "maxRatio": 3.59
     },
     {
       "symbol": "6526",
@@ -1220,12 +1219,12 @@
         {
           "fundSymbol": "00996A",
           "fundName": "主動兆豐台灣豐收",
-          "ratio": 3.18
+          "ratio": 3.21
         },
         {
           "fundSymbol": "00995A",
           "fundName": "主動中信台灣卓越",
-          "ratio": 1.31
+          "ratio": 1.51
         },
         {
           "fundSymbol": "00985A",
@@ -1235,11 +1234,40 @@
         {
           "fundSymbol": "00994A",
           "fundName": "主動第一金台股優",
-          "ratio": 1.04
+          "ratio": 1.05
         }
       ],
-      "totalRatio": 6.63,
-      "maxRatio": 3.18
+      "totalRatio": 6.87,
+      "maxRatio": 3.21
+    },
+    {
+      "symbol": "6805",
+      "name": "富世達",
+      "industry": "電腦及週邊設備",
+      "funds": [
+        {
+          "fundSymbol": "00987A",
+          "fundName": "主動台新優勢成長",
+          "ratio": 3.16
+        },
+        {
+          "fundSymbol": "00996A",
+          "fundName": "主動兆豐台灣豐收",
+          "ratio": 1.9
+        },
+        {
+          "fundSymbol": "00994A",
+          "fundName": "主動第一金台股優",
+          "ratio": 1.84
+        },
+        {
+          "fundSymbol": "00981A",
+          "fundName": "主動統一台股增長",
+          "ratio": 1.14
+        }
+      ],
+      "totalRatio": 8.04,
+      "maxRatio": 3.16
     },
     {
       "symbol": "6669",
@@ -1249,26 +1277,26 @@
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 2.84
+          "ratio": 2.83
         },
         {
           "fundSymbol": "00403A",
           "fundName": "主動統一升級50",
-          "ratio": 2.54
-        },
-        {
-          "fundSymbol": "00401A",
-          "fundName": "主動摩根台灣鑫收",
-          "ratio": 2.14
+          "ratio": 2.53
         },
         {
           "fundSymbol": "00995A",
           "fundName": "主動中信台灣卓越",
           "ratio": 2.12
+        },
+        {
+          "fundSymbol": "00401A",
+          "fundName": "主動摩根台灣鑫收",
+          "ratio": 2.09
         }
       ],
-      "totalRatio": 9.64,
-      "maxRatio": 2.84
+      "totalRatio": 9.57,
+      "maxRatio": 2.83
     },
     {
       "symbol": "7769",
@@ -1293,79 +1321,11 @@
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 1.24
+          "ratio": 1.23
         }
       ],
-      "totalRatio": 6.44,
+      "totalRatio": 6.43,
       "maxRatio": 2.3
-    },
-    {
-      "symbol": "3661",
-      "name": "世芯-KY",
-      "industry": "半導體業",
-      "funds": [
-        {
-          "fundSymbol": "00400A",
-          "fundName": "主動國泰動能高息",
-          "ratio": 4.01
-        },
-        {
-          "fundSymbol": "00992A",
-          "fundName": "主動群益科技創新",
-          "ratio": 3.81
-        },
-        {
-          "fundSymbol": "00994A",
-          "fundName": "主動第一金台股優",
-          "ratio": 2.65
-        },
-        {
-          "fundSymbol": "00996A",
-          "fundName": "主動兆豐台灣豐收",
-          "ratio": 2.13
-        },
-        {
-          "fundSymbol": "00995A",
-          "fundName": "主動中信台灣卓越",
-          "ratio": 1.63
-        }
-      ],
-      "totalRatio": 14.23,
-      "maxRatio": 4.01
-    },
-    {
-      "symbol": "3081",
-      "name": "聯亞",
-      "industry": "半導體設備與材料",
-      "funds": [
-        {
-          "fundSymbol": "00985A",
-          "fundName": "主動野村台灣50",
-          "ratio": 2.75
-        },
-        {
-          "fundSymbol": "00987A",
-          "fundName": "主動台新優勢成長",
-          "ratio": 2.73
-        },
-        {
-          "fundSymbol": "00980A",
-          "fundName": "主動野村臺灣優選",
-          "ratio": 1.75
-        },
-        {
-          "fundSymbol": "00992A",
-          "fundName": "主動群益科技創新",
-          "ratio": 1.24
-        },
-        {
-          "fundSymbol": "00993A",
-          "fundName": "主動安聯台灣",
-          "ratio": 1.2
-        }
-      ],
-      "totalRatio": 9.67,
-      "maxRatio": 2.75
     },
     {
       "symbol": "6274",
@@ -1375,31 +1335,60 @@
         {
           "fundSymbol": "00996A",
           "fundName": "主動兆豐台灣豐收",
-          "ratio": 1.96
+          "ratio": 1.87
         },
         {
           "fundSymbol": "00981A",
           "fundName": "主動統一台股增長",
-          "ratio": 1.95
+          "ratio": 1.86
         },
         {
           "fundSymbol": "00982A",
           "fundName": "主動群益台灣強棒",
-          "ratio": 1.57
+          "ratio": 1.5
         },
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 1.41
-        },
-        {
-          "fundSymbol": "00994A",
-          "fundName": "主動第一金台股優",
-          "ratio": 1.09
+          "ratio": 1.33
         }
       ],
-      "totalRatio": 7.98,
-      "maxRatio": 1.96
+      "totalRatio": 6.56,
+      "maxRatio": 1.87
+    },
+    {
+      "symbol": "3081",
+      "name": "聯亞",
+      "industry": "半導體設備與材料",
+      "funds": [
+        {
+          "fundSymbol": "00987A",
+          "fundName": "主動台新優勢成長",
+          "ratio": 2.85
+        },
+        {
+          "fundSymbol": "00985A",
+          "fundName": "主動野村台灣50",
+          "ratio": 2.84
+        },
+        {
+          "fundSymbol": "00980A",
+          "fundName": "主動野村臺灣優選",
+          "ratio": 1.81
+        },
+        {
+          "fundSymbol": "00992A",
+          "fundName": "主動群益科技創新",
+          "ratio": 1.28
+        },
+        {
+          "fundSymbol": "00993A",
+          "fundName": "主動安聯台灣",
+          "ratio": 1.25
+        }
+      ],
+      "totalRatio": 10.03,
+      "maxRatio": 2.85
     },
     {
       "symbol": "3491",
@@ -1409,36 +1398,36 @@
         {
           "fundSymbol": "00993A",
           "fundName": "主動安聯台灣",
-          "ratio": 6.32
+          "ratio": 6.14
         },
         {
           "fundSymbol": "00982A",
           "fundName": "主動群益台灣強棒",
-          "ratio": 5.34
+          "ratio": 5.22
         },
         {
           "fundSymbol": "00987A",
           "fundName": "主動台新優勢成長",
-          "ratio": 4.65
-        },
-        {
-          "fundSymbol": "00401A",
-          "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.73
-        },
-        {
-          "fundSymbol": "00992A",
-          "fundName": "主動群益科技創新",
-          "ratio": 1.46
+          "ratio": 4.54
         },
         {
           "fundSymbol": "00996A",
           "fundName": "主動兆豐台灣豐收",
-          "ratio": 1.14
+          "ratio": 1.99
+        },
+        {
+          "fundSymbol": "00401A",
+          "fundName": "主動摩根台灣鑫收",
+          "ratio": 1.65
+        },
+        {
+          "fundSymbol": "00992A",
+          "fundName": "主動群益科技創新",
+          "ratio": 1.41
         }
       ],
-      "totalRatio": 20.64,
-      "maxRatio": 6.32
+      "totalRatio": 20.95,
+      "maxRatio": 6.14
     },
     {
       "symbol": "8996",
@@ -1448,36 +1437,75 @@
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 5.27
+          "ratio": 5.37
         },
         {
           "fundSymbol": "00987A",
           "fundName": "主動台新優勢成長",
-          "ratio": 2.87
+          "ratio": 2.96
         },
         {
           "fundSymbol": "00994A",
           "fundName": "主動第一金台股優",
-          "ratio": 2.28
+          "ratio": 2.34
         },
         {
           "fundSymbol": "00403A",
           "fundName": "主動統一升級50",
-          "ratio": 1.96
+          "ratio": 2.0
         },
         {
           "fundSymbol": "00995A",
           "fundName": "主動中信台灣卓越",
-          "ratio": 1.59
+          "ratio": 1.63
         },
         {
           "fundSymbol": "00982A",
           "fundName": "主動群益台灣強棒",
-          "ratio": 1.14
+          "ratio": 1.18
         }
       ],
-      "totalRatio": 15.11,
-      "maxRatio": 5.27
+      "totalRatio": 15.48,
+      "maxRatio": 5.37
+    },
+    {
+      "symbol": "3661",
+      "name": "世芯-KY",
+      "industry": "半導體業",
+      "funds": [
+        {
+          "fundSymbol": "00400A",
+          "fundName": "主動國泰動能高息",
+          "ratio": 3.95
+        },
+        {
+          "fundSymbol": "00992A",
+          "fundName": "主動群益科技創新",
+          "ratio": 3.74
+        },
+        {
+          "fundSymbol": "00994A",
+          "fundName": "主動第一金台股優",
+          "ratio": 2.61
+        },
+        {
+          "fundSymbol": "00996A",
+          "fundName": "主動兆豐台灣豐收",
+          "ratio": 2.11
+        },
+        {
+          "fundSymbol": "00995A",
+          "fundName": "主動中信台灣卓越",
+          "ratio": 1.96
+        },
+        {
+          "fundSymbol": "00403A",
+          "fundName": "主動統一升級50",
+          "ratio": 1.01
+        }
+      ],
+      "totalRatio": 15.38,
+      "maxRatio": 3.95
     },
     {
       "symbol": "3665",
@@ -1487,95 +1515,41 @@
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 6.26
+          "ratio": 6.32
         },
         {
           "fundSymbol": "00987A",
           "fundName": "主動台新優勢成長",
-          "ratio": 5.11
+          "ratio": 5.21
         },
         {
           "fundSymbol": "00400A",
           "fundName": "主動國泰動能高息",
-          "ratio": 2.86
+          "ratio": 2.9
         },
         {
           "fundSymbol": "00993A",
           "fundName": "主動安聯台灣",
-          "ratio": 2.71
+          "ratio": 2.75
         },
         {
           "fundSymbol": "00981A",
           "fundName": "主動統一台股增長",
-          "ratio": 2.5
+          "ratio": 2.55
         },
         {
           "fundSymbol": "00995A",
           "fundName": "主動中信台灣卓越",
-          "ratio": 1.82
+          "ratio": 1.85
         },
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 1.53
-        },
-        {
-          "fundSymbol": "00991A",
-          "fundName": "主動復華未來50",
-          "ratio": 1.47
+          "ratio": 1.55
         }
       ],
-      "totalRatio": 24.26,
-      "maxRatio": 6.26
-    },
-    {
-      "symbol": "2345",
-      "name": "智邦",
-      "industry": "通信網路",
-      "funds": [
-        {
-          "fundSymbol": "00992A",
-          "fundName": "主動群益科技創新",
-          "ratio": 5.14
-        },
-        {
-          "fundSymbol": "00981A",
-          "fundName": "主動統一台股增長",
-          "ratio": 4.66
-        },
-        {
-          "fundSymbol": "00985A",
-          "fundName": "主動野村台灣50",
-          "ratio": 2.65
-        },
-        {
-          "fundSymbol": "00991A",
-          "fundName": "主動復華未來50",
-          "ratio": 2.31
-        },
-        {
-          "fundSymbol": "00400A",
-          "fundName": "主動國泰動能高息",
-          "ratio": 2.28
-        },
-        {
-          "fundSymbol": "00995A",
-          "fundName": "主動中信台灣卓越",
-          "ratio": 2.12
-        },
-        {
-          "fundSymbol": "00994A",
-          "fundName": "主動第一金台股優",
-          "ratio": 1.82
-        },
-        {
-          "fundSymbol": "00403A",
-          "fundName": "主動統一升級50",
-          "ratio": 1.64
-        }
-      ],
-      "totalRatio": 22.62,
-      "maxRatio": 5.14
+      "totalRatio": 23.13,
+      "maxRatio": 6.32
     },
     {
       "symbol": "8046",
@@ -1585,32 +1559,32 @@
         {
           "fundSymbol": "00991A",
           "fundName": "主動復華未來50",
-          "ratio": 4.2
+          "ratio": 4.17
         },
         {
           "fundSymbol": "00993A",
           "fundName": "主動安聯台灣",
-          "ratio": 2.45
+          "ratio": 2.43
         },
         {
           "fundSymbol": "00995A",
           "fundName": "主動中信台灣卓越",
-          "ratio": 2.1
+          "ratio": 2.08
         },
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 1.93
+          "ratio": 1.9
         },
         {
           "fundSymbol": "00403A",
           "fundName": "主動統一升級50",
-          "ratio": 1.72
+          "ratio": 1.71
         },
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 1.47
+          "ratio": 1.46
         },
         {
           "fundSymbol": "00996A",
@@ -1620,11 +1594,11 @@
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 1.08
+          "ratio": 1.06
         }
       ],
-      "totalRatio": 16.07,
-      "maxRatio": 4.2
+      "totalRatio": 15.93,
+      "maxRatio": 4.17
     },
     {
       "symbol": "5274",
@@ -1634,100 +1608,100 @@
         {
           "fundSymbol": "00995A",
           "fundName": "主動中信台灣卓越",
-          "ratio": 3.08
+          "ratio": 3.18
         },
         {
           "fundSymbol": "00991A",
           "fundName": "主動復華未來50",
-          "ratio": 3.07
+          "ratio": 3.17
         },
         {
           "fundSymbol": "00400A",
           "fundName": "主動國泰動能高息",
-          "ratio": 3.05
+          "ratio": 3.13
         },
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 1.91
+          "ratio": 1.96
         },
         {
           "fundSymbol": "00993A",
           "fundName": "主動安聯台灣",
-          "ratio": 1.79
+          "ratio": 1.84
         },
         {
           "fundSymbol": "00403A",
           "fundName": "主動統一升級50",
-          "ratio": 1.75
+          "ratio": 1.8
         },
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 1.54
+          "ratio": 1.59
         },
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.15
+          "ratio": 1.16
         }
       ],
-      "totalRatio": 17.34,
-      "maxRatio": 3.08
+      "totalRatio": 17.83,
+      "maxRatio": 3.18
     },
     {
-      "symbol": "3008",
-      "name": "大立光",
-      "industry": "電子零組件",
+      "symbol": "2345",
+      "name": "智邦",
+      "industry": "通信網路",
       "funds": [
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 4.4
+          "ratio": 5.68
         },
         {
-          "fundSymbol": "00987A",
-          "fundName": "主動台新優勢成長",
-          "ratio": 3.52
+          "fundSymbol": "00981A",
+          "fundName": "主動統一台股增長",
+          "ratio": 5.39
         },
         {
-          "fundSymbol": "00995A",
-          "fundName": "主動中信台灣卓越",
-          "ratio": 2.85
-        },
-        {
-          "fundSymbol": "00982A",
-          "fundName": "主動群益台灣強棒",
-          "ratio": 2.84
-        },
-        {
-          "fundSymbol": "00980A",
-          "fundName": "主動野村臺灣優選",
-          "ratio": 1.89
+          "fundSymbol": "00991A",
+          "fundName": "主動復華未來50",
+          "ratio": 3.41
         },
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 1.85
+          "ratio": 2.95
         },
         {
-          "fundSymbol": "00401A",
-          "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.53
+          "fundSymbol": "00400A",
+          "fundName": "主動國泰動能高息",
+          "ratio": 2.53
+        },
+        {
+          "fundSymbol": "00995A",
+          "fundName": "主動中信台灣卓越",
+          "ratio": 2.36
+        },
+        {
+          "fundSymbol": "00994A",
+          "fundName": "主動第一金台股優",
+          "ratio": 2.02
         },
         {
           "fundSymbol": "00403A",
           "fundName": "主動統一升級50",
-          "ratio": 1.37
+          "ratio": 1.83
         },
         {
-          "fundSymbol": "00996A",
-          "fundName": "主動兆豐台灣豐收",
-          "ratio": 1.09
+          "fundSymbol": "00980A",
+          "fundName": "主動野村臺灣優選",
+          "ratio": 1.08
         }
       ],
-      "totalRatio": 21.34,
-      "maxRatio": 4.4
+      "totalRatio": 27.25,
+      "maxRatio": 5.68
     },
     {
       "symbol": "3189",
@@ -1737,51 +1711,51 @@
         {
           "fundSymbol": "00991A",
           "fundName": "主動復華未來50",
-          "ratio": 4.4
+          "ratio": 4.31
         },
         {
           "fundSymbol": "00993A",
           "fundName": "主動安聯台灣",
-          "ratio": 3.98
+          "ratio": 3.9
         },
         {
           "fundSymbol": "00994A",
           "fundName": "主動第一金台股優",
-          "ratio": 2.19
+          "ratio": 2.14
         },
         {
           "fundSymbol": "00403A",
           "fundName": "主動統一升級50",
-          "ratio": 1.81
+          "ratio": 1.77
         },
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 1.67
+          "ratio": 1.63
         },
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 1.44
+          "ratio": 1.41
         },
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 1.32
+          "ratio": 1.29
         },
         {
           "fundSymbol": "00996A",
           "fundName": "主動兆豐台灣豐收",
-          "ratio": 1.24
+          "ratio": 1.22
         },
         {
           "fundSymbol": "00981A",
           "fundName": "主動統一台股增長",
-          "ratio": 1.18
+          "ratio": 1.16
         }
       ],
-      "totalRatio": 19.23,
-      "maxRatio": 4.4
+      "totalRatio": 18.83,
+      "maxRatio": 4.31
     },
     {
       "symbol": "2308",
@@ -1791,169 +1765,51 @@
         {
           "fundSymbol": "00996A",
           "fundName": "主動兆豐台灣豐收",
-          "ratio": 4.22
+          "ratio": 4.14
         },
         {
           "fundSymbol": "00981A",
           "fundName": "主動統一台股增長",
-          "ratio": 3.34
+          "ratio": 3.28
         },
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 2.81
+          "ratio": 2.74
         },
         {
           "fundSymbol": "00991A",
           "fundName": "主動復華未來50",
-          "ratio": 2.27
+          "ratio": 2.23
         },
         {
           "fundSymbol": "00995A",
           "fundName": "主動中信台灣卓越",
-          "ratio": 2.2
-        },
-        {
-          "fundSymbol": "00400A",
-          "fundName": "主動國泰動能高息",
-          "ratio": 1.71
-        },
-        {
-          "fundSymbol": "00994A",
-          "fundName": "主動第一金台股優",
-          "ratio": 1.57
-        },
-        {
-          "fundSymbol": "00985A",
-          "fundName": "主動野村台灣50",
-          "ratio": 1.49
-        },
-        {
-          "fundSymbol": "00401A",
-          "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.44
-        }
-      ],
-      "totalRatio": 21.05,
-      "maxRatio": 4.22
-    },
-    {
-      "symbol": "2059",
-      "name": "川湖",
-      "industry": "居家生活",
-      "funds": [
-        {
-          "fundSymbol": "00991A",
-          "fundName": "主動復華未來50",
-          "ratio": 6.33
-        },
-        {
-          "fundSymbol": "00400A",
-          "fundName": "主動國泰動能高息",
-          "ratio": 4.28
-        },
-        {
-          "fundSymbol": "00992A",
-          "fundName": "主動群益科技創新",
-          "ratio": 3.98
-        },
-        {
-          "fundSymbol": "00980A",
-          "fundName": "主動野村臺灣優選",
-          "ratio": 3.55
-        },
-        {
-          "fundSymbol": "00987A",
-          "fundName": "主動台新優勢成長",
-          "ratio": 2.9
-        },
-        {
-          "fundSymbol": "00985A",
-          "fundName": "主動野村台灣50",
-          "ratio": 2.68
-        },
-        {
-          "fundSymbol": "00996A",
-          "fundName": "主動兆豐台灣豐收",
-          "ratio": 2.66
-        },
-        {
-          "fundSymbol": "00982A",
-          "fundName": "主動群益台灣強棒",
-          "ratio": 2.46
-        },
-        {
-          "fundSymbol": "00993A",
-          "fundName": "主動安聯台灣",
-          "ratio": 2.25
-        },
-        {
-          "fundSymbol": "00401A",
-          "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.5
-        }
-      ],
-      "totalRatio": 32.59,
-      "maxRatio": 6.33
-    },
-    {
-      "symbol": "1303",
-      "name": "南亞",
-      "industry": "特用化學",
-      "funds": [
-        {
-          "fundSymbol": "00991A",
-          "fundName": "主動復華未來50",
-          "ratio": 6.16
-        },
-        {
-          "fundSymbol": "00980A",
-          "fundName": "主動野村臺灣優選",
-          "ratio": 4.38
-        },
-        {
-          "fundSymbol": "00987A",
-          "fundName": "主動台新優勢成長",
-          "ratio": 4.1
-        },
-        {
-          "fundSymbol": "00993A",
-          "fundName": "主動安聯台灣",
-          "ratio": 3.61
-        },
-        {
-          "fundSymbol": "00994A",
-          "fundName": "主動第一金台股優",
-          "ratio": 3.55
-        },
-        {
-          "fundSymbol": "00992A",
-          "fundName": "主動群益科技創新",
-          "ratio": 3.07
-        },
-        {
-          "fundSymbol": "00995A",
-          "fundName": "主動中信台灣卓越",
-          "ratio": 2.9
-        },
-        {
-          "fundSymbol": "00996A",
-          "fundName": "主動兆豐台灣豐收",
-          "ratio": 2.69
-        },
-        {
-          "fundSymbol": "00403A",
-          "fundName": "主動統一升級50",
           "ratio": 2.16
         },
         {
           "fundSymbol": "00400A",
           "fundName": "主動國泰動能高息",
-          "ratio": 1.16
+          "ratio": 1.67
+        },
+        {
+          "fundSymbol": "00994A",
+          "fundName": "主動第一金台股優",
+          "ratio": 1.53
+        },
+        {
+          "fundSymbol": "00985A",
+          "fundName": "主動野村台灣50",
+          "ratio": 1.46
+        },
+        {
+          "fundSymbol": "00401A",
+          "fundName": "主動摩根台灣鑫收",
+          "ratio": 1.38
         }
       ],
-      "totalRatio": 33.78,
-      "maxRatio": 6.16
+      "totalRatio": 20.59,
+      "maxRatio": 4.14
     },
     {
       "symbol": "3443",
@@ -1963,56 +1819,233 @@
         {
           "fundSymbol": "00987A",
           "fundName": "主動台新優勢成長",
-          "ratio": 6.02
+          "ratio": 6.41
         },
         {
           "fundSymbol": "00996A",
           "fundName": "主動兆豐台灣豐收",
-          "ratio": 4.79
-        },
-        {
-          "fundSymbol": "00994A",
-          "fundName": "主動第一金台股優",
-          "ratio": 4.55
+          "ratio": 5.1
         },
         {
           "fundSymbol": "00403A",
           "fundName": "主動統一升級50",
-          "ratio": 4.53
+          "ratio": 4.94
+        },
+        {
+          "fundSymbol": "00994A",
+          "fundName": "主動第一金台股優",
+          "ratio": 4.83
         },
         {
           "fundSymbol": "00993A",
           "fundName": "主動安聯台灣",
-          "ratio": 4.21
+          "ratio": 4.47
         },
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 4.04
+          "ratio": 4.26
         },
         {
           "fundSymbol": "00995A",
           "fundName": "主動中信台灣卓越",
-          "ratio": 3.23
+          "ratio": 3.42
         },
         {
           "fundSymbol": "00981A",
           "fundName": "主動統一台股增長",
-          "ratio": 2.88
+          "ratio": 3.18
         },
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 2.44
+          "ratio": 2.58
         },
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.83
+          "ratio": 1.9
         }
       ],
-      "totalRatio": 38.52,
-      "maxRatio": 6.02
+      "totalRatio": 41.09,
+      "maxRatio": 6.41
+    },
+    {
+      "symbol": "1303",
+      "name": "南亞",
+      "industry": "特用化學",
+      "funds": [
+        {
+          "fundSymbol": "00991A",
+          "fundName": "主動復華未來50",
+          "ratio": 6.4
+        },
+        {
+          "fundSymbol": "00980A",
+          "fundName": "主動野村臺灣優選",
+          "ratio": 4.52
+        },
+        {
+          "fundSymbol": "00987A",
+          "fundName": "主動台新優勢成長",
+          "ratio": 4.27
+        },
+        {
+          "fundSymbol": "00993A",
+          "fundName": "主動安聯台灣",
+          "ratio": 3.74
+        },
+        {
+          "fundSymbol": "00994A",
+          "fundName": "主動第一金台股優",
+          "ratio": 3.68
+        },
+        {
+          "fundSymbol": "00992A",
+          "fundName": "主動群益科技創新",
+          "ratio": 3.17
+        },
+        {
+          "fundSymbol": "00995A",
+          "fundName": "主動中信台灣卓越",
+          "ratio": 3.0
+        },
+        {
+          "fundSymbol": "00996A",
+          "fundName": "主動兆豐台灣豐收",
+          "ratio": 2.79
+        },
+        {
+          "fundSymbol": "00403A",
+          "fundName": "主動統一升級50",
+          "ratio": 2.23
+        },
+        {
+          "fundSymbol": "00400A",
+          "fundName": "主動國泰動能高息",
+          "ratio": 1.2
+        }
+      ],
+      "totalRatio": 35.0,
+      "maxRatio": 6.4
+    },
+    {
+      "symbol": "2059",
+      "name": "川湖",
+      "industry": "居家生活",
+      "funds": [
+        {
+          "fundSymbol": "00991A",
+          "fundName": "主動復華未來50",
+          "ratio": 6.27
+        },
+        {
+          "fundSymbol": "00400A",
+          "fundName": "主動國泰動能高息",
+          "ratio": 4.22
+        },
+        {
+          "fundSymbol": "00992A",
+          "fundName": "主動群益科技創新",
+          "ratio": 3.91
+        },
+        {
+          "fundSymbol": "00980A",
+          "fundName": "主動野村臺灣優選",
+          "ratio": 3.5
+        },
+        {
+          "fundSymbol": "00987A",
+          "fundName": "主動台新優勢成長",
+          "ratio": 2.88
+        },
+        {
+          "fundSymbol": "00985A",
+          "fundName": "主動野村台灣50",
+          "ratio": 2.65
+        },
+        {
+          "fundSymbol": "00996A",
+          "fundName": "主動兆豐台灣豐收",
+          "ratio": 2.64
+        },
+        {
+          "fundSymbol": "00982A",
+          "fundName": "主動群益台灣強棒",
+          "ratio": 2.45
+        },
+        {
+          "fundSymbol": "00993A",
+          "fundName": "主動安聯台灣",
+          "ratio": 2.22
+        },
+        {
+          "fundSymbol": "00401A",
+          "fundName": "主動摩根台灣鑫收",
+          "ratio": 1.45
+        }
+      ],
+      "totalRatio": 32.19,
+      "maxRatio": 6.27
+    },
+    {
+      "symbol": "3008",
+      "name": "大立光",
+      "industry": "電子零組件",
+      "funds": [
+        {
+          "fundSymbol": "00992A",
+          "fundName": "主動群益科技創新",
+          "ratio": 4.49
+        },
+        {
+          "fundSymbol": "00987A",
+          "fundName": "主動台新優勢成長",
+          "ratio": 3.63
+        },
+        {
+          "fundSymbol": "00982A",
+          "fundName": "主動群益台灣強棒",
+          "ratio": 2.94
+        },
+        {
+          "fundSymbol": "00995A",
+          "fundName": "主動中信台灣卓越",
+          "ratio": 2.93
+        },
+        {
+          "fundSymbol": "00980A",
+          "fundName": "主動野村臺灣優選",
+          "ratio": 1.93
+        },
+        {
+          "fundSymbol": "00985A",
+          "fundName": "主動野村台灣50",
+          "ratio": 1.9
+        },
+        {
+          "fundSymbol": "00403A",
+          "fundName": "主動統一升級50",
+          "ratio": 1.55
+        },
+        {
+          "fundSymbol": "00401A",
+          "fundName": "主動摩根台灣鑫收",
+          "ratio": 1.54
+        },
+        {
+          "fundSymbol": "00996A",
+          "fundName": "主動兆豐台灣豐收",
+          "ratio": 1.12
+        },
+        {
+          "fundSymbol": "00400A",
+          "fundName": "主動國泰動能高息",
+          "ratio": 1.03
+        }
+      ],
+      "totalRatio": 23.06,
+      "maxRatio": 4.49
     },
     {
       "symbol": "3037",
@@ -2022,27 +2055,27 @@
         {
           "fundSymbol": "00991A",
           "fundName": "主動復華未來50",
-          "ratio": 6.9
+          "ratio": 6.94
         },
         {
           "fundSymbol": "00994A",
           "fundName": "主動第一金台股優",
-          "ratio": 6.27
+          "ratio": 6.28
         },
         {
           "fundSymbol": "00981A",
           "fundName": "主動統一台股增長",
-          "ratio": 5.4
+          "ratio": 5.43
         },
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 5.15
+          "ratio": 5.13
         },
         {
           "fundSymbol": "00987A",
           "fundName": "主動台新優勢成長",
-          "ratio": 4.35
+          "ratio": 4.38
         },
         {
           "fundSymbol": "00993A",
@@ -2057,7 +2090,7 @@
         {
           "fundSymbol": "00400A",
           "fundName": "主動國泰動能高息",
-          "ratio": 3.58
+          "ratio": 3.57
         },
         {
           "fundSymbol": "00985A",
@@ -2072,16 +2105,16 @@
         {
           "fundSymbol": "00995A",
           "fundName": "主動中信台灣卓越",
-          "ratio": 2.62
+          "ratio": 2.63
         },
         {
           "fundSymbol": "00996A",
           "fundName": "主動兆豐台灣豐收",
-          "ratio": 1.99
+          "ratio": 2.0
         }
       ],
-      "totalRatio": 51.19,
-      "maxRatio": 6.9
+      "totalRatio": 51.29,
+      "maxRatio": 6.94
     },
     {
       "symbol": "2368",
@@ -2091,66 +2124,66 @@
         {
           "fundSymbol": "00981A",
           "fundName": "主動統一台股增長",
-          "ratio": 2.78
+          "ratio": 2.67
         },
         {
           "fundSymbol": "00987A",
           "fundName": "主動台新優勢成長",
-          "ratio": 2.62
+          "ratio": 2.52
         },
         {
           "fundSymbol": "00400A",
           "fundName": "主動國泰動能高息",
-          "ratio": 2.51
+          "ratio": 2.4
         },
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 2.33
+          "ratio": 2.21
         },
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 2.19
+          "ratio": 2.09
         },
         {
           "fundSymbol": "00991A",
           "fundName": "主動復華未來50",
-          "ratio": 2.08
+          "ratio": 1.99
         },
         {
           "fundSymbol": "00994A",
           "fundName": "主動第一金台股優",
-          "ratio": 2.04
+          "ratio": 1.95
         },
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 2.01
-        },
-        {
-          "fundSymbol": "00995A",
-          "fundName": "主動中信台灣卓越",
-          "ratio": 1.99
+          "ratio": 1.92
         },
         {
           "fundSymbol": "00982A",
           "fundName": "主動群益台灣強棒",
-          "ratio": 1.9
+          "ratio": 1.83
+        },
+        {
+          "fundSymbol": "00995A",
+          "fundName": "主動中信台灣卓越",
+          "ratio": 1.52
         },
         {
           "fundSymbol": "00996A",
           "fundName": "主動兆豐台灣豐收",
-          "ratio": 1.48
+          "ratio": 1.42
         },
         {
           "fundSymbol": "00993A",
           "fundName": "主動安聯台灣",
-          "ratio": 1.2
+          "ratio": 1.15
         }
       ],
-      "totalRatio": 25.13,
-      "maxRatio": 2.78
+      "totalRatio": 23.67,
+      "maxRatio": 2.67
     },
     {
       "symbol": "2383",
@@ -2160,12 +2193,12 @@
         {
           "fundSymbol": "00991A",
           "fundName": "主動復華未來50",
-          "ratio": 10.15
+          "ratio": 10.13
         },
         {
           "fundSymbol": "00993A",
           "fundName": "主動安聯台灣",
-          "ratio": 9.57
+          "ratio": 9.53
         },
         {
           "fundSymbol": "00987A",
@@ -2175,37 +2208,37 @@
         {
           "fundSymbol": "00981A",
           "fundName": "主動統一台股增長",
-          "ratio": 8.27
+          "ratio": 8.26
         },
         {
           "fundSymbol": "00995A",
           "fundName": "主動中信台灣卓越",
-          "ratio": 8.04
+          "ratio": 8.01
         },
         {
           "fundSymbol": "00994A",
           "fundName": "主動第一金台股優",
-          "ratio": 6.67
+          "ratio": 6.64
         },
         {
           "fundSymbol": "00400A",
           "fundName": "主動國泰動能高息",
-          "ratio": 6.61
+          "ratio": 6.56
         },
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 6.16
+          "ratio": 6.1
         },
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 5.99
+          "ratio": 5.95
         },
         {
           "fundSymbol": "00403A",
           "fundName": "主動統一升級50",
-          "ratio": 5.02
+          "ratio": 5.16
         },
         {
           "fundSymbol": "00996A",
@@ -2215,16 +2248,16 @@
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 3.74
+          "ratio": 3.72
         },
         {
           "fundSymbol": "00982A",
           "fundName": "主動群益台灣強棒",
-          "ratio": 3.65
+          "ratio": 3.66
         }
       ],
-      "totalRatio": 86.51,
-      "maxRatio": 10.15
+      "totalRatio": 86.36,
+      "maxRatio": 10.13
     },
     {
       "symbol": "3017",
@@ -2234,71 +2267,71 @@
         {
           "fundSymbol": "00991A",
           "fundName": "主動復華未來50",
-          "ratio": 8.27
+          "ratio": 8.18
         },
         {
           "fundSymbol": "00994A",
           "fundName": "主動第一金台股優",
-          "ratio": 7.96
+          "ratio": 7.84
         },
         {
           "fundSymbol": "00981A",
           "fundName": "主動統一台股增長",
-          "ratio": 7.74
+          "ratio": 7.65
         },
         {
           "fundSymbol": "00987A",
           "fundName": "主動台新優勢成長",
-          "ratio": 7.54
+          "ratio": 7.46
         },
         {
           "fundSymbol": "00403A",
           "fundName": "主動統一升級50",
-          "ratio": 6.55
+          "ratio": 6.44
         },
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 6.05
+          "ratio": 5.92
         },
         {
           "fundSymbol": "00995A",
           "fundName": "主動中信台灣卓越",
-          "ratio": 5.87
+          "ratio": 5.79
         },
         {
           "fundSymbol": "00400A",
           "fundName": "主動國泰動能高息",
-          "ratio": 4.95
+          "ratio": 4.86
         },
         {
           "fundSymbol": "00996A",
           "fundName": "主動兆豐台灣豐收",
-          "ratio": 3.53
+          "ratio": 3.49
         },
         {
           "fundSymbol": "00982A",
           "fundName": "主動群益台灣強棒",
-          "ratio": 3.05
+          "ratio": 3.03
         },
         {
           "fundSymbol": "00993A",
           "fundName": "主動安聯台灣",
-          "ratio": 2.8
+          "ratio": 2.76
         },
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 2.65
+          "ratio": 2.61
         },
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 1.72
+          "ratio": 1.69
         }
       ],
-      "totalRatio": 68.68,
-      "maxRatio": 8.27
+      "totalRatio": 67.72,
+      "maxRatio": 8.18
     },
     {
       "symbol": "3711",
@@ -2308,47 +2341,47 @@
         {
           "fundSymbol": "00981A",
           "fundName": "主動統一台股增長",
-          "ratio": 5.65
+          "ratio": 5.61
         },
         {
           "fundSymbol": "00991A",
           "fundName": "主動復華未來50",
-          "ratio": 4.54
+          "ratio": 4.52
         },
         {
           "fundSymbol": "00993A",
           "fundName": "主動安聯台灣",
-          "ratio": 3.84
+          "ratio": 3.8
         },
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 3.67
+          "ratio": 3.57
         },
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 3.55
+          "ratio": 3.52
         },
         {
           "fundSymbol": "00995A",
           "fundName": "主動中信台灣卓越",
-          "ratio": 3.49
+          "ratio": 3.46
         },
         {
           "fundSymbol": "00994A",
           "fundName": "主動第一金台股優",
-          "ratio": 3.26
+          "ratio": 3.23
         },
         {
           "fundSymbol": "00403A",
           "fundName": "主動統一升級50",
-          "ratio": 2.79
+          "ratio": 2.76
         },
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 2.68
+          "ratio": 2.65
         },
         {
           "fundSymbol": "00982A",
@@ -2358,21 +2391,21 @@
         {
           "fundSymbol": "00996A",
           "fundName": "主動兆豐台灣豐收",
-          "ratio": 1.94
+          "ratio": 1.93
         },
         {
           "fundSymbol": "00400A",
           "fundName": "主動國泰動能高息",
-          "ratio": 1.48
+          "ratio": 1.46
         },
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 1.02
+          "ratio": 1.01
         }
       ],
-      "totalRatio": 40.43,
-      "maxRatio": 5.65
+      "totalRatio": 40.04,
+      "maxRatio": 5.61
     },
     {
       "symbol": "3653",
@@ -2382,71 +2415,71 @@
         {
           "fundSymbol": "00994A",
           "fundName": "主動第一金台股優",
-          "ratio": 5.16
+          "ratio": 4.96
         },
         {
           "fundSymbol": "00981A",
           "fundName": "主動統一台股增長",
-          "ratio": 4.93
+          "ratio": 4.76
         },
         {
           "fundSymbol": "00987A",
           "fundName": "主動台新優勢成長",
-          "ratio": 4.87
+          "ratio": 4.71
         },
         {
           "fundSymbol": "00403A",
           "fundName": "主動統一升級50",
-          "ratio": 4.77
+          "ratio": 4.58
         },
         {
           "fundSymbol": "00995A",
           "fundName": "主動中信台灣卓越",
-          "ratio": 4.52
+          "ratio": 4.35
         },
         {
           "fundSymbol": "00400A",
           "fundName": "主動國泰動能高息",
-          "ratio": 4.48
+          "ratio": 4.3
         },
         {
           "fundSymbol": "00991A",
           "fundName": "主動復華未來50",
-          "ratio": 3.69
+          "ratio": 3.56
         },
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 3.03
+          "ratio": 2.9
         },
         {
           "fundSymbol": "00993A",
           "fundName": "主動安聯台灣",
-          "ratio": 2.55
+          "ratio": 2.45
         },
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 2.41
+          "ratio": 2.32
         },
         {
           "fundSymbol": "00996A",
           "fundName": "主動兆豐台灣豐收",
-          "ratio": 1.78
+          "ratio": 1.72
         },
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 1.73
+          "ratio": 1.65
         },
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.08
+          "ratio": 1.02
         }
       ],
-      "totalRatio": 45.0,
-      "maxRatio": 5.16
+      "totalRatio": 43.28,
+      "maxRatio": 4.96
     },
     {
       "symbol": "6223",
@@ -2456,71 +2489,71 @@
         {
           "fundSymbol": "00987A",
           "fundName": "主動台新優勢成長",
-          "ratio": 4.92
+          "ratio": 4.76
         },
         {
           "fundSymbol": "00981A",
           "fundName": "主動統一台股增長",
-          "ratio": 4.55
+          "ratio": 4.39
         },
         {
           "fundSymbol": "00995A",
           "fundName": "主動中信台灣卓越",
-          "ratio": 4.51
+          "ratio": 4.34
         },
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 3.86
+          "ratio": 3.7
         },
         {
           "fundSymbol": "00403A",
           "fundName": "主動統一升級50",
-          "ratio": 3.65
+          "ratio": 3.51
         },
         {
           "fundSymbol": "00982A",
           "fundName": "主動群益台灣強棒",
-          "ratio": 3.16
+          "ratio": 3.07
         },
         {
           "fundSymbol": "00400A",
           "fundName": "主動國泰動能高息",
-          "ratio": 3.13
+          "ratio": 3.0
         },
         {
           "fundSymbol": "00994A",
           "fundName": "主動第一金台股優",
-          "ratio": 2.77
+          "ratio": 2.67
         },
         {
           "fundSymbol": "00993A",
           "fundName": "主動安聯台灣",
-          "ratio": 2.73
+          "ratio": 2.63
         },
         {
           "fundSymbol": "00991A",
           "fundName": "主動復華未來50",
-          "ratio": 2.67
+          "ratio": 2.58
         },
         {
           "fundSymbol": "00996A",
           "fundName": "主動兆豐台灣豐收",
-          "ratio": 2.17
+          "ratio": 2.1
         },
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 1.69
+          "ratio": 1.6
         },
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 1.34
+          "ratio": 1.28
         }
       ],
-      "totalRatio": 41.15,
-      "maxRatio": 4.92
+      "totalRatio": 39.63,
+      "maxRatio": 4.76
     },
     {
       "symbol": "2330",
@@ -2530,76 +2563,76 @@
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 19.69
+          "ratio": 19.46
         },
         {
           "fundSymbol": "00981A",
           "fundName": "主動統一台股增長",
-          "ratio": 16.48
+          "ratio": 16.66
         },
         {
           "fundSymbol": "00403A",
           "fundName": "主動統一升級50",
-          "ratio": 16.29
+          "ratio": 16.38
         },
         {
           "fundSymbol": "00994A",
           "fundName": "主動第一金台股優",
-          "ratio": 15.59
+          "ratio": 15.68
         },
         {
           "fundSymbol": "00991A",
           "fundName": "主動復華未來50",
-          "ratio": 14.98
+          "ratio": 15.14
         },
         {
           "fundSymbol": "00400A",
           "fundName": "主動國泰動能高息",
-          "ratio": 12.43
+          "ratio": 12.48
         },
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 12.14
+          "ratio": 12.22
         },
         {
           "fundSymbol": "00993A",
           "fundName": "主動安聯台灣",
-          "ratio": 11.85
+          "ratio": 11.94
         },
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 10.37
+          "ratio": 10.41
         },
         {
           "fundSymbol": "00995A",
           "fundName": "主動中信台灣卓越",
-          "ratio": 8.87
+          "ratio": 8.93
         },
         {
           "fundSymbol": "00996A",
           "fundName": "主動兆豐台灣豐收",
-          "ratio": 8.62
+          "ratio": 8.72
         },
         {
           "fundSymbol": "00982A",
           "fundName": "主動群益台灣強棒",
-          "ratio": 8.52
+          "ratio": 8.64
         },
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 6.66
+          "ratio": 6.67
         },
         {
           "fundSymbol": "00987A",
           "fundName": "主動台新優勢成長",
-          "ratio": 4.49
+          "ratio": 4.54
         }
       ],
-      "totalRatio": 166.98,
-      "maxRatio": 19.69
+      "totalRatio": 167.87,
+      "maxRatio": 19.46
     },
     {
       "symbol": "2454",
@@ -2607,78 +2640,78 @@
       "industry": "半導體業",
       "funds": [
         {
-          "fundSymbol": "00981A",
-          "fundName": "主動統一台股增長",
-          "ratio": 9.5
-        },
-        {
           "fundSymbol": "00982A",
           "fundName": "主動群益台灣強棒",
-          "ratio": 8.98
+          "ratio": 8.74
+        },
+        {
+          "fundSymbol": "00981A",
+          "fundName": "主動統一台股增長",
+          "ratio": 8.42
         },
         {
           "fundSymbol": "00991A",
           "fundName": "主動復華未來50",
-          "ratio": 8.3
+          "ratio": 8.04
         },
         {
           "fundSymbol": "00400A",
           "fundName": "主動國泰動能高息",
-          "ratio": 7.61
+          "ratio": 7.33
         },
         {
           "fundSymbol": "00994A",
           "fundName": "主動第一金台股優",
-          "ratio": 7.45
+          "ratio": 7.19
         },
         {
           "fundSymbol": "00995A",
           "fundName": "主動中信台灣卓越",
-          "ratio": 7.42
+          "ratio": 7.17
         },
         {
           "fundSymbol": "00996A",
           "fundName": "主動兆豐台灣豐收",
-          "ratio": 7.04
+          "ratio": 6.82
         },
         {
           "fundSymbol": "00403A",
           "fundName": "主動統一升級50",
-          "ratio": 6.98
+          "ratio": 6.73
         },
         {
           "fundSymbol": "00980A",
           "fundName": "主動野村臺灣優選",
-          "ratio": 6.47
+          "ratio": 6.23
         },
         {
           "fundSymbol": "00987A",
           "fundName": "主動台新優勢成長",
-          "ratio": 5.65
+          "ratio": 5.48
         },
         {
           "fundSymbol": "00401A",
           "fundName": "主動摩根台灣鑫收",
-          "ratio": 5.55
+          "ratio": 5.26
         },
         {
           "fundSymbol": "00992A",
           "fundName": "主動群益科技創新",
-          "ratio": 3.52
+          "ratio": 3.38
         },
         {
           "fundSymbol": "00993A",
           "fundName": "主動安聯台灣",
-          "ratio": 2.02
+          "ratio": 1.95
         },
         {
           "fundSymbol": "00985A",
           "fundName": "主動野村台灣50",
-          "ratio": 1.98
+          "ratio": 1.91
         }
       ],
-      "totalRatio": 88.47,
-      "maxRatio": 9.5
+      "totalRatio": 84.65,
+      "maxRatio": 8.74
     }
   ]
 }
