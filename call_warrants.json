@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026-12-09 23:17:24",
+  "updateTime": "2026-12-10 09:44:54",
   "tradeDate": "2026-12-09",
   "totalStocks": 674,
   "totalCallValue": 2026533630,
@@ -385,7 +385,7 @@
       "max_single_warrant_wan": 442.3,
       "max_single_warrant_name": "台積電統一73購01",
       "max_single_warrant_code": "057510",
-      "max_single_warrant_strike": "2921.4900",
+      "max_single_warrant_strike": "2911.8400",
       "max_single_warrant_expiry": "2028-03-01",
       "top_warrants": [
         {
@@ -393,7 +393,7 @@
           "name": "台積電統一73購01",
           "value": 4422600,
           "volume": 7549000,
-          "strike": "2921.4900",
+          "strike": "2911.8400",
           "expiry": "2028-03-01"
         },
         {
@@ -401,7 +401,7 @@
           "name": "台積電元大65購55",
           "value": 2809950,
           "volume": 321000,
-          "strike": "2100.0000",
+          "strike": "2093.0700",
           "expiry": "2027-05-25"
         },
         {
@@ -409,7 +409,7 @@
           "name": "台積電元大65購52",
           "value": 2587090,
           "volume": 2237000,
-          "strike": "2215.0000",
+          "strike": "2207.6900",
           "expiry": "2027-05-24"
         },
         {
@@ -417,7 +417,7 @@
           "name": "台積電元大65購27",
           "value": 2051050,
           "volume": 975000,
-          "strike": "2180.0000",
+          "strike": "2172.8000",
           "expiry": "2027-05-10"
         },
         {
@@ -425,7 +425,7 @@
           "name": "台積電元大65購53",
           "value": 1777310,
           "volume": 1162000,
-          "strike": "2000.0000",
+          "strike": "1993.4000",
           "expiry": "2027-05-24"
         }
       ],
@@ -12218,7 +12218,7 @@
       "max_single_warrant_wan": 41.6,
       "max_single_warrant_name": "迅得永豐64購02",
       "max_single_warrant_code": "078690",
-      "max_single_warrant_strike": "150.0000",
+      "max_single_warrant_strike": "146.6800",
       "max_single_warrant_expiry": "2027-04-07",
       "top_warrants": [
         {
@@ -12226,7 +12226,7 @@
           "name": "迅得永豐64購02",
           "value": 415760,
           "volume": 659000,
-          "strike": "150.0000",
+          "strike": "146.6800",
           "expiry": "2027-04-07"
         },
         {
@@ -12234,7 +12234,7 @@
           "name": "迅得富邦66購01",
           "value": 300140,
           "volume": 756000,
-          "strike": "210.8800",
+          "strike": "206.2100",
           "expiry": "2027-06-01"
         },
         {
@@ -12242,7 +12242,7 @@
           "name": "迅得群益65購01",
           "value": 146180,
           "volume": 92000,
-          "strike": "180.0000",
+          "strike": "176.0100",
           "expiry": "2027-05-11"
         },
         {
@@ -12250,7 +12250,7 @@
           "name": "迅得統一73購01",
           "value": 55480,
           "volume": 146000,
-          "strike": "228.5700",
+          "strike": "223.5100",
           "expiry": "2028-03-09"
         },
         {
@@ -12258,7 +12258,7 @@
           "name": "迅得元大64購03",
           "value": 43100,
           "volume": 70000,
-          "strike": "164.0000",
+          "strike": "160.3700",
           "expiry": "2027-04-29"
         }
       ],
