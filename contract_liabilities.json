@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026-12-10T07:39:41.257029+08:00",
+  "updateTime": "2026-12-10T11:25:57.192254+08:00",
   "tradeDate": "2026-12-09",
   "totalScanned": 250,
   "totalMatched": 38,
@@ -815,7 +815,7 @@
       "market": "twse",
       "close": 249.5,
       "change": 1.5,
-      "capital_yi": 4.27,
+      "capital_yi": 4.28,
       "trade_val_yi": 1.17,
       "latest_report_date": "2026-06-30",
       "latest_contract_liab_yi": 8.27,

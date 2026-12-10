@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026-12-10T10:51:31.832583+08:00",
+  "updateTime": "2026-12-10T11:25:59.893686+08:00",
   "tradeDate": "2026-12-09",
   "totalCount": 1,
   "conditions": [
@@ -23,11 +23,11 @@
       "change": 4.6,
       "transaction": 9263,
       "date": "2026-12-09",
-      "today_vol_lots": 19212,
+      "today_vol_lots": 21300,
       "ma10_vol_lots": 2537,
       "ma10w_vol_lots": 1965,
-      "vol_multiple": 7.57,
-      "vol_week_multiple": 9.77,
+      "vol_multiple": 8.4,
+      "vol_week_multiple": 10.84,
       "rank": 1
     }
   ],
@@ -46,11 +46,11 @@
       "change": 4.6,
       "transaction": 9263,
       "date": "2026-12-09",
-      "today_vol_lots": 19212,
+      "today_vol_lots": 21300,
       "ma10_vol_lots": 2537,
       "ma10w_vol_lots": 1965,
-      "vol_multiple": 7.57,
-      "vol_week_multiple": 9.77,
+      "vol_multiple": 8.4,
+      "vol_week_multiple": 10.84,
       "rank": 1
     }
   ]
