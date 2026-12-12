@@ -1195,6 +1195,16 @@
       "cum_shares": 12098000,
       "creditor": "中華票券金融股份有限公司板橋分公司",
       "report_date": "115/11/16"
+    },
+    {
+      "identity": "G00024總經理利用他人名義持有者",
+      "name": "悅思創藝有限公司",
+      "event_date": "115/12/02",
+      "pledge_shares": 1572000,
+      "unpledge_shares": 0,
+      "cum_shares": 13670000,
+      "creditor": "永豐商業銀行(股)台北分行",
+      "report_date": "115/12/03"
     }
   ],
   "6464": [
@@ -70565,6 +70575,56 @@
       "cum_shares": 10450000,
       "creditor": "永豐金證券股份有限公司",
       "report_date": "115/11/09"
+    },
+    {
+      "identity": "H00010副總經理本人",
+      "name": "譚宇軒",
+      "event_date": "115/11/26",
+      "pledge_shares": 0,
+      "unpledge_shares": 100000,
+      "cum_shares": 1400000,
+      "creditor": "統一證券(股)公司借貸款項擔保品專戶",
+      "report_date": "115/11/27"
+    },
+    {
+      "identity": "H00010副總經理本人",
+      "name": "譚宇軒",
+      "event_date": "115/11/26",
+      "pledge_shares": 0,
+      "unpledge_shares": 650000,
+      "cum_shares": 750000,
+      "creditor": "統一證券(股)公司借貸款項擔保品專戶",
+      "report_date": "115/11/27"
+    },
+    {
+      "identity": "L00020大股東本人",
+      "name": "王海翎",
+      "event_date": "115/11/26",
+      "pledge_shares": 0,
+      "unpledge_shares": 650000,
+      "cum_shares": 750000,
+      "creditor": "統一證券(股)公司借貸款項擔保品專戶",
+      "report_date": "115/11/27"
+    },
+    {
+      "identity": "L00014大股東利用他人名義持有者",
+      "name": "如毅控股股份有限公司",
+      "event_date": "115/12/04",
+      "pledge_shares": 1000000,
+      "unpledge_shares": 0,
+      "cum_shares": 11450000,
+      "creditor": "永豐金證券股份有限公司",
+      "report_date": "115/12/07"
+    },
+    {
+      "identity": "L00014大股東利用他人名義持有者",
+      "name": "如毅控股股份有限公司",
+      "event_date": "115/12/10",
+      "pledge_shares": 500000,
+      "unpledge_shares": 0,
+      "cum_shares": 11950000,
+      "creditor": "永豐商業銀行(股)台北分行",
+      "report_date": "115/12/11"
     }
   ],
   "5439": [
@@ -71463,6 +71523,36 @@
       "cum_shares": 2250000,
       "creditor": "元大商業銀行股份有限公司",
       "report_date": "115/10/02"
+    },
+    {
+      "identity": "A00020董事長本人",
+      "name": "麒威投資有限公司",
+      "event_date": "115/12/03",
+      "pledge_shares": 0,
+      "unpledge_shares": 1000000,
+      "cum_shares": 880000,
+      "creditor": "中信商銀東高雄分行設質專戶",
+      "report_date": "115/12/04"
+    },
+    {
+      "identity": "A00020董事長本人",
+      "name": "麒威投資有限公司",
+      "event_date": "115/12/04",
+      "pledge_shares": 1000000,
+      "unpledge_shares": 0,
+      "cum_shares": 1880000,
+      "creditor": "中信商銀東高雄分行設質專戶",
+      "report_date": "115/12/07"
+    },
+    {
+      "identity": "A00020董事長本人",
+      "name": "麒威投資有限公司",
+      "event_date": "115/12/09",
+      "pledge_shares": 0,
+      "unpledge_shares": 880000,
+      "cum_shares": 1000000,
+      "creditor": "中信商銀東高雄分行設質專戶",
+      "report_date": "115/12/10"
     }
   ],
   "7610": [
@@ -97057,6 +97147,26 @@
       "cum_shares": 630000,
       "creditor": "上海商業儲蓄銀行股份有限公司竹科分公司",
       "report_date": "115/11/09"
+    },
+    {
+      "identity": "D00032董事配偶",
+      "name": "趙士賢",
+      "event_date": "115/11/24",
+      "pledge_shares": 38000,
+      "unpledge_shares": 0,
+      "cum_shares": 668000,
+      "creditor": "上海商業儲蓄銀行股份有限公司竹科分公司",
+      "report_date": "115/11/25"
+    },
+    {
+      "identity": "L00020大股東本人",
+      "name": "光揚曜投資股份有限公司",
+      "event_date": "115/12/09",
+      "pledge_shares": 30000000,
+      "unpledge_shares": 0,
+      "cum_shares": 58800000,
+      "creditor": "安泰商業銀行股份有限公司",
+      "report_date": "115/12/10"
     }
   ],
   "6877": [
@@ -120855,6 +120965,16 @@
       "cum_shares": 1200000,
       "creditor": "中信商銀永吉分行設質專戶",
       "report_date": "115/07/16"
+    },
+    {
+      "identity": "H00290副總經理本人",
+      "name": "洪圭鈞",
+      "event_date": "115/11/23",
+      "pledge_shares": 500000,
+      "unpledge_shares": 0,
+      "cum_shares": 1700000,
+      "creditor": "中信商銀永吉分行設質專戶",
+      "report_date": "115/11/24"
     }
   ],
   "2248": [
@@ -121783,6 +121903,16 @@
       "cum_shares": 490000,
       "creditor": "國際票券金融股份有限公司",
       "report_date": "115/12/08"
+    },
+    {
+      "identity": "D00040董事本人",
+      "name": "進曦實業股份有限公司",
+      "event_date": "115/12/10",
+      "pledge_shares": 250000,
+      "unpledge_shares": 0,
+      "cum_shares": 740000,
+      "creditor": "中信商銀台中分行設質專戶",
+      "report_date": "115/12/11"
     }
   ],
   "1597": [
@@ -180825,6 +180955,46 @@
       "cum_shares": 958000,
       "creditor": "群益金鼎證券不限用途款項借貸質權人專戶",
       "report_date": "115/11/17"
+    },
+    {
+      "identity": "A00014董事長利用他人名義持有者",
+      "name": "昇祈投資有限公司",
+      "event_date": "115/11/26",
+      "pledge_shares": 0,
+      "unpledge_shares": 150000,
+      "cum_shares": 3630000,
+      "creditor": "元大證券股份有限公司",
+      "report_date": "115/11/27"
+    },
+    {
+      "identity": "A00012董事長配偶",
+      "name": "許�庭",
+      "event_date": "115/11/30",
+      "pledge_shares": 0,
+      "unpledge_shares": 248000,
+      "cum_shares": 1220000,
+      "creditor": "群益金鼎證券不限用途款項借貸質權人專戶",
+      "report_date": "115/12/01"
+    },
+    {
+      "identity": "A00010董事長本人",
+      "name": "吳柏樺",
+      "event_date": "115/11/30",
+      "pledge_shares": 0,
+      "unpledge_shares": 248000,
+      "cum_shares": 710000,
+      "creditor": "群益金鼎證券不限用途款項借貸質權人專戶",
+      "report_date": "115/12/01"
+    },
+    {
+      "identity": "A00014董事長利用他人名義持有者",
+      "name": "昇祈投資有限公司",
+      "event_date": "115/12/02",
+      "pledge_shares": 0,
+      "unpledge_shares": 3630000,
+      "cum_shares": 0,
+      "creditor": "蕭家松",
+      "report_date": "115/12/03"
     }
   ],
   "1718": [
@@ -201707,6 +201877,26 @@
       "cum_shares": 3800000,
       "creditor": "兆豐國際商業銀行台北復興分行",
       "report_date": "115/10/02"
+    },
+    {
+      "identity": "D00051董事之法人代表人",
+      "name": "黃瀚",
+      "event_date": "115/12/10",
+      "pledge_shares": 1000000,
+      "unpledge_shares": 0,
+      "cum_shares": 2910000,
+      "creditor": "華南商業銀行敦和分行",
+      "report_date": "115/12/11"
+    },
+    {
+      "identity": "A00017董事長法人代表人利用他人名義持有者",
+      "name": "瀚寶投資股份有限公司",
+      "event_date": "115/12/10",
+      "pledge_shares": 1000000,
+      "unpledge_shares": 0,
+      "cum_shares": 3000000,
+      "creditor": "華南商業銀行敦和分行",
+      "report_date": "115/12/11"
     }
   ],
   "2433": [
@@ -281371,6 +281561,16 @@
       "cum_shares": 6826000,
       "creditor": "永豐金證券股份有限公司",
       "report_date": "115/10/15"
+    },
+    {
+      "identity": "A00021董事長之法人代表人",
+      "name": "邱德馨",
+      "event_date": "115/12/10",
+      "pledge_shares": 800000,
+      "unpledge_shares": 0,
+      "cum_shares": 800000,
+      "creditor": "兆豐國際商業銀行股份有限公司敦化分公司",
+      "report_date": "115/12/11"
     }
   ],
   "4161": [
@@ -317037,6 +317237,16 @@
       "cum_shares": 0,
       "creditor": "兆豐國際商業銀行股份有限公司忠孝分公司",
       "report_date": "115/11/16"
+    },
+    {
+      "identity": "D00050董事本人",
+      "name": "鴻鼎投資股份有限公司",
+      "event_date": "115/11/26",
+      "pledge_shares": 7080000,
+      "unpledge_shares": 0,
+      "cum_shares": 15360074,
+      "creditor": "台新國際商業銀行股份有限公司建北分公司",
+      "report_date": "115/11/27"
     }
   ],
   "2324": [
@@ -360303,6 +360513,16 @@
       "cum_shares": 300000,
       "creditor": "凱基商業銀行股份有限公司",
       "report_date": "115/11/27"
+    },
+    {
+      "identity": "D00010董事本人",
+      "name": "理虹資本股份有限公司",
+      "event_date": "115/11/27",
+      "pledge_shares": 0,
+      "unpledge_shares": 146000,
+      "cum_shares": 442000,
+      "creditor": "國泰世華銀行",
+      "report_date": "115/11/30"
     }
   ],
   "6771": [
@@ -470789,6 +471009,16 @@
       "cum_shares": 0,
       "creditor": "第一商業銀行五股工業區分行",
       "report_date": "114/04/17"
+    },
+    {
+      "identity": "D00070董事本人",
+      "name": "徐安賜",
+      "event_date": "115/12/08",
+      "pledge_shares": 83000,
+      "unpledge_shares": 0,
+      "cum_shares": 83000,
+      "creditor": "台北富邦商業銀行安和分行",
+      "report_date": "115/12/09"
     }
   ],
   "6936": [
@@ -492973,6 +493203,16 @@
       "cum_shares": 0,
       "creditor": "遠東國際商業銀行",
       "report_date": "110/06/09"
+    },
+    {
+      "identity": "A00010董事長本人",
+      "name": "劉暉麟",
+      "event_date": "115/12/08",
+      "pledge_shares": 1500000,
+      "unpledge_shares": 0,
+      "cum_shares": 1500000,
+      "creditor": "遠東國際商業銀行桃園分行",
+      "report_date": "115/12/09"
     }
   ],
   "5481": [
