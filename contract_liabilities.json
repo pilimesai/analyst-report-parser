@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026-12-14T15:40:43.992244+08:00",
+  "updateTime": "2026-12-15T00:10:41.064975+08:00",
   "tradeDate": "2026-12-14",
   "totalScanned": 260,
   "totalMatched": 38,
@@ -24,7 +24,7 @@
       "close": 5985.0,
       "change": 70.0,
       "capital_yi": 13.4,
-      "trade_val_yi": 182.23,
+      "trade_val_yi": 187.42,
       "latest_report_date": "2026-06-30",
       "latest_contract_liab_yi": 132.15,
       "prev_contract_liab_yi": 81.32,

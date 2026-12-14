@@ -1,12 +1,12 @@
 {
-  "updateTime": "2026-12-14T15:40:53.310888+08:00",
+  "updateTime": "2026-12-15T00:11:32.001071+08:00",
   "tradeDate": "2026-12-14",
   "prevTradeDate": "2026-12-11",
   "market": {
-    "t0_total_yi": 7040.98,
+    "t0_total_yi": 7115.61,
     "t1_total_yi": 6094.44,
-    "diff_yi": 946.5,
-    "growth_pct": 15.53,
+    "diff_yi": 1021.2,
+    "growth_pct": 16.76,
     "stock_count_t0": 1962,
     "stock_count_t1": 1959
   },
@@ -17,20 +17,20 @@
         "sector_type": "theme",
         "stock_count": 23,
         "active_count": 22,
-        "trade_val_yi": 835.89,
+        "trade_val_yi": 837.38,
         "prev_trade_val_yi": 383.11,
-        "val_diff_yi": 452.79,
-        "growth_pct": 118.19,
-        "share0_pct": 11.87,
+        "val_diff_yi": 454.27,
+        "growth_pct": 118.58,
+        "share0_pct": 11.77,
         "share1_pct": 6.29,
-        "flow_pp": 5.59,
+        "flow_pp": 5.48,
         "avg_pct_chg": -3.61,
         "advances": 3,
         "declines": 19,
         "unchanged": 0,
         "signal": "⚠️ 爆量滯跌出貨",
         "signal_type": "bearish_heavy",
-        "top3_concentration": 47.9,
+        "top3_concentration": 48.0,
         "top_stocks": [
           {
             "code": "3037",
@@ -57,7 +57,7 @@
             "close": 516.0,
             "change": -37.0,
             "pct_change": -6.69,
-            "trade_val_yi": 108.92
+            "trade_val_yi": 109.79
           }
         ]
       },
@@ -66,20 +66,20 @@
         "sector_type": "theme",
         "stock_count": 17,
         "active_count": 17,
-        "trade_val_yi": 358.96,
+        "trade_val_yi": 368.98,
         "prev_trade_val_yi": 180.14,
-        "val_diff_yi": 178.82,
-        "growth_pct": 99.27,
-        "share0_pct": 5.1,
+        "val_diff_yi": 188.84,
+        "growth_pct": 104.83,
+        "share0_pct": 5.19,
         "share1_pct": 2.96,
-        "flow_pp": 2.14,
+        "flow_pp": 2.23,
         "avg_pct_chg": -3.3,
         "advances": 2,
         "declines": 15,
         "unchanged": 0,
         "signal": "⚠️ 爆量滯跌出貨",
         "signal_type": "bearish_heavy",
-        "top3_concentration": 56.9,
+        "top3_concentration": 58.1,
         "top_stocks": [
           {
             "code": "2345",
@@ -88,7 +88,7 @@
             "close": 1655.0,
             "change": 120.0,
             "pct_change": 7.82,
-            "trade_val_yi": 106.77
+            "trade_val_yi": 116.49
           },
           {
             "code": "3081",
@@ -106,7 +106,7 @@
             "close": 204.5,
             "change": 6.5,
             "pct_change": 3.28,
-            "trade_val_yi": 41.54
+            "trade_val_yi": 41.84
           }
         ]
       },
@@ -119,9 +119,9 @@
         "prev_trade_val_yi": 185.49,
         "val_diff_yi": 147.81,
         "growth_pct": 79.69,
-        "share0_pct": 4.73,
+        "share0_pct": 4.68,
         "share1_pct": 3.04,
-        "flow_pp": 1.69,
+        "flow_pp": 1.64,
         "avg_pct_chg": -4.03,
         "advances": 1,
         "declines": 5,
@@ -166,20 +166,20 @@
         "sector_type": "theme",
         "stock_count": 9,
         "active_count": 9,
-        "trade_val_yi": 890.31,
+        "trade_val_yi": 913.48,
         "prev_trade_val_yi": 984.77,
-        "val_diff_yi": -94.46,
-        "growth_pct": -9.59,
-        "share0_pct": 12.64,
+        "val_diff_yi": -71.3,
+        "growth_pct": -7.24,
+        "share0_pct": 12.84,
         "share1_pct": 16.16,
-        "flow_pp": -3.51,
+        "flow_pp": -3.32,
         "avg_pct_chg": -2.0,
         "advances": 1,
         "declines": 8,
         "unchanged": 0,
         "signal": "❄️ 資金流出回檔",
         "signal_type": "bearish_outflow",
-        "top3_concentration": 92.2,
+        "top3_concentration": 92.4,
         "top_stocks": [
           {
             "code": "2330",
@@ -188,7 +188,7 @@
             "close": 2050.0,
             "change": 40.0,
             "pct_change": 1.99,
-            "trade_val_yi": 574.67
+            "trade_val_yi": 597.84
           },
           {
             "code": "3105",
@@ -215,20 +215,20 @@
         "sector_type": "theme",
         "stock_count": 12,
         "active_count": 12,
-        "trade_val_yi": 200.58,
+        "trade_val_yi": 205.94,
         "prev_trade_val_yi": 248.45,
-        "val_diff_yi": -47.87,
-        "growth_pct": -19.27,
-        "share0_pct": 2.85,
+        "val_diff_yi": -42.51,
+        "growth_pct": -17.11,
+        "share0_pct": 2.89,
         "share1_pct": 4.08,
-        "flow_pp": -1.23,
+        "flow_pp": -1.18,
         "avg_pct_chg": -0.89,
         "advances": 4,
         "declines": 8,
         "unchanged": 0,
         "signal": "❄️ 資金流出回檔",
         "signal_type": "bearish_outflow",
-        "top3_concentration": 55.9,
+        "top3_concentration": 56.5,
         "top_stocks": [
           {
             "code": "2317",
@@ -237,7 +237,7 @@
             "close": 209.0,
             "change": 3.0,
             "pct_change": 1.46,
-            "trade_val_yi": 48.44
+            "trade_val_yi": 52.62
           },
           {
             "code": "3231",
@@ -264,13 +264,13 @@
         "sector_type": "theme",
         "stock_count": 12,
         "active_count": 12,
-        "trade_val_yi": 170.12,
+        "trade_val_yi": 170.8,
         "prev_trade_val_yi": 206.59,
-        "val_diff_yi": -36.47,
-        "growth_pct": -17.65,
-        "share0_pct": 2.42,
+        "val_diff_yi": -35.78,
+        "growth_pct": -17.32,
+        "share0_pct": 2.4,
         "share1_pct": 3.39,
-        "flow_pp": -0.97,
+        "flow_pp": -0.99,
         "avg_pct_chg": -2.36,
         "advances": 1,
         "declines": 11,
@@ -286,7 +286,7 @@
             "close": 940.0,
             "change": -15.0,
             "pct_change": -1.57,
-            "trade_val_yi": 125.13
+            "trade_val_yi": 125.82
           },
           {
             "code": "2301",
@@ -315,13 +315,13 @@
         "sector_type": "official",
         "stock_count": 210,
         "active_count": 207,
-        "trade_val_yi": 1646.66,
+        "trade_val_yi": 1651.11,
         "prev_trade_val_yi": 1042.45,
-        "val_diff_yi": 604.21,
-        "growth_pct": 57.96,
-        "share0_pct": 23.39,
+        "val_diff_yi": 608.66,
+        "growth_pct": 58.39,
+        "share0_pct": 23.2,
         "share1_pct": 17.1,
-        "flow_pp": 6.28,
+        "flow_pp": 6.1,
         "avg_pct_chg": -2.01,
         "advances": 26,
         "declines": 171,
@@ -355,7 +355,7 @@
             "close": 940.0,
             "change": -15.0,
             "pct_change": -1.57,
-            "trade_val_yi": 125.13
+            "trade_val_yi": 125.82
           }
         ]
       },
@@ -364,20 +364,20 @@
         "sector_type": "official",
         "stock_count": 92,
         "active_count": 92,
-        "trade_val_yi": 436.79,
+        "trade_val_yi": 446.81,
         "prev_trade_val_yi": 253.65,
-        "val_diff_yi": 183.14,
-        "growth_pct": 72.2,
-        "share0_pct": 6.2,
+        "val_diff_yi": 193.16,
+        "growth_pct": 76.15,
+        "share0_pct": 6.28,
         "share1_pct": 4.16,
-        "flow_pp": 2.04,
+        "flow_pp": 2.12,
         "avg_pct_chg": -0.07,
         "advances": 39,
         "declines": 49,
         "unchanged": 4,
         "signal": "⚠️ 爆量滯跌出貨",
         "signal_type": "bearish_heavy",
-        "top3_concentration": 46.8,
+        "top3_concentration": 48.0,
         "top_stocks": [
           {
             "code": "2345",
@@ -386,7 +386,7 @@
             "close": 1655.0,
             "change": 120.0,
             "pct_change": 7.82,
-            "trade_val_yi": 106.77
+            "trade_val_yi": 116.49
           },
           {
             "code": "3081",
@@ -404,7 +404,7 @@
             "close": 204.5,
             "change": 6.5,
             "pct_change": 3.28,
-            "trade_val_yi": 41.54
+            "trade_val_yi": 41.84
           }
         ]
       },
@@ -413,13 +413,13 @@
         "sector_type": "official",
         "stock_count": 25,
         "active_count": 25,
-        "trade_val_yi": 204.17,
+        "trade_val_yi": 205.95,
         "prev_trade_val_yi": 121.53,
-        "val_diff_yi": 82.64,
-        "growth_pct": 68.0,
-        "share0_pct": 2.9,
+        "val_diff_yi": 84.42,
+        "growth_pct": 69.47,
+        "share0_pct": 2.89,
         "share1_pct": 1.99,
-        "flow_pp": 0.91,
+        "flow_pp": 0.9,
         "avg_pct_chg": -1.16,
         "advances": 5,
         "declines": 16,
@@ -435,7 +435,7 @@
             "close": 201.5,
             "change": -21.0,
             "pct_change": -9.44,
-            "trade_val_yi": 180.96
+            "trade_val_yi": 182.74
           },
           {
             "code": "1301",
@@ -460,55 +460,6 @@
     ],
     "top_outflow_official": [
       {
-        "sector_name": "半導體業",
-        "sector_type": "official",
-        "stock_count": 207,
-        "active_count": 206,
-        "trade_val_yi": 2532.48,
-        "prev_trade_val_yi": 2254.05,
-        "val_diff_yi": 278.44,
-        "growth_pct": 12.35,
-        "share0_pct": 35.97,
-        "share1_pct": 36.99,
-        "flow_pp": -1.02,
-        "avg_pct_chg": -1.52,
-        "advances": 49,
-        "declines": 148,
-        "unchanged": 9,
-        "signal": "❄️ 資金流出回檔",
-        "signal_type": "bearish_outflow",
-        "top3_concentration": 42.4,
-        "top_stocks": [
-          {
-            "code": "2330",
-            "name": "台積電",
-            "market": "twse",
-            "close": 2050.0,
-            "change": 40.0,
-            "pct_change": 1.99,
-            "trade_val_yi": 574.67
-          },
-          {
-            "code": "2454",
-            "name": "聯發科",
-            "market": "twse",
-            "close": 3450.0,
-            "change": -35.0,
-            "pct_change": -1.0,
-            "trade_val_yi": 316.69
-          },
-          {
-            "code": "3443",
-            "name": "創意",
-            "market": "twse",
-            "close": 5985.0,
-            "change": 70.0,
-            "pct_change": 1.18,
-            "trade_val_yi": 182.23
-          }
-        ]
-      },
-      {
         "sector_name": "數位雲端業",
         "sector_type": "official",
         "stock_count": 40,
@@ -517,9 +468,9 @@
         "prev_trade_val_yi": 137.07,
         "val_diff_yi": -49.48,
         "growth_pct": -36.1,
-        "share0_pct": 1.24,
+        "share0_pct": 1.23,
         "share1_pct": 2.25,
-        "flow_pp": -1.01,
+        "flow_pp": -1.02,
         "avg_pct_chg": 1.55,
         "advances": 22,
         "declines": 12,
@@ -558,24 +509,73 @@
         ]
       },
       {
+        "sector_name": "半導體業",
+        "sector_type": "official",
+        "stock_count": 207,
+        "active_count": 206,
+        "trade_val_yi": 2561.98,
+        "prev_trade_val_yi": 2254.05,
+        "val_diff_yi": 307.93,
+        "growth_pct": 13.66,
+        "share0_pct": 36.0,
+        "share1_pct": 36.99,
+        "flow_pp": -0.98,
+        "avg_pct_chg": -1.52,
+        "advances": 49,
+        "declines": 148,
+        "unchanged": 9,
+        "signal": "❄️ 資金流出回檔",
+        "signal_type": "bearish_outflow",
+        "top3_concentration": 43.0,
+        "top_stocks": [
+          {
+            "code": "2330",
+            "name": "台積電",
+            "market": "twse",
+            "close": 2050.0,
+            "change": 40.0,
+            "pct_change": 1.99,
+            "trade_val_yi": 597.84
+          },
+          {
+            "code": "2454",
+            "name": "聯發科",
+            "market": "twse",
+            "close": 3450.0,
+            "change": -35.0,
+            "pct_change": -1.0,
+            "trade_val_yi": 316.69
+          },
+          {
+            "code": "3443",
+            "name": "創意",
+            "market": "twse",
+            "close": 5985.0,
+            "change": 70.0,
+            "pct_change": 1.18,
+            "trade_val_yi": 187.42
+          }
+        ]
+      },
+      {
         "sector_name": "金融保險業",
         "sector_type": "official",
         "stock_count": 40,
         "active_count": 40,
-        "trade_val_yi": 192.92,
+        "trade_val_yi": 211.28,
         "prev_trade_val_yi": 225.03,
-        "val_diff_yi": -32.11,
-        "growth_pct": -14.27,
-        "share0_pct": 2.74,
+        "val_diff_yi": -13.75,
+        "growth_pct": -6.11,
+        "share0_pct": 2.97,
         "share1_pct": 3.69,
-        "flow_pp": -0.95,
+        "flow_pp": -0.72,
         "avg_pct_chg": -0.56,
         "advances": 10,
         "declines": 27,
         "unchanged": 3,
         "signal": "❄️ 資金流出回檔",
         "signal_type": "bearish_outflow",
-        "top3_concentration": 48.6,
+        "top3_concentration": 44.4,
         "top_stocks": [
           {
             "code": "2887",
@@ -616,9 +616,9 @@
       "prev_trade_val_yi": 143.02,
       "val_diff_yi": -8.66,
       "growth_pct": -6.05,
-      "share0_pct": 1.91,
+      "share0_pct": 1.89,
       "share1_pct": 2.35,
-      "flow_pp": -0.44,
+      "flow_pp": -0.46,
       "avg_pct_chg": 4.61,
       "advances": 37,
       "declines": 8,
@@ -663,20 +663,20 @@
       "sector_type": "theme",
       "stock_count": 23,
       "active_count": 22,
-      "trade_val_yi": 835.89,
+      "trade_val_yi": 837.38,
       "prev_trade_val_yi": 383.11,
-      "val_diff_yi": 452.79,
-      "growth_pct": 118.19,
-      "share0_pct": 11.87,
+      "val_diff_yi": 454.27,
+      "growth_pct": 118.58,
+      "share0_pct": 11.77,
       "share1_pct": 6.29,
-      "flow_pp": 5.59,
+      "flow_pp": 5.48,
       "avg_pct_chg": -3.61,
       "advances": 3,
       "declines": 19,
       "unchanged": 0,
       "signal": "⚠️ 爆量滯跌出貨",
       "signal_type": "bearish_heavy",
-      "top3_concentration": 47.9,
+      "top3_concentration": 48.0,
       "top_stocks": [
         {
           "code": "3037",
@@ -703,7 +703,7 @@
           "close": 516.0,
           "change": -37.0,
           "pct_change": -6.69,
-          "trade_val_yi": 108.92
+          "trade_val_yi": 109.79
         }
       ]
     },
@@ -712,20 +712,20 @@
       "sector_type": "theme",
       "stock_count": 17,
       "active_count": 17,
-      "trade_val_yi": 358.96,
+      "trade_val_yi": 368.98,
       "prev_trade_val_yi": 180.14,
-      "val_diff_yi": 178.82,
-      "growth_pct": 99.27,
-      "share0_pct": 5.1,
+      "val_diff_yi": 188.84,
+      "growth_pct": 104.83,
+      "share0_pct": 5.19,
       "share1_pct": 2.96,
-      "flow_pp": 2.14,
+      "flow_pp": 2.23,
       "avg_pct_chg": -3.3,
       "advances": 2,
       "declines": 15,
       "unchanged": 0,
       "signal": "⚠️ 爆量滯跌出貨",
       "signal_type": "bearish_heavy",
-      "top3_concentration": 56.9,
+      "top3_concentration": 58.1,
       "top_stocks": [
         {
           "code": "2345",
@@ -734,7 +734,7 @@
           "close": 1655.0,
           "change": 120.0,
           "pct_change": 7.82,
-          "trade_val_yi": 106.77
+          "trade_val_yi": 116.49
         },
         {
           "code": "3081",
@@ -752,7 +752,7 @@
           "close": 204.5,
           "change": 6.5,
           "pct_change": 3.28,
-          "trade_val_yi": 41.54
+          "trade_val_yi": 41.84
         }
       ]
     },
@@ -765,9 +765,9 @@
       "prev_trade_val_yi": 185.49,
       "val_diff_yi": 147.81,
       "growth_pct": 79.69,
-      "share0_pct": 4.73,
+      "share0_pct": 4.68,
       "share1_pct": 3.04,
-      "flow_pp": 1.69,
+      "flow_pp": 1.64,
       "avg_pct_chg": -4.03,
       "advances": 1,
       "declines": 5,
@@ -814,9 +814,9 @@
       "prev_trade_val_yi": 117.83,
       "val_diff_yi": 109.7,
       "growth_pct": 93.1,
-      "share0_pct": 3.23,
+      "share0_pct": 3.2,
       "share1_pct": 1.93,
-      "flow_pp": 1.3,
+      "flow_pp": 1.26,
       "avg_pct_chg": -3.67,
       "advances": 1,
       "declines": 25,
@@ -863,9 +863,9 @@
       "prev_trade_val_yi": 184.9,
       "val_diff_yi": 94.14,
       "growth_pct": 50.91,
-      "share0_pct": 3.96,
+      "share0_pct": 3.92,
       "share1_pct": 3.03,
-      "flow_pp": 0.93,
+      "flow_pp": 0.89,
       "avg_pct_chg": -0.91,
       "advances": 3,
       "declines": 11,
@@ -908,20 +908,20 @@
       "sector_type": "theme",
       "stock_count": 26,
       "active_count": 26,
-      "trade_val_yi": 856.22,
+      "trade_val_yi": 861.89,
       "prev_trade_val_yi": 696.73,
-      "val_diff_yi": 159.5,
-      "growth_pct": 22.89,
-      "share0_pct": 12.16,
+      "val_diff_yi": 165.17,
+      "growth_pct": 23.71,
+      "share0_pct": 12.11,
       "share1_pct": 11.43,
-      "flow_pp": 0.73,
+      "flow_pp": 0.68,
       "avg_pct_chg": 1.28,
       "advances": 17,
       "declines": 8,
       "unchanged": 1,
       "signal": "🔥 主力吸金領漲",
       "signal_type": "bullish_inflow",
-      "top3_concentration": 76.5,
+      "top3_concentration": 76.6,
       "top_stocks": [
         {
           "code": "2454",
@@ -939,7 +939,7 @@
           "close": 5985.0,
           "change": 70.0,
           "pct_change": 1.18,
-          "trade_val_yi": 182.23
+          "trade_val_yi": 187.42
         },
         {
           "code": "3661",
@@ -961,9 +961,9 @@
       "prev_trade_val_yi": 234.41,
       "val_diff_yi": 67.63,
       "growth_pct": 28.85,
-      "share0_pct": 4.29,
+      "share0_pct": 4.24,
       "share1_pct": 3.85,
-      "flow_pp": 0.44,
+      "flow_pp": 0.4,
       "avg_pct_chg": -3.01,
       "advances": 1,
       "declines": 20,
@@ -1055,20 +1055,20 @@
       "sector_type": "theme",
       "stock_count": 32,
       "active_count": 32,
-      "trade_val_yi": 161.89,
+      "trade_val_yi": 164.16,
       "prev_trade_val_yi": 117.62,
-      "val_diff_yi": 44.27,
-      "growth_pct": 37.64,
-      "share0_pct": 2.3,
+      "val_diff_yi": 46.54,
+      "growth_pct": 39.57,
+      "share0_pct": 2.31,
       "share1_pct": 1.93,
-      "flow_pp": 0.37,
+      "flow_pp": 0.38,
       "avg_pct_chg": -2.19,
       "advances": 3,
       "declines": 28,
       "unchanged": 1,
       "signal": "⚠️ 爆量滯跌出貨",
       "signal_type": "bearish_heavy",
-      "top3_concentration": 84.2,
+      "top3_concentration": 84.5,
       "top_stocks": [
         {
           "code": "2327",
@@ -1077,7 +1077,7 @@
           "close": 324.0,
           "change": -7.0,
           "pct_change": -2.11,
-          "trade_val_yi": 76.03
+          "trade_val_yi": 78.3
         },
         {
           "code": "3026",
@@ -1104,20 +1104,20 @@
       "sector_type": "theme",
       "stock_count": 11,
       "active_count": 11,
-      "trade_val_yi": 285.9,
+      "trade_val_yi": 286.55,
       "prev_trade_val_yi": 230.76,
-      "val_diff_yi": 55.14,
-      "growth_pct": 23.9,
-      "share0_pct": 4.06,
+      "val_diff_yi": 55.8,
+      "growth_pct": 24.18,
+      "share0_pct": 4.03,
       "share1_pct": 3.79,
-      "flow_pp": 0.27,
+      "flow_pp": 0.24,
       "avg_pct_chg": -3.76,
       "advances": 0,
       "declines": 10,
       "unchanged": 1,
       "signal": "⚖️ 資金平穩",
       "signal_type": "neutral",
-      "top3_concentration": 77.2,
+      "top3_concentration": 77.3,
       "top_stocks": [
         {
           "code": "2408",
@@ -1135,7 +1135,7 @@
           "close": 96.4,
           "change": -4.6,
           "pct_change": -4.55,
-          "trade_val_yi": 59.33
+          "trade_val_yi": 59.99
         },
         {
           "code": "8299",
@@ -1157,9 +1157,9 @@
       "prev_trade_val_yi": 70.89,
       "val_diff_yi": 24.57,
       "growth_pct": 34.66,
-      "share0_pct": 1.36,
+      "share0_pct": 1.34,
       "share1_pct": 1.16,
-      "flow_pp": 0.19,
+      "flow_pp": 0.18,
       "avg_pct_chg": 1.52,
       "advances": 5,
       "declines": 3,
@@ -1206,9 +1206,9 @@
       "prev_trade_val_yi": 54.0,
       "val_diff_yi": 18.64,
       "growth_pct": 34.52,
-      "share0_pct": 1.03,
+      "share0_pct": 1.02,
       "share1_pct": 0.89,
-      "flow_pp": 0.15,
+      "flow_pp": 0.13,
       "avg_pct_chg": -1.5,
       "advances": 2,
       "declines": 16,
@@ -1251,13 +1251,13 @@
       "sector_type": "theme",
       "stock_count": 9,
       "active_count": 9,
-      "trade_val_yi": 70.57,
+      "trade_val_yi": 70.88,
       "prev_trade_val_yi": 56.87,
-      "val_diff_yi": 13.7,
-      "growth_pct": 24.09,
+      "val_diff_yi": 14.01,
+      "growth_pct": 24.64,
       "share0_pct": 1.0,
       "share1_pct": 0.93,
-      "flow_pp": 0.07,
+      "flow_pp": 0.06,
       "avg_pct_chg": -0.73,
       "advances": 2,
       "declines": 7,
@@ -1282,7 +1282,7 @@
           "close": 622.0,
           "change": -5.0,
           "pct_change": -0.8,
-          "trade_val_yi": 21.91
+          "trade_val_yi": 22.22
         },
         {
           "code": "6209",
@@ -1355,7 +1355,7 @@
       "growth_pct": -26.31,
       "share0_pct": 0.23,
       "share1_pct": 0.37,
-      "flow_pp": -0.13,
+      "flow_pp": -0.14,
       "avg_pct_chg": -0.43,
       "advances": 5,
       "declines": 9,
@@ -1402,9 +1402,9 @@
       "prev_trade_val_yi": 75.76,
       "val_diff_yi": -10.27,
       "growth_pct": -13.56,
-      "share0_pct": 0.93,
+      "share0_pct": 0.92,
       "share1_pct": 1.24,
-      "flow_pp": -0.31,
+      "flow_pp": -0.32,
       "avg_pct_chg": 1.42,
       "advances": 9,
       "declines": 3,
@@ -1451,9 +1451,9 @@
       "prev_trade_val_yi": 112.33,
       "val_diff_yi": -33.65,
       "growth_pct": -29.96,
-      "share0_pct": 1.12,
+      "share0_pct": 1.11,
       "share1_pct": 1.84,
-      "flow_pp": -0.73,
+      "flow_pp": -0.74,
       "avg_pct_chg": -2.71,
       "advances": 1,
       "declines": 13,
@@ -1496,13 +1496,13 @@
       "sector_type": "theme",
       "stock_count": 12,
       "active_count": 12,
-      "trade_val_yi": 170.12,
+      "trade_val_yi": 170.8,
       "prev_trade_val_yi": 206.59,
-      "val_diff_yi": -36.47,
-      "growth_pct": -17.65,
-      "share0_pct": 2.42,
+      "val_diff_yi": -35.78,
+      "growth_pct": -17.32,
+      "share0_pct": 2.4,
       "share1_pct": 3.39,
-      "flow_pp": -0.97,
+      "flow_pp": -0.99,
       "avg_pct_chg": -2.36,
       "advances": 1,
       "declines": 11,
@@ -1518,7 +1518,7 @@
           "close": 940.0,
           "change": -15.0,
           "pct_change": -1.57,
-          "trade_val_yi": 125.13
+          "trade_val_yi": 125.82
         },
         {
           "code": "2301",
@@ -1545,20 +1545,20 @@
       "sector_type": "theme",
       "stock_count": 12,
       "active_count": 12,
-      "trade_val_yi": 200.58,
+      "trade_val_yi": 205.94,
       "prev_trade_val_yi": 248.45,
-      "val_diff_yi": -47.87,
-      "growth_pct": -19.27,
-      "share0_pct": 2.85,
+      "val_diff_yi": -42.51,
+      "growth_pct": -17.11,
+      "share0_pct": 2.89,
       "share1_pct": 4.08,
-      "flow_pp": -1.23,
+      "flow_pp": -1.18,
       "avg_pct_chg": -0.89,
       "advances": 4,
       "declines": 8,
       "unchanged": 0,
       "signal": "❄️ 資金流出回檔",
       "signal_type": "bearish_outflow",
-      "top3_concentration": 55.9,
+      "top3_concentration": 56.5,
       "top_stocks": [
         {
           "code": "2317",
@@ -1567,7 +1567,7 @@
           "close": 209.0,
           "change": 3.0,
           "pct_change": 1.46,
-          "trade_val_yi": 48.44
+          "trade_val_yi": 52.62
         },
         {
           "code": "3231",
@@ -1594,20 +1594,20 @@
       "sector_type": "theme",
       "stock_count": 9,
       "active_count": 9,
-      "trade_val_yi": 890.31,
+      "trade_val_yi": 913.48,
       "prev_trade_val_yi": 984.77,
-      "val_diff_yi": -94.46,
-      "growth_pct": -9.59,
-      "share0_pct": 12.64,
+      "val_diff_yi": -71.3,
+      "growth_pct": -7.24,
+      "share0_pct": 12.84,
       "share1_pct": 16.16,
-      "flow_pp": -3.51,
+      "flow_pp": -3.32,
       "avg_pct_chg": -2.0,
       "advances": 1,
       "declines": 8,
       "unchanged": 0,
       "signal": "❄️ 資金流出回檔",
       "signal_type": "bearish_outflow",
-      "top3_concentration": 92.2,
+      "top3_concentration": 92.4,
       "top_stocks": [
         {
           "code": "2330",
@@ -1616,7 +1616,7 @@
           "close": 2050.0,
           "change": 40.0,
           "pct_change": 1.99,
-          "trade_val_yi": 574.67
+          "trade_val_yi": 597.84
         },
         {
           "code": "3105",
@@ -1645,13 +1645,13 @@
       "sector_type": "official",
       "stock_count": 210,
       "active_count": 207,
-      "trade_val_yi": 1646.66,
+      "trade_val_yi": 1651.11,
       "prev_trade_val_yi": 1042.45,
-      "val_diff_yi": 604.21,
-      "growth_pct": 57.96,
-      "share0_pct": 23.39,
+      "val_diff_yi": 608.66,
+      "growth_pct": 58.39,
+      "share0_pct": 23.2,
       "share1_pct": 17.1,
-      "flow_pp": 6.28,
+      "flow_pp": 6.1,
       "avg_pct_chg": -2.01,
       "advances": 26,
       "declines": 171,
@@ -1685,7 +1685,7 @@
           "close": 940.0,
           "change": -15.0,
           "pct_change": -1.57,
-          "trade_val_yi": 125.13
+          "trade_val_yi": 125.82
         }
       ]
     },
@@ -1694,20 +1694,20 @@
       "sector_type": "official",
       "stock_count": 92,
       "active_count": 92,
-      "trade_val_yi": 436.79,
+      "trade_val_yi": 446.81,
       "prev_trade_val_yi": 253.65,
-      "val_diff_yi": 183.14,
-      "growth_pct": 72.2,
-      "share0_pct": 6.2,
+      "val_diff_yi": 193.16,
+      "growth_pct": 76.15,
+      "share0_pct": 6.28,
       "share1_pct": 4.16,
-      "flow_pp": 2.04,
+      "flow_pp": 2.12,
       "avg_pct_chg": -0.07,
       "advances": 39,
       "declines": 49,
       "unchanged": 4,
       "signal": "⚠️ 爆量滯跌出貨",
       "signal_type": "bearish_heavy",
-      "top3_concentration": 46.8,
+      "top3_concentration": 48.0,
       "top_stocks": [
         {
           "code": "2345",
@@ -1716,7 +1716,7 @@
           "close": 1655.0,
           "change": 120.0,
           "pct_change": 7.82,
-          "trade_val_yi": 106.77
+          "trade_val_yi": 116.49
         },
         {
           "code": "3081",
@@ -1734,7 +1734,7 @@
           "close": 204.5,
           "change": 6.5,
           "pct_change": 3.28,
-          "trade_val_yi": 41.54
+          "trade_val_yi": 41.84
         }
       ]
     },
@@ -1743,13 +1743,13 @@
       "sector_type": "official",
       "stock_count": 25,
       "active_count": 25,
-      "trade_val_yi": 204.17,
+      "trade_val_yi": 205.95,
       "prev_trade_val_yi": 121.53,
-      "val_diff_yi": 82.64,
-      "growth_pct": 68.0,
-      "share0_pct": 2.9,
+      "val_diff_yi": 84.42,
+      "growth_pct": 69.47,
+      "share0_pct": 2.89,
       "share1_pct": 1.99,
-      "flow_pp": 0.91,
+      "flow_pp": 0.9,
       "avg_pct_chg": -1.16,
       "advances": 5,
       "declines": 16,
@@ -1765,7 +1765,7 @@
           "close": 201.5,
           "change": -21.0,
           "pct_change": -9.44,
-          "trade_val_yi": 180.96
+          "trade_val_yi": 182.74
         },
         {
           "code": "1301",
@@ -1796,9 +1796,9 @@
       "prev_trade_val_yi": 111.2,
       "val_diff_yi": 62.15,
       "growth_pct": 55.89,
-      "share0_pct": 2.46,
+      "share0_pct": 2.44,
       "share1_pct": 1.82,
-      "flow_pp": 0.64,
+      "flow_pp": 0.61,
       "avg_pct_chg": -0.66,
       "advances": 34,
       "declines": 60,
@@ -1845,9 +1845,9 @@
       "prev_trade_val_yi": 80.26,
       "val_diff_yi": 25.14,
       "growth_pct": 31.32,
-      "share0_pct": 1.5,
+      "share0_pct": 1.48,
       "share1_pct": 1.32,
-      "flow_pp": 0.18,
+      "flow_pp": 0.16,
       "avg_pct_chg": 0.84,
       "advances": 16,
       "declines": 16,
@@ -1896,7 +1896,7 @@
       "growth_pct": 62.55,
       "share0_pct": 0.09,
       "share1_pct": 0.06,
-      "flow_pp": 0.03,
+      "flow_pp": 0.02,
       "avg_pct_chg": -0.47,
       "advances": 11,
       "declines": 22,
@@ -1931,55 +1931,6 @@
           "change": 0.3,
           "pct_change": 0.68,
           "trade_val_yi": 0.15
-        }
-      ]
-    },
-    {
-      "sector_name": "橡膠工業",
-      "sector_type": "official",
-      "stock_count": 11,
-      "active_count": 11,
-      "trade_val_yi": 2.71,
-      "prev_trade_val_yi": 2.64,
-      "val_diff_yi": 0.07,
-      "growth_pct": 2.5,
-      "share0_pct": 0.04,
-      "share1_pct": 0.04,
-      "flow_pp": -0.0,
-      "avg_pct_chg": -0.37,
-      "advances": 4,
-      "declines": 7,
-      "unchanged": 0,
-      "signal": "⚖️ 資金平穩",
-      "signal_type": "neutral",
-      "top3_concentration": 80.8,
-      "top_stocks": [
-        {
-          "code": "2105",
-          "name": "正新",
-          "market": "twse",
-          "close": 29.3,
-          "change": 0.45,
-          "pct_change": 1.56,
-          "trade_val_yi": 1.33
-        },
-        {
-          "code": "2103",
-          "name": "台橡",
-          "market": "twse",
-          "close": 19.45,
-          "change": -0.4,
-          "pct_change": -2.02,
-          "trade_val_yi": 0.59
-        },
-        {
-          "code": "2101",
-          "name": "南港",
-          "market": "twse",
-          "close": 25.05,
-          "change": -0.25,
-          "pct_change": -0.99,
-          "trade_val_yi": 0.27
         }
       ]
     },
@@ -2131,6 +2082,55 @@
       ]
     },
     {
+      "sector_name": "橡膠工業",
+      "sector_type": "official",
+      "stock_count": 11,
+      "active_count": 11,
+      "trade_val_yi": 2.71,
+      "prev_trade_val_yi": 2.64,
+      "val_diff_yi": 0.07,
+      "growth_pct": 2.5,
+      "share0_pct": 0.04,
+      "share1_pct": 0.04,
+      "flow_pp": -0.01,
+      "avg_pct_chg": -0.37,
+      "advances": 4,
+      "declines": 7,
+      "unchanged": 0,
+      "signal": "⚖️ 資金平穩",
+      "signal_type": "neutral",
+      "top3_concentration": 80.8,
+      "top_stocks": [
+        {
+          "code": "2105",
+          "name": "正新",
+          "market": "twse",
+          "close": 29.3,
+          "change": 0.45,
+          "pct_change": 1.56,
+          "trade_val_yi": 1.33
+        },
+        {
+          "code": "2103",
+          "name": "台橡",
+          "market": "twse",
+          "close": 19.45,
+          "change": -0.4,
+          "pct_change": -2.02,
+          "trade_val_yi": 0.59
+        },
+        {
+          "code": "2101",
+          "name": "南港",
+          "market": "twse",
+          "close": 25.05,
+          "change": -0.25,
+          "pct_change": -0.99,
+          "trade_val_yi": 0.27
+        }
+      ]
+    },
+    {
       "sector_name": "綠能環保",
       "sector_type": "official",
       "stock_count": 46,
@@ -2229,73 +2229,24 @@
       ]
     },
     {
-      "sector_name": "油電燃氣業",
-      "sector_type": "official",
-      "stock_count": 12,
-      "active_count": 12,
-      "trade_val_yi": 21.79,
-      "prev_trade_val_yi": 20.96,
-      "val_diff_yi": 0.83,
-      "growth_pct": 3.95,
-      "share0_pct": 0.31,
-      "share1_pct": 0.34,
-      "flow_pp": -0.03,
-      "avg_pct_chg": -0.48,
-      "advances": 6,
-      "declines": 4,
-      "unchanged": 2,
-      "signal": "⚖️ 資金平穩",
-      "signal_type": "neutral",
-      "top3_concentration": 99.7,
-      "top_stocks": [
-        {
-          "code": "6505",
-          "name": "台塑化",
-          "market": "twse",
-          "close": 73.1,
-          "change": -4.4,
-          "pct_change": -5.68,
-          "trade_val_yi": 20.9
-        },
-        {
-          "code": "8926",
-          "name": "台汽電",
-          "market": "twse",
-          "close": 47.95,
-          "change": -0.05,
-          "pct_change": -0.1,
-          "trade_val_yi": 0.79
-        },
-        {
-          "code": "9908",
-          "name": "大台北",
-          "market": "twse",
-          "close": 28.45,
-          "change": 0.1,
-          "pct_change": 0.35,
-          "trade_val_yi": 0.04
-        }
-      ]
-    },
-    {
       "sector_name": "貿易百貨業",
       "sector_type": "official",
       "stock_count": 18,
       "active_count": 18,
-      "trade_val_yi": 4.16,
+      "trade_val_yi": 4.83,
       "prev_trade_val_yi": 5.49,
-      "val_diff_yi": -1.33,
-      "growth_pct": -24.27,
-      "share0_pct": 0.06,
+      "val_diff_yi": -0.67,
+      "growth_pct": -12.18,
+      "share0_pct": 0.07,
       "share1_pct": 0.09,
-      "flow_pp": -0.03,
+      "flow_pp": -0.02,
       "avg_pct_chg": 0.48,
       "advances": 7,
       "declines": 9,
       "unchanged": 2,
       "signal": "⚖️ 資金平穩",
       "signal_type": "neutral",
-      "top3_concentration": 84.6,
+      "top3_concentration": 82.2,
       "top_stocks": [
         {
           "code": "2912",
@@ -2307,6 +2258,15 @@
           "trade_val_yi": 2.61
         },
         {
+          "code": "2905",
+          "name": "三商",
+          "market": "twse",
+          "close": 12.55,
+          "change": -0.1,
+          "pct_change": -0.79,
+          "trade_val_yi": 0.76
+        },
+        {
           "code": "2915",
           "name": "潤泰全",
           "market": "twse",
@@ -2314,15 +2274,55 @@
           "change": 0.0,
           "pct_change": 0.0,
           "trade_val_yi": 0.6
+        }
+      ]
+    },
+    {
+      "sector_name": "其他電子業",
+      "sector_type": "official",
+      "stock_count": 95,
+      "active_count": 95,
+      "trade_val_yi": 289.04,
+      "prev_trade_val_yi": 249.68,
+      "val_diff_yi": 39.37,
+      "growth_pct": 15.77,
+      "share0_pct": 4.06,
+      "share1_pct": 4.1,
+      "flow_pp": -0.03,
+      "avg_pct_chg": -1.86,
+      "advances": 23,
+      "declines": 68,
+      "unchanged": 4,
+      "signal": "⚖️ 資金平穩",
+      "signal_type": "neutral",
+      "top3_concentration": 45.6,
+      "top_stocks": [
+        {
+          "code": "2317",
+          "name": "鴻海",
+          "market": "twse",
+          "close": 209.0,
+          "change": 3.0,
+          "pct_change": 1.46,
+          "trade_val_yi": 52.62
         },
         {
-          "code": "2903",
-          "name": "遠百",
+          "code": "2360",
+          "name": "致茂",
           "market": "twse",
-          "close": 19.25,
-          "change": 0.0,
-          "pct_change": 0.0,
-          "trade_val_yi": 0.31
+          "close": 991.0,
+          "change": -19.0,
+          "pct_change": -1.88,
+          "trade_val_yi": 42.81
+        },
+        {
+          "code": "3324",
+          "name": "雙鴻",
+          "market": "tpex",
+          "close": 808.0,
+          "change": -8.0,
+          "pct_change": -0.98,
+          "trade_val_yi": 36.31
         }
       ]
     },
@@ -2372,6 +2372,55 @@
           "change": -0.3,
           "pct_change": -0.3,
           "trade_val_yi": 1.12
+        }
+      ]
+    },
+    {
+      "sector_name": "油電燃氣業",
+      "sector_type": "official",
+      "stock_count": 12,
+      "active_count": 12,
+      "trade_val_yi": 21.79,
+      "prev_trade_val_yi": 20.96,
+      "val_diff_yi": 0.83,
+      "growth_pct": 3.95,
+      "share0_pct": 0.31,
+      "share1_pct": 0.34,
+      "flow_pp": -0.04,
+      "avg_pct_chg": -0.48,
+      "advances": 6,
+      "declines": 4,
+      "unchanged": 2,
+      "signal": "⚖️ 資金平穩",
+      "signal_type": "neutral",
+      "top3_concentration": 99.7,
+      "top_stocks": [
+        {
+          "code": "6505",
+          "name": "台塑化",
+          "market": "twse",
+          "close": 73.1,
+          "change": -4.4,
+          "pct_change": -5.68,
+          "trade_val_yi": 20.9
+        },
+        {
+          "code": "8926",
+          "name": "台汽電",
+          "market": "twse",
+          "close": 47.95,
+          "change": -0.05,
+          "pct_change": -0.1,
+          "trade_val_yi": 0.79
+        },
+        {
+          "code": "9908",
+          "name": "大台北",
+          "market": "twse",
+          "close": 28.45,
+          "change": 0.1,
+          "pct_change": 0.35,
+          "trade_val_yi": 0.04
         }
       ]
     },
@@ -2572,55 +2621,6 @@
       ]
     },
     {
-      "sector_name": "玻璃陶瓷",
-      "sector_type": "official",
-      "stock_count": 5,
-      "active_count": 5,
-      "trade_val_yi": 124.4,
-      "prev_trade_val_yi": 112.07,
-      "val_diff_yi": 12.34,
-      "growth_pct": 11.01,
-      "share0_pct": 1.77,
-      "share1_pct": 1.84,
-      "flow_pp": -0.07,
-      "avg_pct_chg": -2.18,
-      "advances": 1,
-      "declines": 4,
-      "unchanged": 0,
-      "signal": "⚖️ 資金平穩",
-      "signal_type": "neutral",
-      "top3_concentration": 100.0,
-      "top_stocks": [
-        {
-          "code": "1802",
-          "name": "台玻",
-          "market": "twse",
-          "close": 57.8,
-          "change": -2.1,
-          "pct_change": -3.51,
-          "trade_val_yi": 124.03
-        },
-        {
-          "code": "1809",
-          "name": "中釉",
-          "market": "twse",
-          "close": 28.15,
-          "change": -1.5,
-          "pct_change": -5.06,
-          "trade_val_yi": 0.25
-        },
-        {
-          "code": "1810",
-          "name": "和成",
-          "market": "twse",
-          "close": 17.3,
-          "change": -0.2,
-          "pct_change": -1.14,
-          "trade_val_yi": 0.09
-        }
-      ]
-    },
-    {
       "sector_name": "化學工業",
       "sector_type": "official",
       "stock_count": 42,
@@ -2719,6 +2719,55 @@
       ]
     },
     {
+      "sector_name": "玻璃陶瓷",
+      "sector_type": "official",
+      "stock_count": 5,
+      "active_count": 5,
+      "trade_val_yi": 124.4,
+      "prev_trade_val_yi": 112.07,
+      "val_diff_yi": 12.34,
+      "growth_pct": 11.01,
+      "share0_pct": 1.75,
+      "share1_pct": 1.84,
+      "flow_pp": -0.09,
+      "avg_pct_chg": -2.18,
+      "advances": 1,
+      "declines": 4,
+      "unchanged": 0,
+      "signal": "⚖️ 資金平穩",
+      "signal_type": "neutral",
+      "top3_concentration": 100.0,
+      "top_stocks": [
+        {
+          "code": "1802",
+          "name": "台玻",
+          "market": "twse",
+          "close": 57.8,
+          "change": -2.1,
+          "pct_change": -3.51,
+          "trade_val_yi": 124.03
+        },
+        {
+          "code": "1809",
+          "name": "中釉",
+          "market": "twse",
+          "close": 28.15,
+          "change": -1.5,
+          "pct_change": -5.06,
+          "trade_val_yi": 0.25
+        },
+        {
+          "code": "1810",
+          "name": "和成",
+          "market": "twse",
+          "close": 17.3,
+          "change": -0.2,
+          "pct_change": -1.14,
+          "trade_val_yi": 0.09
+        }
+      ]
+    },
+    {
       "sector_name": "文化創意業",
       "sector_type": "official",
       "stock_count": 26,
@@ -2764,55 +2813,6 @@
           "change": -0.8,
           "pct_change": -1.17,
           "trade_val_yi": 0.09
-        }
-      ]
-    },
-    {
-      "sector_name": "其他電子業",
-      "sector_type": "official",
-      "stock_count": 95,
-      "active_count": 95,
-      "trade_val_yi": 281.42,
-      "prev_trade_val_yi": 249.68,
-      "val_diff_yi": 31.74,
-      "growth_pct": 12.71,
-      "share0_pct": 4.0,
-      "share1_pct": 4.1,
-      "flow_pp": -0.1,
-      "avg_pct_chg": -1.86,
-      "advances": 23,
-      "declines": 68,
-      "unchanged": 4,
-      "signal": "⚖️ 資金平穩",
-      "signal_type": "neutral",
-      "top3_concentration": 44.1,
-      "top_stocks": [
-        {
-          "code": "2317",
-          "name": "鴻海",
-          "market": "twse",
-          "close": 209.0,
-          "change": 3.0,
-          "pct_change": 1.46,
-          "trade_val_yi": 48.44
-        },
-        {
-          "code": "2360",
-          "name": "致茂",
-          "market": "twse",
-          "close": 991.0,
-          "change": -19.0,
-          "pct_change": -1.88,
-          "trade_val_yi": 39.37
-        },
-        {
-          "code": "3324",
-          "name": "雙鴻",
-          "market": "tpex",
-          "close": 808.0,
-          "change": -8.0,
-          "pct_change": -0.98,
-          "trade_val_yi": 36.31
         }
       ]
     },
@@ -2874,7 +2874,7 @@
       "prev_trade_val_yi": 32.38,
       "val_diff_yi": -3.13,
       "growth_pct": -9.68,
-      "share0_pct": 0.42,
+      "share0_pct": 0.41,
       "share1_pct": 0.53,
       "flow_pp": -0.12,
       "avg_pct_chg": -0.97,
@@ -2968,20 +2968,20 @@
       "sector_type": "official",
       "stock_count": 116,
       "active_count": 113,
-      "trade_val_yi": 197.66,
+      "trade_val_yi": 197.97,
       "prev_trade_val_yi": 181.49,
-      "val_diff_yi": 16.17,
-      "growth_pct": 8.91,
-      "share0_pct": 2.81,
+      "val_diff_yi": 16.48,
+      "growth_pct": 9.08,
+      "share0_pct": 2.78,
       "share1_pct": 2.98,
-      "flow_pp": -0.17,
+      "flow_pp": -0.2,
       "avg_pct_chg": -1.1,
       "advances": 24,
       "declines": 85,
       "unchanged": 4,
       "signal": "⚖️ 資金平穩",
       "signal_type": "neutral",
-      "top3_concentration": 48.2,
+      "top3_concentration": 48.1,
       "top_stocks": [
         {
           "code": "3008",
@@ -3021,9 +3021,9 @@
       "prev_trade_val_yi": 69.29,
       "val_diff_yi": -13.5,
       "growth_pct": -19.48,
-      "share0_pct": 0.79,
+      "share0_pct": 0.78,
       "share1_pct": 1.14,
-      "flow_pp": -0.34,
+      "flow_pp": -0.35,
       "avg_pct_chg": 0.09,
       "advances": 44,
       "declines": 35,
@@ -3066,13 +3066,13 @@
       "sector_type": "official",
       "stock_count": 111,
       "active_count": 111,
-      "trade_val_yi": 414.4,
+      "trade_val_yi": 416.33,
       "prev_trade_val_yi": 383.95,
-      "val_diff_yi": 30.45,
-      "growth_pct": 7.93,
-      "share0_pct": 5.89,
+      "val_diff_yi": 32.38,
+      "growth_pct": 8.43,
+      "share0_pct": 5.85,
       "share1_pct": 6.3,
-      "flow_pp": -0.41,
+      "flow_pp": -0.45,
       "avg_pct_chg": -0.89,
       "advances": 39,
       "declines": 68,
@@ -3097,7 +3097,7 @@
           "close": 676.0,
           "change": 27.0,
           "pct_change": 4.16,
-          "trade_val_yi": 41.8
+          "trade_val_yi": 42.56
         },
         {
           "code": "4916",
@@ -3119,9 +3119,9 @@
       "prev_trade_val_yi": 143.02,
       "val_diff_yi": -8.66,
       "growth_pct": -6.05,
-      "share0_pct": 1.91,
+      "share0_pct": 1.89,
       "share1_pct": 2.35,
-      "flow_pp": -0.44,
+      "flow_pp": -0.46,
       "avg_pct_chg": 4.61,
       "advances": 37,
       "declines": 8,
@@ -3168,9 +3168,9 @@
       "prev_trade_val_yi": 105.45,
       "val_diff_yi": -21.52,
       "growth_pct": -20.4,
-      "share0_pct": 1.19,
+      "share0_pct": 1.18,
       "share1_pct": 1.73,
-      "flow_pp": -0.54,
+      "flow_pp": -0.55,
       "avg_pct_chg": 0.14,
       "advances": 71,
       "declines": 68,
@@ -3213,20 +3213,20 @@
       "sector_type": "official",
       "stock_count": 40,
       "active_count": 40,
-      "trade_val_yi": 192.92,
+      "trade_val_yi": 211.28,
       "prev_trade_val_yi": 225.03,
-      "val_diff_yi": -32.11,
-      "growth_pct": -14.27,
-      "share0_pct": 2.74,
+      "val_diff_yi": -13.75,
+      "growth_pct": -6.11,
+      "share0_pct": 2.97,
       "share1_pct": 3.69,
-      "flow_pp": -0.95,
+      "flow_pp": -0.72,
       "avg_pct_chg": -0.56,
       "advances": 10,
       "declines": 27,
       "unchanged": 3,
       "signal": "❄️ 資金流出回檔",
       "signal_type": "bearish_outflow",
-      "top3_concentration": 48.6,
+      "top3_concentration": 44.4,
       "top_stocks": [
         {
           "code": "2887",
@@ -3258,6 +3258,55 @@
       ]
     },
     {
+      "sector_name": "半導體業",
+      "sector_type": "official",
+      "stock_count": 207,
+      "active_count": 206,
+      "trade_val_yi": 2561.98,
+      "prev_trade_val_yi": 2254.05,
+      "val_diff_yi": 307.93,
+      "growth_pct": 13.66,
+      "share0_pct": 36.0,
+      "share1_pct": 36.99,
+      "flow_pp": -0.98,
+      "avg_pct_chg": -1.52,
+      "advances": 49,
+      "declines": 148,
+      "unchanged": 9,
+      "signal": "❄️ 資金流出回檔",
+      "signal_type": "bearish_outflow",
+      "top3_concentration": 43.0,
+      "top_stocks": [
+        {
+          "code": "2330",
+          "name": "台積電",
+          "market": "twse",
+          "close": 2050.0,
+          "change": 40.0,
+          "pct_change": 1.99,
+          "trade_val_yi": 597.84
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "market": "twse",
+          "close": 3450.0,
+          "change": -35.0,
+          "pct_change": -1.0,
+          "trade_val_yi": 316.69
+        },
+        {
+          "code": "3443",
+          "name": "創意",
+          "market": "twse",
+          "close": 5985.0,
+          "change": 70.0,
+          "pct_change": 1.18,
+          "trade_val_yi": 187.42
+        }
+      ]
+    },
+    {
       "sector_name": "數位雲端業",
       "sector_type": "official",
       "stock_count": 40,
@@ -3266,9 +3315,9 @@
       "prev_trade_val_yi": 137.07,
       "val_diff_yi": -49.48,
       "growth_pct": -36.1,
-      "share0_pct": 1.24,
+      "share0_pct": 1.23,
       "share1_pct": 2.25,
-      "flow_pp": -1.01,
+      "flow_pp": -1.02,
       "avg_pct_chg": 1.55,
       "advances": 22,
       "declines": 12,
@@ -3305,55 +3354,6 @@
           "trade_val_yi": 4.33
         }
       ]
-    },
-    {
-      "sector_name": "半導體業",
-      "sector_type": "official",
-      "stock_count": 207,
-      "active_count": 206,
-      "trade_val_yi": 2532.48,
-      "prev_trade_val_yi": 2254.05,
-      "val_diff_yi": 278.44,
-      "growth_pct": 12.35,
-      "share0_pct": 35.97,
-      "share1_pct": 36.99,
-      "flow_pp": -1.02,
-      "avg_pct_chg": -1.52,
-      "advances": 49,
-      "declines": 148,
-      "unchanged": 9,
-      "signal": "❄️ 資金流出回檔",
-      "signal_type": "bearish_outflow",
-      "top3_concentration": 42.4,
-      "top_stocks": [
-        {
-          "code": "2330",
-          "name": "台積電",
-          "market": "twse",
-          "close": 2050.0,
-          "change": 40.0,
-          "pct_change": 1.99,
-          "trade_val_yi": 574.67
-        },
-        {
-          "code": "2454",
-          "name": "聯發科",
-          "market": "twse",
-          "close": 3450.0,
-          "change": -35.0,
-          "pct_change": -1.0,
-          "trade_val_yi": 316.69
-        },
-        {
-          "code": "3443",
-          "name": "創意",
-          "market": "twse",
-          "close": 5985.0,
-          "change": 70.0,
-          "pct_change": 1.18,
-          "trade_val_yi": 182.23
-        }
-      ]
     }
   ],
   "all_sectors": [
@@ -3362,13 +3362,13 @@
       "sector_type": "official",
       "stock_count": 210,
       "active_count": 207,
-      "trade_val_yi": 1646.66,
+      "trade_val_yi": 1651.11,
       "prev_trade_val_yi": 1042.45,
-      "val_diff_yi": 604.21,
-      "growth_pct": 57.96,
-      "share0_pct": 23.39,
+      "val_diff_yi": 608.66,
+      "growth_pct": 58.39,
+      "share0_pct": 23.2,
       "share1_pct": 17.1,
-      "flow_pp": 6.28,
+      "flow_pp": 6.1,
       "avg_pct_chg": -2.01,
       "advances": 26,
       "declines": 171,
@@ -3402,7 +3402,7 @@
           "close": 940.0,
           "change": -15.0,
           "pct_change": -1.57,
-          "trade_val_yi": 125.13
+          "trade_val_yi": 125.82
         }
       ]
     },
@@ -3411,20 +3411,20 @@
       "sector_type": "theme",
       "stock_count": 23,
       "active_count": 22,
-      "trade_val_yi": 835.89,
+      "trade_val_yi": 837.38,
       "prev_trade_val_yi": 383.11,
-      "val_diff_yi": 452.79,
-      "growth_pct": 118.19,
-      "share0_pct": 11.87,
+      "val_diff_yi": 454.27,
+      "growth_pct": 118.58,
+      "share0_pct": 11.77,
       "share1_pct": 6.29,
-      "flow_pp": 5.59,
+      "flow_pp": 5.48,
       "avg_pct_chg": -3.61,
       "advances": 3,
       "declines": 19,
       "unchanged": 0,
       "signal": "⚠️ 爆量滯跌出貨",
       "signal_type": "bearish_heavy",
-      "top3_concentration": 47.9,
+      "top3_concentration": 48.0,
       "top_stocks": [
         {
           "code": "3037",
@@ -3451,7 +3451,7 @@
           "close": 516.0,
           "change": -37.0,
           "pct_change": -6.69,
-          "trade_val_yi": 108.92
+          "trade_val_yi": 109.79
         }
       ]
     },
@@ -3460,20 +3460,20 @@
       "sector_type": "theme",
       "stock_count": 17,
       "active_count": 17,
-      "trade_val_yi": 358.96,
+      "trade_val_yi": 368.98,
       "prev_trade_val_yi": 180.14,
-      "val_diff_yi": 178.82,
-      "growth_pct": 99.27,
-      "share0_pct": 5.1,
+      "val_diff_yi": 188.84,
+      "growth_pct": 104.83,
+      "share0_pct": 5.19,
       "share1_pct": 2.96,
-      "flow_pp": 2.14,
+      "flow_pp": 2.23,
       "avg_pct_chg": -3.3,
       "advances": 2,
       "declines": 15,
       "unchanged": 0,
       "signal": "⚠️ 爆量滯跌出貨",
       "signal_type": "bearish_heavy",
-      "top3_concentration": 56.9,
+      "top3_concentration": 58.1,
       "top_stocks": [
         {
           "code": "2345",
@@ -3482,7 +3482,7 @@
           "close": 1655.0,
           "change": 120.0,
           "pct_change": 7.82,
-          "trade_val_yi": 106.77
+          "trade_val_yi": 116.49
         },
         {
           "code": "3081",
@@ -3500,7 +3500,7 @@
           "close": 204.5,
           "change": 6.5,
           "pct_change": 3.28,
-          "trade_val_yi": 41.54
+          "trade_val_yi": 41.84
         }
       ]
     },
@@ -3509,20 +3509,20 @@
       "sector_type": "official",
       "stock_count": 92,
       "active_count": 92,
-      "trade_val_yi": 436.79,
+      "trade_val_yi": 446.81,
       "prev_trade_val_yi": 253.65,
-      "val_diff_yi": 183.14,
-      "growth_pct": 72.2,
-      "share0_pct": 6.2,
+      "val_diff_yi": 193.16,
+      "growth_pct": 76.15,
+      "share0_pct": 6.28,
       "share1_pct": 4.16,
-      "flow_pp": 2.04,
+      "flow_pp": 2.12,
       "avg_pct_chg": -0.07,
       "advances": 39,
       "declines": 49,
       "unchanged": 4,
       "signal": "⚠️ 爆量滯跌出貨",
       "signal_type": "bearish_heavy",
-      "top3_concentration": 46.8,
+      "top3_concentration": 48.0,
       "top_stocks": [
         {
           "code": "2345",
@@ -3531,7 +3531,7 @@
           "close": 1655.0,
           "change": 120.0,
           "pct_change": 7.82,
-          "trade_val_yi": 106.77
+          "trade_val_yi": 116.49
         },
         {
           "code": "3081",
@@ -3549,7 +3549,7 @@
           "close": 204.5,
           "change": 6.5,
           "pct_change": 3.28,
-          "trade_val_yi": 41.54
+          "trade_val_yi": 41.84
         }
       ]
     },
@@ -3562,9 +3562,9 @@
       "prev_trade_val_yi": 185.49,
       "val_diff_yi": 147.81,
       "growth_pct": 79.69,
-      "share0_pct": 4.73,
+      "share0_pct": 4.68,
       "share1_pct": 3.04,
-      "flow_pp": 1.69,
+      "flow_pp": 1.64,
       "avg_pct_chg": -4.03,
       "advances": 1,
       "declines": 5,
@@ -3611,9 +3611,9 @@
       "prev_trade_val_yi": 117.83,
       "val_diff_yi": 109.7,
       "growth_pct": 93.1,
-      "share0_pct": 3.23,
+      "share0_pct": 3.2,
       "share1_pct": 1.93,
-      "flow_pp": 1.3,
+      "flow_pp": 1.26,
       "avg_pct_chg": -3.67,
       "advances": 1,
       "declines": 25,
@@ -3652,6 +3652,55 @@
       ]
     },
     {
+      "sector_name": "塑膠工業",
+      "sector_type": "official",
+      "stock_count": 25,
+      "active_count": 25,
+      "trade_val_yi": 205.95,
+      "prev_trade_val_yi": 121.53,
+      "val_diff_yi": 84.42,
+      "growth_pct": 69.47,
+      "share0_pct": 2.89,
+      "share1_pct": 1.99,
+      "flow_pp": 0.9,
+      "avg_pct_chg": -1.16,
+      "advances": 5,
+      "declines": 16,
+      "unchanged": 4,
+      "signal": "⚠️ 爆量滯跌出貨",
+      "signal_type": "bearish_heavy",
+      "top3_concentration": 99.1,
+      "top_stocks": [
+        {
+          "code": "1303",
+          "name": "南亞",
+          "market": "twse",
+          "close": 201.5,
+          "change": -21.0,
+          "pct_change": -9.44,
+          "trade_val_yi": 182.74
+        },
+        {
+          "code": "1301",
+          "name": "台塑",
+          "market": "twse",
+          "close": 56.1,
+          "change": 0.1,
+          "pct_change": 0.18,
+          "trade_val_yi": 13.26
+        },
+        {
+          "code": "1326",
+          "name": "台化",
+          "market": "twse",
+          "close": 56.3,
+          "change": -1.2,
+          "pct_change": -2.09,
+          "trade_val_yi": 8.08
+        }
+      ]
+    },
+    {
       "sector_name": "散熱模組",
       "sector_type": "theme",
       "stock_count": 15,
@@ -3660,9 +3709,9 @@
       "prev_trade_val_yi": 184.9,
       "val_diff_yi": 94.14,
       "growth_pct": 50.91,
-      "share0_pct": 3.96,
+      "share0_pct": 3.92,
       "share1_pct": 3.03,
-      "flow_pp": 0.93,
+      "flow_pp": 0.89,
       "avg_pct_chg": -0.91,
       "advances": 3,
       "declines": 11,
@@ -3701,73 +3750,24 @@
       ]
     },
     {
-      "sector_name": "塑膠工業",
-      "sector_type": "official",
-      "stock_count": 25,
-      "active_count": 25,
-      "trade_val_yi": 204.17,
-      "prev_trade_val_yi": 121.53,
-      "val_diff_yi": 82.64,
-      "growth_pct": 68.0,
-      "share0_pct": 2.9,
-      "share1_pct": 1.99,
-      "flow_pp": 0.91,
-      "avg_pct_chg": -1.16,
-      "advances": 5,
-      "declines": 16,
-      "unchanged": 4,
-      "signal": "⚠️ 爆量滯跌出貨",
-      "signal_type": "bearish_heavy",
-      "top3_concentration": 99.1,
-      "top_stocks": [
-        {
-          "code": "1303",
-          "name": "南亞",
-          "market": "twse",
-          "close": 201.5,
-          "change": -21.0,
-          "pct_change": -9.44,
-          "trade_val_yi": 180.96
-        },
-        {
-          "code": "1301",
-          "name": "台塑",
-          "market": "twse",
-          "close": 56.1,
-          "change": 0.1,
-          "pct_change": 0.18,
-          "trade_val_yi": 13.26
-        },
-        {
-          "code": "1326",
-          "name": "台化",
-          "market": "twse",
-          "close": 56.3,
-          "change": -1.2,
-          "pct_change": -2.09,
-          "trade_val_yi": 8.08
-        }
-      ]
-    },
-    {
       "sector_name": "IC 設計",
       "sector_type": "theme",
       "stock_count": 26,
       "active_count": 26,
-      "trade_val_yi": 856.22,
+      "trade_val_yi": 861.89,
       "prev_trade_val_yi": 696.73,
-      "val_diff_yi": 159.5,
-      "growth_pct": 22.89,
-      "share0_pct": 12.16,
+      "val_diff_yi": 165.17,
+      "growth_pct": 23.71,
+      "share0_pct": 12.11,
       "share1_pct": 11.43,
-      "flow_pp": 0.73,
+      "flow_pp": 0.68,
       "avg_pct_chg": 1.28,
       "advances": 17,
       "declines": 8,
       "unchanged": 1,
       "signal": "🔥 主力吸金領漲",
       "signal_type": "bullish_inflow",
-      "top3_concentration": 76.5,
+      "top3_concentration": 76.6,
       "top_stocks": [
         {
           "code": "2454",
@@ -3785,7 +3785,7 @@
           "close": 5985.0,
           "change": 70.0,
           "pct_change": 1.18,
-          "trade_val_yi": 182.23
+          "trade_val_yi": 187.42
         },
         {
           "code": "3661",
@@ -3807,9 +3807,9 @@
       "prev_trade_val_yi": 111.2,
       "val_diff_yi": 62.15,
       "growth_pct": 55.89,
-      "share0_pct": 2.46,
+      "share0_pct": 2.44,
       "share1_pct": 1.82,
-      "flow_pp": 0.64,
+      "flow_pp": 0.61,
       "avg_pct_chg": -0.66,
       "advances": 34,
       "declines": 60,
@@ -3856,9 +3856,9 @@
       "prev_trade_val_yi": 234.41,
       "val_diff_yi": 67.63,
       "growth_pct": 28.85,
-      "share0_pct": 4.29,
+      "share0_pct": 4.24,
       "share1_pct": 3.85,
-      "flow_pp": 0.44,
+      "flow_pp": 0.4,
       "avg_pct_chg": -3.01,
       "advances": 1,
       "declines": 20,
@@ -3950,20 +3950,20 @@
       "sector_type": "theme",
       "stock_count": 32,
       "active_count": 32,
-      "trade_val_yi": 161.89,
+      "trade_val_yi": 164.16,
       "prev_trade_val_yi": 117.62,
-      "val_diff_yi": 44.27,
-      "growth_pct": 37.64,
-      "share0_pct": 2.3,
+      "val_diff_yi": 46.54,
+      "growth_pct": 39.57,
+      "share0_pct": 2.31,
       "share1_pct": 1.93,
-      "flow_pp": 0.37,
+      "flow_pp": 0.38,
       "avg_pct_chg": -2.19,
       "advances": 3,
       "declines": 28,
       "unchanged": 1,
       "signal": "⚠️ 爆量滯跌出貨",
       "signal_type": "bearish_heavy",
-      "top3_concentration": 84.2,
+      "top3_concentration": 84.5,
       "top_stocks": [
         {
           "code": "2327",
@@ -3972,7 +3972,7 @@
           "close": 324.0,
           "change": -7.0,
           "pct_change": -2.11,
-          "trade_val_yi": 76.03
+          "trade_val_yi": 78.3
         },
         {
           "code": "3026",
@@ -3999,20 +3999,20 @@
       "sector_type": "theme",
       "stock_count": 11,
       "active_count": 11,
-      "trade_val_yi": 285.9,
+      "trade_val_yi": 286.55,
       "prev_trade_val_yi": 230.76,
-      "val_diff_yi": 55.14,
-      "growth_pct": 23.9,
-      "share0_pct": 4.06,
+      "val_diff_yi": 55.8,
+      "growth_pct": 24.18,
+      "share0_pct": 4.03,
       "share1_pct": 3.79,
-      "flow_pp": 0.27,
+      "flow_pp": 0.24,
       "avg_pct_chg": -3.76,
       "advances": 0,
       "declines": 10,
       "unchanged": 1,
       "signal": "⚖️ 資金平穩",
       "signal_type": "neutral",
-      "top3_concentration": 77.2,
+      "top3_concentration": 77.3,
       "top_stocks": [
         {
           "code": "2408",
@@ -4030,7 +4030,7 @@
           "close": 96.4,
           "change": -4.6,
           "pct_change": -4.55,
-          "trade_val_yi": 59.33
+          "trade_val_yi": 59.99
         },
         {
           "code": "8299",
@@ -4052,9 +4052,9 @@
       "prev_trade_val_yi": 70.89,
       "val_diff_yi": 24.57,
       "growth_pct": 34.66,
-      "share0_pct": 1.36,
+      "share0_pct": 1.34,
       "share1_pct": 1.16,
-      "flow_pp": 0.19,
+      "flow_pp": 0.18,
       "avg_pct_chg": 1.52,
       "advances": 5,
       "declines": 3,
@@ -4101,9 +4101,9 @@
       "prev_trade_val_yi": 80.26,
       "val_diff_yi": 25.14,
       "growth_pct": 31.32,
-      "share0_pct": 1.5,
+      "share0_pct": 1.48,
       "share1_pct": 1.32,
-      "flow_pp": 0.18,
+      "flow_pp": 0.16,
       "avg_pct_chg": 0.84,
       "advances": 16,
       "declines": 16,
@@ -4150,9 +4150,9 @@
       "prev_trade_val_yi": 54.0,
       "val_diff_yi": 18.64,
       "growth_pct": 34.52,
-      "share0_pct": 1.03,
+      "share0_pct": 1.02,
       "share1_pct": 0.89,
-      "flow_pp": 0.15,
+      "flow_pp": 0.13,
       "avg_pct_chg": -1.5,
       "advances": 2,
       "declines": 16,
@@ -4195,13 +4195,13 @@
       "sector_type": "theme",
       "stock_count": 9,
       "active_count": 9,
-      "trade_val_yi": 70.57,
+      "trade_val_yi": 70.88,
       "prev_trade_val_yi": 56.87,
-      "val_diff_yi": 13.7,
-      "growth_pct": 24.09,
+      "val_diff_yi": 14.01,
+      "growth_pct": 24.64,
       "share0_pct": 1.0,
       "share1_pct": 0.93,
-      "flow_pp": 0.07,
+      "flow_pp": 0.06,
       "avg_pct_chg": -0.73,
       "advances": 2,
       "declines": 7,
@@ -4226,7 +4226,7 @@
           "close": 622.0,
           "change": -5.0,
           "pct_change": -0.8,
-          "trade_val_yi": 21.91
+          "trade_val_yi": 22.22
         },
         {
           "code": "6209",
@@ -4250,7 +4250,7 @@
       "growth_pct": 62.55,
       "share0_pct": 0.09,
       "share1_pct": 0.06,
-      "flow_pp": 0.03,
+      "flow_pp": 0.02,
       "avg_pct_chg": -0.47,
       "advances": 11,
       "declines": 22,
@@ -4285,55 +4285,6 @@
           "change": 0.3,
           "pct_change": 0.68,
           "trade_val_yi": 0.15
-        }
-      ]
-    },
-    {
-      "sector_name": "橡膠工業",
-      "sector_type": "official",
-      "stock_count": 11,
-      "active_count": 11,
-      "trade_val_yi": 2.71,
-      "prev_trade_val_yi": 2.64,
-      "val_diff_yi": 0.07,
-      "growth_pct": 2.5,
-      "share0_pct": 0.04,
-      "share1_pct": 0.04,
-      "flow_pp": -0.0,
-      "avg_pct_chg": -0.37,
-      "advances": 4,
-      "declines": 7,
-      "unchanged": 0,
-      "signal": "⚖️ 資金平穩",
-      "signal_type": "neutral",
-      "top3_concentration": 80.8,
-      "top_stocks": [
-        {
-          "code": "2105",
-          "name": "正新",
-          "market": "twse",
-          "close": 29.3,
-          "change": 0.45,
-          "pct_change": 1.56,
-          "trade_val_yi": 1.33
-        },
-        {
-          "code": "2103",
-          "name": "台橡",
-          "market": "twse",
-          "close": 19.45,
-          "change": -0.4,
-          "pct_change": -2.02,
-          "trade_val_yi": 0.59
-        },
-        {
-          "code": "2101",
-          "name": "南港",
-          "market": "twse",
-          "close": 25.05,
-          "change": -0.25,
-          "pct_change": -0.99,
-          "trade_val_yi": 0.27
         }
       ]
     },
@@ -4485,6 +4436,55 @@
       ]
     },
     {
+      "sector_name": "橡膠工業",
+      "sector_type": "official",
+      "stock_count": 11,
+      "active_count": 11,
+      "trade_val_yi": 2.71,
+      "prev_trade_val_yi": 2.64,
+      "val_diff_yi": 0.07,
+      "growth_pct": 2.5,
+      "share0_pct": 0.04,
+      "share1_pct": 0.04,
+      "flow_pp": -0.01,
+      "avg_pct_chg": -0.37,
+      "advances": 4,
+      "declines": 7,
+      "unchanged": 0,
+      "signal": "⚖️ 資金平穩",
+      "signal_type": "neutral",
+      "top3_concentration": 80.8,
+      "top_stocks": [
+        {
+          "code": "2105",
+          "name": "正新",
+          "market": "twse",
+          "close": 29.3,
+          "change": 0.45,
+          "pct_change": 1.56,
+          "trade_val_yi": 1.33
+        },
+        {
+          "code": "2103",
+          "name": "台橡",
+          "market": "twse",
+          "close": 19.45,
+          "change": -0.4,
+          "pct_change": -2.02,
+          "trade_val_yi": 0.59
+        },
+        {
+          "code": "2101",
+          "name": "南港",
+          "market": "twse",
+          "close": 25.05,
+          "change": -0.25,
+          "pct_change": -0.99,
+          "trade_val_yi": 0.27
+        }
+      ]
+    },
+    {
       "sector_name": "綠能環保",
       "sector_type": "official",
       "stock_count": 46,
@@ -4583,73 +4583,24 @@
       ]
     },
     {
-      "sector_name": "油電燃氣業",
-      "sector_type": "official",
-      "stock_count": 12,
-      "active_count": 12,
-      "trade_val_yi": 21.79,
-      "prev_trade_val_yi": 20.96,
-      "val_diff_yi": 0.83,
-      "growth_pct": 3.95,
-      "share0_pct": 0.31,
-      "share1_pct": 0.34,
-      "flow_pp": -0.03,
-      "avg_pct_chg": -0.48,
-      "advances": 6,
-      "declines": 4,
-      "unchanged": 2,
-      "signal": "⚖️ 資金平穩",
-      "signal_type": "neutral",
-      "top3_concentration": 99.7,
-      "top_stocks": [
-        {
-          "code": "6505",
-          "name": "台塑化",
-          "market": "twse",
-          "close": 73.1,
-          "change": -4.4,
-          "pct_change": -5.68,
-          "trade_val_yi": 20.9
-        },
-        {
-          "code": "8926",
-          "name": "台汽電",
-          "market": "twse",
-          "close": 47.95,
-          "change": -0.05,
-          "pct_change": -0.1,
-          "trade_val_yi": 0.79
-        },
-        {
-          "code": "9908",
-          "name": "大台北",
-          "market": "twse",
-          "close": 28.45,
-          "change": 0.1,
-          "pct_change": 0.35,
-          "trade_val_yi": 0.04
-        }
-      ]
-    },
-    {
       "sector_name": "貿易百貨業",
       "sector_type": "official",
       "stock_count": 18,
       "active_count": 18,
-      "trade_val_yi": 4.16,
+      "trade_val_yi": 4.83,
       "prev_trade_val_yi": 5.49,
-      "val_diff_yi": -1.33,
-      "growth_pct": -24.27,
-      "share0_pct": 0.06,
+      "val_diff_yi": -0.67,
+      "growth_pct": -12.18,
+      "share0_pct": 0.07,
       "share1_pct": 0.09,
-      "flow_pp": -0.03,
+      "flow_pp": -0.02,
       "avg_pct_chg": 0.48,
       "advances": 7,
       "declines": 9,
       "unchanged": 2,
       "signal": "⚖️ 資金平穩",
       "signal_type": "neutral",
-      "top3_concentration": 84.6,
+      "top3_concentration": 82.2,
       "top_stocks": [
         {
           "code": "2912",
@@ -4661,6 +4612,15 @@
           "trade_val_yi": 2.61
         },
         {
+          "code": "2905",
+          "name": "三商",
+          "market": "twse",
+          "close": 12.55,
+          "change": -0.1,
+          "pct_change": -0.79,
+          "trade_val_yi": 0.76
+        },
+        {
           "code": "2915",
           "name": "潤泰全",
           "market": "twse",
@@ -4668,15 +4628,55 @@
           "change": 0.0,
           "pct_change": 0.0,
           "trade_val_yi": 0.6
+        }
+      ]
+    },
+    {
+      "sector_name": "其他電子業",
+      "sector_type": "official",
+      "stock_count": 95,
+      "active_count": 95,
+      "trade_val_yi": 289.04,
+      "prev_trade_val_yi": 249.68,
+      "val_diff_yi": 39.37,
+      "growth_pct": 15.77,
+      "share0_pct": 4.06,
+      "share1_pct": 4.1,
+      "flow_pp": -0.03,
+      "avg_pct_chg": -1.86,
+      "advances": 23,
+      "declines": 68,
+      "unchanged": 4,
+      "signal": "⚖️ 資金平穩",
+      "signal_type": "neutral",
+      "top3_concentration": 45.6,
+      "top_stocks": [
+        {
+          "code": "2317",
+          "name": "鴻海",
+          "market": "twse",
+          "close": 209.0,
+          "change": 3.0,
+          "pct_change": 1.46,
+          "trade_val_yi": 52.62
         },
         {
-          "code": "2903",
-          "name": "遠百",
+          "code": "2360",
+          "name": "致茂",
           "market": "twse",
-          "close": 19.25,
-          "change": 0.0,
-          "pct_change": 0.0,
-          "trade_val_yi": 0.31
+          "close": 991.0,
+          "change": -19.0,
+          "pct_change": -1.88,
+          "trade_val_yi": 42.81
+        },
+        {
+          "code": "3324",
+          "name": "雙鴻",
+          "market": "tpex",
+          "close": 808.0,
+          "change": -8.0,
+          "pct_change": -0.98,
+          "trade_val_yi": 36.31
         }
       ]
     },
@@ -4726,6 +4726,55 @@
           "change": -0.3,
           "pct_change": -0.3,
           "trade_val_yi": 1.12
+        }
+      ]
+    },
+    {
+      "sector_name": "油電燃氣業",
+      "sector_type": "official",
+      "stock_count": 12,
+      "active_count": 12,
+      "trade_val_yi": 21.79,
+      "prev_trade_val_yi": 20.96,
+      "val_diff_yi": 0.83,
+      "growth_pct": 3.95,
+      "share0_pct": 0.31,
+      "share1_pct": 0.34,
+      "flow_pp": -0.04,
+      "avg_pct_chg": -0.48,
+      "advances": 6,
+      "declines": 4,
+      "unchanged": 2,
+      "signal": "⚖️ 資金平穩",
+      "signal_type": "neutral",
+      "top3_concentration": 99.7,
+      "top_stocks": [
+        {
+          "code": "6505",
+          "name": "台塑化",
+          "market": "twse",
+          "close": 73.1,
+          "change": -4.4,
+          "pct_change": -5.68,
+          "trade_val_yi": 20.9
+        },
+        {
+          "code": "8926",
+          "name": "台汽電",
+          "market": "twse",
+          "close": 47.95,
+          "change": -0.05,
+          "pct_change": -0.1,
+          "trade_val_yi": 0.79
+        },
+        {
+          "code": "9908",
+          "name": "大台北",
+          "market": "twse",
+          "close": 28.45,
+          "change": 0.1,
+          "pct_change": 0.35,
+          "trade_val_yi": 0.04
         }
       ]
     },
@@ -4975,55 +5024,6 @@
       ]
     },
     {
-      "sector_name": "玻璃陶瓷",
-      "sector_type": "official",
-      "stock_count": 5,
-      "active_count": 5,
-      "trade_val_yi": 124.4,
-      "prev_trade_val_yi": 112.07,
-      "val_diff_yi": 12.34,
-      "growth_pct": 11.01,
-      "share0_pct": 1.77,
-      "share1_pct": 1.84,
-      "flow_pp": -0.07,
-      "avg_pct_chg": -2.18,
-      "advances": 1,
-      "declines": 4,
-      "unchanged": 0,
-      "signal": "⚖️ 資金平穩",
-      "signal_type": "neutral",
-      "top3_concentration": 100.0,
-      "top_stocks": [
-        {
-          "code": "1802",
-          "name": "台玻",
-          "market": "twse",
-          "close": 57.8,
-          "change": -2.1,
-          "pct_change": -3.51,
-          "trade_val_yi": 124.03
-        },
-        {
-          "code": "1809",
-          "name": "中釉",
-          "market": "twse",
-          "close": 28.15,
-          "change": -1.5,
-          "pct_change": -5.06,
-          "trade_val_yi": 0.25
-        },
-        {
-          "code": "1810",
-          "name": "和成",
-          "market": "twse",
-          "close": 17.3,
-          "change": -0.2,
-          "pct_change": -1.14,
-          "trade_val_yi": 0.09
-        }
-      ]
-    },
-    {
       "sector_name": "化學工業",
       "sector_type": "official",
       "stock_count": 42,
@@ -5122,6 +5122,55 @@
       ]
     },
     {
+      "sector_name": "玻璃陶瓷",
+      "sector_type": "official",
+      "stock_count": 5,
+      "active_count": 5,
+      "trade_val_yi": 124.4,
+      "prev_trade_val_yi": 112.07,
+      "val_diff_yi": 12.34,
+      "growth_pct": 11.01,
+      "share0_pct": 1.75,
+      "share1_pct": 1.84,
+      "flow_pp": -0.09,
+      "avg_pct_chg": -2.18,
+      "advances": 1,
+      "declines": 4,
+      "unchanged": 0,
+      "signal": "⚖️ 資金平穩",
+      "signal_type": "neutral",
+      "top3_concentration": 100.0,
+      "top_stocks": [
+        {
+          "code": "1802",
+          "name": "台玻",
+          "market": "twse",
+          "close": 57.8,
+          "change": -2.1,
+          "pct_change": -3.51,
+          "trade_val_yi": 124.03
+        },
+        {
+          "code": "1809",
+          "name": "中釉",
+          "market": "twse",
+          "close": 28.15,
+          "change": -1.5,
+          "pct_change": -5.06,
+          "trade_val_yi": 0.25
+        },
+        {
+          "code": "1810",
+          "name": "和成",
+          "market": "twse",
+          "close": 17.3,
+          "change": -0.2,
+          "pct_change": -1.14,
+          "trade_val_yi": 0.09
+        }
+      ]
+    },
+    {
       "sector_name": "文化創意業",
       "sector_type": "official",
       "stock_count": 26,
@@ -5167,55 +5216,6 @@
           "change": -0.8,
           "pct_change": -1.17,
           "trade_val_yi": 0.09
-        }
-      ]
-    },
-    {
-      "sector_name": "其他電子業",
-      "sector_type": "official",
-      "stock_count": 95,
-      "active_count": 95,
-      "trade_val_yi": 281.42,
-      "prev_trade_val_yi": 249.68,
-      "val_diff_yi": 31.74,
-      "growth_pct": 12.71,
-      "share0_pct": 4.0,
-      "share1_pct": 4.1,
-      "flow_pp": -0.1,
-      "avg_pct_chg": -1.86,
-      "advances": 23,
-      "declines": 68,
-      "unchanged": 4,
-      "signal": "⚖️ 資金平穩",
-      "signal_type": "neutral",
-      "top3_concentration": 44.1,
-      "top_stocks": [
-        {
-          "code": "2317",
-          "name": "鴻海",
-          "market": "twse",
-          "close": 209.0,
-          "change": 3.0,
-          "pct_change": 1.46,
-          "trade_val_yi": 48.44
-        },
-        {
-          "code": "2360",
-          "name": "致茂",
-          "market": "twse",
-          "close": 991.0,
-          "change": -19.0,
-          "pct_change": -1.88,
-          "trade_val_yi": 39.37
-        },
-        {
-          "code": "3324",
-          "name": "雙鴻",
-          "market": "tpex",
-          "close": 808.0,
-          "change": -8.0,
-          "pct_change": -0.98,
-          "trade_val_yi": 36.31
         }
       ]
     },
@@ -5277,7 +5277,7 @@
       "prev_trade_val_yi": 32.38,
       "val_diff_yi": -3.13,
       "growth_pct": -9.68,
-      "share0_pct": 0.42,
+      "share0_pct": 0.41,
       "share1_pct": 0.53,
       "flow_pp": -0.12,
       "avg_pct_chg": -0.97,
@@ -5328,7 +5328,7 @@
       "growth_pct": -26.31,
       "share0_pct": 0.23,
       "share1_pct": 0.37,
-      "flow_pp": -0.13,
+      "flow_pp": -0.14,
       "avg_pct_chg": -0.43,
       "advances": 5,
       "declines": 9,
@@ -5420,20 +5420,20 @@
       "sector_type": "official",
       "stock_count": 116,
       "active_count": 113,
-      "trade_val_yi": 197.66,
+      "trade_val_yi": 197.97,
       "prev_trade_val_yi": 181.49,
-      "val_diff_yi": 16.17,
-      "growth_pct": 8.91,
-      "share0_pct": 2.81,
+      "val_diff_yi": 16.48,
+      "growth_pct": 9.08,
+      "share0_pct": 2.78,
       "share1_pct": 2.98,
-      "flow_pp": -0.17,
+      "flow_pp": -0.2,
       "avg_pct_chg": -1.1,
       "advances": 24,
       "declines": 85,
       "unchanged": 4,
       "signal": "⚖️ 資金平穩",
       "signal_type": "neutral",
-      "top3_concentration": 48.2,
+      "top3_concentration": 48.1,
       "top_stocks": [
         {
           "code": "3008",
@@ -5473,9 +5473,9 @@
       "prev_trade_val_yi": 75.76,
       "val_diff_yi": -10.27,
       "growth_pct": -13.56,
-      "share0_pct": 0.93,
+      "share0_pct": 0.92,
       "share1_pct": 1.24,
-      "flow_pp": -0.31,
+      "flow_pp": -0.32,
       "avg_pct_chg": 1.42,
       "advances": 9,
       "declines": 3,
@@ -5522,9 +5522,9 @@
       "prev_trade_val_yi": 69.29,
       "val_diff_yi": -13.5,
       "growth_pct": -19.48,
-      "share0_pct": 0.79,
+      "share0_pct": 0.78,
       "share1_pct": 1.14,
-      "flow_pp": -0.34,
+      "flow_pp": -0.35,
       "avg_pct_chg": 0.09,
       "advances": 44,
       "declines": 35,
@@ -5567,13 +5567,13 @@
       "sector_type": "official",
       "stock_count": 111,
       "active_count": 111,
-      "trade_val_yi": 414.4,
+      "trade_val_yi": 416.33,
       "prev_trade_val_yi": 383.95,
-      "val_diff_yi": 30.45,
-      "growth_pct": 7.93,
-      "share0_pct": 5.89,
+      "val_diff_yi": 32.38,
+      "growth_pct": 8.43,
+      "share0_pct": 5.85,
       "share1_pct": 6.3,
-      "flow_pp": -0.41,
+      "flow_pp": -0.45,
       "avg_pct_chg": -0.89,
       "advances": 39,
       "declines": 68,
@@ -5598,7 +5598,7 @@
           "close": 676.0,
           "change": 27.0,
           "pct_change": 4.16,
-          "trade_val_yi": 41.8
+          "trade_val_yi": 42.56
         },
         {
           "code": "4916",
@@ -5620,9 +5620,9 @@
       "prev_trade_val_yi": 143.02,
       "val_diff_yi": -8.66,
       "growth_pct": -6.05,
-      "share0_pct": 1.91,
+      "share0_pct": 1.89,
       "share1_pct": 2.35,
-      "flow_pp": -0.44,
+      "flow_pp": -0.46,
       "avg_pct_chg": 4.61,
       "advances": 37,
       "declines": 8,
@@ -5669,9 +5669,9 @@
       "prev_trade_val_yi": 105.45,
       "val_diff_yi": -21.52,
       "growth_pct": -20.4,
-      "share0_pct": 1.19,
+      "share0_pct": 1.18,
       "share1_pct": 1.73,
-      "flow_pp": -0.54,
+      "flow_pp": -0.55,
       "avg_pct_chg": 0.14,
       "advances": 71,
       "declines": 68,
@@ -5710,6 +5710,55 @@
       ]
     },
     {
+      "sector_name": "金融保險業",
+      "sector_type": "official",
+      "stock_count": 40,
+      "active_count": 40,
+      "trade_val_yi": 211.28,
+      "prev_trade_val_yi": 225.03,
+      "val_diff_yi": -13.75,
+      "growth_pct": -6.11,
+      "share0_pct": 2.97,
+      "share1_pct": 3.69,
+      "flow_pp": -0.72,
+      "avg_pct_chg": -0.56,
+      "advances": 10,
+      "declines": 27,
+      "unchanged": 3,
+      "signal": "❄️ 資金流出回檔",
+      "signal_type": "bearish_outflow",
+      "top3_concentration": 44.4,
+      "top_stocks": [
+        {
+          "code": "2887",
+          "name": "台新新光金",
+          "market": "twse",
+          "close": 30.15,
+          "change": -0.7,
+          "pct_change": -2.27,
+          "trade_val_yi": 33.05
+        },
+        {
+          "code": "2891",
+          "name": "中信金",
+          "market": "twse",
+          "close": 57.2,
+          "change": 0.2,
+          "pct_change": 0.35,
+          "trade_val_yi": 30.76
+        },
+        {
+          "code": "2881",
+          "name": "富邦金",
+          "market": "twse",
+          "close": 120.5,
+          "change": 2.0,
+          "pct_change": 1.69,
+          "trade_val_yi": 29.91
+        }
+      ]
+    },
+    {
       "sector_name": "工具機 / 機器人概念",
       "sector_type": "theme",
       "stock_count": 14,
@@ -5718,9 +5767,9 @@
       "prev_trade_val_yi": 112.33,
       "val_diff_yi": -33.65,
       "growth_pct": -29.96,
-      "share0_pct": 1.12,
+      "share0_pct": 1.11,
       "share1_pct": 1.84,
-      "flow_pp": -0.73,
+      "flow_pp": -0.74,
       "avg_pct_chg": -2.71,
       "advances": 1,
       "declines": 13,
@@ -5759,51 +5808,51 @@
       ]
     },
     {
-      "sector_name": "金融保險業",
+      "sector_name": "半導體業",
       "sector_type": "official",
-      "stock_count": 40,
-      "active_count": 40,
-      "trade_val_yi": 192.92,
-      "prev_trade_val_yi": 225.03,
-      "val_diff_yi": -32.11,
-      "growth_pct": -14.27,
-      "share0_pct": 2.74,
-      "share1_pct": 3.69,
-      "flow_pp": -0.95,
-      "avg_pct_chg": -0.56,
-      "advances": 10,
-      "declines": 27,
-      "unchanged": 3,
+      "stock_count": 207,
+      "active_count": 206,
+      "trade_val_yi": 2561.98,
+      "prev_trade_val_yi": 2254.05,
+      "val_diff_yi": 307.93,
+      "growth_pct": 13.66,
+      "share0_pct": 36.0,
+      "share1_pct": 36.99,
+      "flow_pp": -0.98,
+      "avg_pct_chg": -1.52,
+      "advances": 49,
+      "declines": 148,
+      "unchanged": 9,
       "signal": "❄️ 資金流出回檔",
       "signal_type": "bearish_outflow",
-      "top3_concentration": 48.6,
+      "top3_concentration": 43.0,
       "top_stocks": [
         {
-          "code": "2887",
-          "name": "台新新光金",
+          "code": "2330",
+          "name": "台積電",
           "market": "twse",
-          "close": 30.15,
-          "change": -0.7,
-          "pct_change": -2.27,
-          "trade_val_yi": 33.05
+          "close": 2050.0,
+          "change": 40.0,
+          "pct_change": 1.99,
+          "trade_val_yi": 597.84
         },
         {
-          "code": "2891",
-          "name": "中信金",
+          "code": "2454",
+          "name": "聯發科",
           "market": "twse",
-          "close": 57.2,
-          "change": 0.2,
-          "pct_change": 0.35,
-          "trade_val_yi": 30.76
+          "close": 3450.0,
+          "change": -35.0,
+          "pct_change": -1.0,
+          "trade_val_yi": 316.69
         },
         {
-          "code": "2881",
-          "name": "富邦金",
+          "code": "3443",
+          "name": "創意",
           "market": "twse",
-          "close": 120.5,
-          "change": 2.0,
-          "pct_change": 1.69,
-          "trade_val_yi": 29.91
+          "close": 5985.0,
+          "change": 70.0,
+          "pct_change": 1.18,
+          "trade_val_yi": 187.42
         }
       ]
     },
@@ -5812,13 +5861,13 @@
       "sector_type": "theme",
       "stock_count": 12,
       "active_count": 12,
-      "trade_val_yi": 170.12,
+      "trade_val_yi": 170.8,
       "prev_trade_val_yi": 206.59,
-      "val_diff_yi": -36.47,
-      "growth_pct": -17.65,
-      "share0_pct": 2.42,
+      "val_diff_yi": -35.78,
+      "growth_pct": -17.32,
+      "share0_pct": 2.4,
       "share1_pct": 3.39,
-      "flow_pp": -0.97,
+      "flow_pp": -0.99,
       "avg_pct_chg": -2.36,
       "advances": 1,
       "declines": 11,
@@ -5834,7 +5883,7 @@
           "close": 940.0,
           "change": -15.0,
           "pct_change": -1.57,
-          "trade_val_yi": 125.13
+          "trade_val_yi": 125.82
         },
         {
           "code": "2301",
@@ -5865,9 +5914,9 @@
       "prev_trade_val_yi": 137.07,
       "val_diff_yi": -49.48,
       "growth_pct": -36.1,
-      "share0_pct": 1.24,
+      "share0_pct": 1.23,
       "share1_pct": 2.25,
-      "flow_pp": -1.01,
+      "flow_pp": -1.02,
       "avg_pct_chg": 1.55,
       "advances": 22,
       "declines": 12,
@@ -5906,73 +5955,24 @@
       ]
     },
     {
-      "sector_name": "半導體業",
-      "sector_type": "official",
-      "stock_count": 207,
-      "active_count": 206,
-      "trade_val_yi": 2532.48,
-      "prev_trade_val_yi": 2254.05,
-      "val_diff_yi": 278.44,
-      "growth_pct": 12.35,
-      "share0_pct": 35.97,
-      "share1_pct": 36.99,
-      "flow_pp": -1.02,
-      "avg_pct_chg": -1.52,
-      "advances": 49,
-      "declines": 148,
-      "unchanged": 9,
-      "signal": "❄️ 資金流出回檔",
-      "signal_type": "bearish_outflow",
-      "top3_concentration": 42.4,
-      "top_stocks": [
-        {
-          "code": "2330",
-          "name": "台積電",
-          "market": "twse",
-          "close": 2050.0,
-          "change": 40.0,
-          "pct_change": 1.99,
-          "trade_val_yi": 574.67
-        },
-        {
-          "code": "2454",
-          "name": "聯發科",
-          "market": "twse",
-          "close": 3450.0,
-          "change": -35.0,
-          "pct_change": -1.0,
-          "trade_val_yi": 316.69
-        },
-        {
-          "code": "3443",
-          "name": "創意",
-          "market": "twse",
-          "close": 5985.0,
-          "change": 70.0,
-          "pct_change": 1.18,
-          "trade_val_yi": 182.23
-        }
-      ]
-    },
-    {
       "sector_name": "伺服器 / AI ODM",
       "sector_type": "theme",
       "stock_count": 12,
       "active_count": 12,
-      "trade_val_yi": 200.58,
+      "trade_val_yi": 205.94,
       "prev_trade_val_yi": 248.45,
-      "val_diff_yi": -47.87,
-      "growth_pct": -19.27,
-      "share0_pct": 2.85,
+      "val_diff_yi": -42.51,
+      "growth_pct": -17.11,
+      "share0_pct": 2.89,
       "share1_pct": 4.08,
-      "flow_pp": -1.23,
+      "flow_pp": -1.18,
       "avg_pct_chg": -0.89,
       "advances": 4,
       "declines": 8,
       "unchanged": 0,
       "signal": "❄️ 資金流出回檔",
       "signal_type": "bearish_outflow",
-      "top3_concentration": 55.9,
+      "top3_concentration": 56.5,
       "top_stocks": [
         {
           "code": "2317",
@@ -5981,7 +5981,7 @@
           "close": 209.0,
           "change": 3.0,
           "pct_change": 1.46,
-          "trade_val_yi": 48.44
+          "trade_val_yi": 52.62
         },
         {
           "code": "3231",
@@ -6008,20 +6008,20 @@
       "sector_type": "theme",
       "stock_count": 9,
       "active_count": 9,
-      "trade_val_yi": 890.31,
+      "trade_val_yi": 913.48,
       "prev_trade_val_yi": 984.77,
-      "val_diff_yi": -94.46,
-      "growth_pct": -9.59,
-      "share0_pct": 12.64,
+      "val_diff_yi": -71.3,
+      "growth_pct": -7.24,
+      "share0_pct": 12.84,
       "share1_pct": 16.16,
-      "flow_pp": -3.51,
+      "flow_pp": -3.32,
       "avg_pct_chg": -2.0,
       "advances": 1,
       "declines": 8,
       "unchanged": 0,
       "signal": "❄️ 資金流出回檔",
       "signal_type": "bearish_outflow",
-      "top3_concentration": 92.2,
+      "top3_concentration": 92.4,
       "top_stocks": [
         {
           "code": "2330",
@@ -6030,7 +6030,7 @@
           "close": 2050.0,
           "change": 40.0,
           "pct_change": 1.99,
-          "trade_val_yi": 574.67
+          "trade_val_yi": 597.84
         },
         {
           "code": "3105",
