@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026-12-15 16:56:24",
+  "updateTime": "2026-12-16 13:13:56",
   "tradeDate": "2026-12-15",
   "totalStocks": 675,
   "totalCallValue": 1496381360,
@@ -186,9 +186,9 @@
         }
       ],
       "rank": 3,
-      "close_price": "3660.00",
-      "change": "+70.00",
-      "stock_trade_value": 12719815710
+      "close_price": "3550.00",
+      "change": "-110.00",
+      "stock_trade_value": 10358873385
     },
     {
       "code": "4916",
@@ -369,9 +369,9 @@
         }
       ],
       "rank": 6,
-      "close_price": "22.23",
-      "change": "+0.63",
-      "stock_trade_value": 9359167390
+      "close_price": "21.15",
+      "change": "-1.08",
+      "stock_trade_value": 9491427282
     },
     {
       "code": "3661",
@@ -430,9 +430,9 @@
         }
       ],
       "rank": 7,
-      "close_price": "4040.00",
-      "change": "+275.00",
-      "stock_trade_value": 15645458075
+      "close_price": "4090.00",
+      "change": "+50.00",
+      "stock_trade_value": 18642105120
     },
     {
       "code": "3715",
@@ -491,9 +491,9 @@
         }
       ],
       "rank": 8,
-      "close_price": "148.50",
-      "change": "-7.00",
-      "stock_trade_value": 5861509754
+      "close_price": "148.00",
+      "change": "-0.50",
+      "stock_trade_value": 4723618435
     },
     {
       "code": "",
@@ -674,9 +674,9 @@
         }
       ],
       "rank": 11,
-      "close_price": "5985.00",
-      "change": "+70.00",
-      "stock_trade_value": 18741842255
+      "close_price": "6005.00",
+      "change": "+20.00",
+      "stock_trade_value": 15761937415
     },
     {
       "code": "2454",
@@ -735,9 +735,9 @@
         }
       ],
       "rank": 12,
-      "close_price": "3450.00",
-      "change": "-35.00",
-      "stock_trade_value": 31669483170
+      "close_price": "3355.00",
+      "change": "-95.00",
+      "stock_trade_value": 25757825760
     },
     {
       "code": "",
@@ -918,9 +918,9 @@
         }
       ],
       "rank": 15,
-      "close_price": "605.00",
-      "change": "+1.00",
-      "stock_trade_value": 17084824027
+      "close_price": "564.00",
+      "change": "-41.00",
+      "stock_trade_value": 15509375898
     },
     {
       "code": "00664R",
@@ -1512,9 +1512,9 @@
         }
       ],
       "rank": 25,
-      "close_price": "2050.00",
-      "change": "+40.00",
-      "stock_trade_value": 59784247686
+      "close_price": "2000.00",
+      "change": "-50.00",
+      "stock_trade_value": 72369486903
     },
     {
       "code": "",
@@ -1695,9 +1695,9 @@
         }
       ],
       "rank": 28,
-      "close_price": "87.05",
-      "change": "+0.90",
-      "stock_trade_value": 13507409789
+      "close_price": "85.00",
+      "change": "-2.05",
+      "stock_trade_value": 17943671163
     },
     {
       "code": "8299",
@@ -2183,9 +2183,9 @@
         }
       ],
       "rank": 36,
-      "close_price": "183.50",
-      "change": "-20.00",
-      "stock_trade_value": 9608631903
+      "close_price": "167.00",
+      "change": "-16.50",
+      "stock_trade_value": 7714080589
     },
     {
       "code": "3665",
@@ -2549,9 +2549,9 @@
         }
       ],
       "rank": 42,
-      "close_price": "",
-      "change": "",
-      "stock_trade_value": 0
+      "close_price": "211.50",
+      "change": "+7.00",
+      "stock_trade_value": 4873125323
     },
     {
       "code": "1815",
@@ -2976,9 +2976,9 @@
         }
       ],
       "rank": 49,
-      "close_price": "1655.00",
-      "change": "+120.00",
-      "stock_trade_value": 11649128913
+      "close_price": "1585.00",
+      "change": "-70.00",
+      "stock_trade_value": 6526561465
     },
     {
       "code": "1303",
@@ -3037,9 +3037,9 @@
         }
       ],
       "rank": 50,
-      "close_price": "201.50",
-      "change": "-21.00",
-      "stock_trade_value": 18274091483
+      "close_price": "186.50",
+      "change": "-15.00",
+      "stock_trade_value": 15847876599
     },
     {
       "code": "00676R",
@@ -3432,9 +3432,9 @@
         }
       ],
       "rank": 57,
-      "close_price": "5025.00",
-      "change": "+305.00",
-      "stock_trade_value": 11401790365
+      "close_price": "4800.00",
+      "change": "-225.00",
+      "stock_trade_value": 7395452645
     },
     {
       "code": "3673",
@@ -3912,9 +3912,9 @@
         }
       ],
       "rank": 65,
-      "close_price": "940.00",
-      "change": "-15.00",
-      "stock_trade_value": 12582178850
+      "close_price": "919.00",
+      "change": "-21.00",
+      "stock_trade_value": 13744542811
     },
     {
       "code": "3533",
@@ -4278,9 +4278,9 @@
         }
       ],
       "rank": 71,
-      "close_price": "57.80",
-      "change": "-2.10",
-      "stock_trade_value": 12402928439
+      "close_price": "54.10",
+      "change": "-3.70",
+      "stock_trade_value": 10684680592
     },
     {
       "code": "6672",
@@ -4461,9 +4461,9 @@
         }
       ],
       "rank": 74,
-      "close_price": "504.00",
-      "change": "+14.00",
-      "stock_trade_value": 8739754227
+      "close_price": "482.50",
+      "change": "-21.50",
+      "stock_trade_value": 7499027323
     },
     {
       "code": "2464",
@@ -4583,9 +4583,9 @@
         }
       ],
       "rank": 76,
-      "close_price": "324.00",
-      "change": "-7.00",
-      "stock_trade_value": 7830492555
+      "close_price": "330.00",
+      "change": "+6.00",
+      "stock_trade_value": 11016094956
     },
     {
       "code": "2303",
@@ -4644,9 +4644,9 @@
         }
       ],
       "rank": 77,
-      "close_price": "82.50",
-      "change": "-0.90",
-      "stock_trade_value": 6389916195
+      "close_price": "79.70",
+      "change": "-2.80",
+      "stock_trade_value": 5321205142
     },
     {
       "code": "4961",
@@ -4888,9 +4888,9 @@
         }
       ],
       "rank": 81,
-      "close_price": "286.50",
-      "change": "-16.50",
-      "stock_trade_value": 12016842883
+      "close_price": "278.50",
+      "change": "-8.00",
+      "stock_trade_value": 8030460570
     },
     {
       "code": "3305",
@@ -5434,9 +5434,9 @@
         }
       ],
       "rank": 91,
-      "close_price": "286.50",
-      "change": "-23.50",
-      "stock_trade_value": 8830022973
+      "close_price": "269.50",
+      "change": "-17.00",
+      "stock_trade_value": 7530969390
     },
     {
       "code": "3059",
@@ -5617,9 +5617,9 @@
         }
       ],
       "rank": 94,
-      "close_price": "2335.00",
-      "change": "+50.00",
-      "stock_trade_value": 7176481175
+      "close_price": "2205.00",
+      "change": "-130.00",
+      "stock_trade_value": 6890462538
     },
     {
       "code": "2301",
@@ -6715,7 +6715,7 @@
       "max_single_warrant_wan": 65.6,
       "max_single_warrant_name": "台股增富邦65購03",
       "max_single_warrant_code": "044115",
-      "max_single_warrant_strike": "25.0000",
+      "max_single_warrant_strike": "24.7900",
       "max_single_warrant_expiry": "2027-05-25",
       "top_warrants": [
         {
@@ -6723,7 +6723,7 @@
           "name": "台股增富邦65購03",
           "value": 656300,
           "volume": 866000,
-          "strike": "25.0000",
+          "strike": "24.7900",
           "expiry": "2027-05-25"
         },
         {
@@ -6731,7 +6731,7 @@
           "name": "台股增國票67購01",
           "value": 528600,
           "volume": 205000,
-          "strike": "34.5000",
+          "strike": "34.2100",
           "expiry": "2027-07-09"
         },
         {
@@ -6739,7 +6739,7 @@
           "name": "台股增國票65購06",
           "value": 359360,
           "volume": 272000,
-          "strike": "25.0000",
+          "strike": "24.7900",
           "expiry": "2027-05-31"
         },
         {
@@ -6747,7 +6747,7 @@
           "name": "台股增台新65購06",
           "value": 324000,
           "volume": 200000,
-          "strike": "23.0000",
+          "strike": "22.8100",
           "expiry": "2027-05-19"
         },
         {
@@ -6755,7 +6755,7 @@
           "name": "台股增元大66購05",
           "value": 140300,
           "volume": 210000,
-          "strike": "26.0000",
+          "strike": "25.7800",
           "expiry": "2027-06-02"
         }
       ],
@@ -7248,9 +7248,9 @@
         }
       ],
       "rank": 121,
-      "close_price": "640.00",
-      "change": "-8.00",
-      "stock_trade_value": 12100684370
+      "close_price": "623.00",
+      "change": "-17.00",
+      "stock_trade_value": 9410047797
     },
     {
       "code": "2316",
@@ -7667,9 +7667,9 @@
         }
       ],
       "rank": 128,
-      "close_price": "96.40",
-      "change": "-4.60",
-      "stock_trade_value": 5998593002
+      "close_price": "",
+      "change": "",
+      "stock_trade_value": 0
     },
     {
       "code": "2379",
@@ -7964,9 +7964,9 @@
         }
       ],
       "rank": 133,
-      "close_price": "209.00",
-      "change": "+3.00",
-      "stock_trade_value": 5262304786
+      "close_price": "206.00",
+      "change": "-3.00",
+      "stock_trade_value": 5355923177
     },
     {
       "code": "2609",
@@ -8879,9 +8879,9 @@
         }
       ],
       "rank": 148,
-      "close_price": "5830.00",
-      "change": "-45.00",
-      "stock_trade_value": 4595195620
+      "close_price": "",
+      "change": "",
+      "stock_trade_value": 0
     },
     {
       "code": "6221",
@@ -9762,9 +9762,9 @@
         }
       ],
       "rank": 163,
-      "close_price": "516.00",
-      "change": "-37.00",
-      "stock_trade_value": 10978870998
+      "close_price": "483.50",
+      "change": "-32.50",
+      "stock_trade_value": 10179766432
     },
     {
       "code": "",
@@ -21469,9 +21469,9 @@
         }
       ],
       "rank": 370,
-      "close_price": "418.00",
-      "change": "-9.50",
-      "stock_trade_value": 9196748880
+      "close_price": "389.00",
+      "change": "-29.00",
+      "stock_trade_value": 15373418153
     },
     {
       "code": "4906",
@@ -23819,9 +23819,9 @@
         }
       ],
       "rank": 416,
-      "close_price": "",
-      "change": "",
-      "stock_trade_value": 0
+      "close_price": "5.92",
+      "change": "-0.17",
+      "stock_trade_value": 5283215858
     },
     {
       "code": "5432",
@@ -31189,7 +31189,7 @@
       "max_single_warrant_wan": 0.4,
       "max_single_warrant_name": "群高息中信66購01",
       "max_single_warrant_code": "071095",
-      "max_single_warrant_strike": "42.0700",
+      "max_single_warrant_strike": "40.0400",
       "max_single_warrant_expiry": "2027-06-11",
       "top_warrants": [
         {
@@ -31197,14 +31197,14 @@
           "name": "群高息中信66購01",
           "value": 3600,
           "volume": 25000,
-          "strike": "42.0700",
+          "strike": "40.0400",
           "expiry": "2027-06-11"
         }
       ],
       "rank": 603,
-      "close_price": "26.50",
-      "change": "+0.01",
-      "stock_trade_value": 5123100608
+      "close_price": "25.96",
+      "change": "-0.54",
+      "stock_trade_value": 8604447642
     },
     {
       "code": "3483",
