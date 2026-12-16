@@ -586452,5 +586452,137 @@
       "creditor": "瑞士商瑞士銀行股份有限公司台北分公司",
       "report_date": "115/11/26"
     }
+  ],
+  "7752": [
+    {
+      "identity": "G00010總經理本人",
+      "name": "黃國誌",
+      "event_date": "113/11/25",
+      "pledge_shares": 70000,
+      "unpledge_shares": 0,
+      "cum_shares": 70000,
+      "creditor": "彰化商業銀行股份有限公司埔心分公司",
+      "report_date": "113/11/27"
+    },
+    {
+      "identity": "D00010董事本人",
+      "name": "台欣工業股份有限公司",
+      "event_date": "113/12/13",
+      "pledge_shares": 0,
+      "unpledge_shares": 2500000,
+      "cum_shares": 0,
+      "creditor": "中租迪和股份有限公司",
+      "report_date": "113/12/16"
+    },
+    {
+      "identity": "Q00010財務部門主管本人",
+      "name": "廖婉鈴",
+      "event_date": "114/02/10",
+      "pledge_shares": 100000,
+      "unpledge_shares": 0,
+      "cum_shares": 100000,
+      "creditor": "彰化商業銀行股份有限公司埔心分公司",
+      "report_date": "114/02/11"
+    },
+    {
+      "identity": "D00042董事配偶",
+      "name": "賴惠華",
+      "event_date": "114/03/14",
+      "pledge_shares": 608594,
+      "unpledge_shares": 0,
+      "cum_shares": 608594,
+      "creditor": "京城商業銀行南崁分行",
+      "report_date": "114/03/17"
+    },
+    {
+      "identity": "D00040董事本人",
+      "name": "莊健泓",
+      "event_date": "114/03/21",
+      "pledge_shares": 353010,
+      "unpledge_shares": 0,
+      "cum_shares": 353010,
+      "creditor": "京城商業銀行南崁分行",
+      "report_date": "114/03/24"
+    },
+    {
+      "identity": "D00010董事本人",
+      "name": "台欣工業股份有限公司",
+      "event_date": "114/09/15",
+      "pledge_shares": 4000000,
+      "unpledge_shares": 0,
+      "cum_shares": 4000000,
+      "creditor": "台新國際商業銀行台中分行",
+      "report_date": "114/09/16"
+    },
+    {
+      "identity": "G00010總經理本人",
+      "name": "黃國誌",
+      "event_date": "114/10/07",
+      "pledge_shares": 15000,
+      "unpledge_shares": 0,
+      "cum_shares": 85000,
+      "creditor": "彰化商業銀行股份有限公司埔心分公司",
+      "report_date": "114/10/09"
+    },
+    {
+      "identity": "G00010總經理本人",
+      "name": "黃國誌",
+      "event_date": "114/11/24",
+      "pledge_shares": 20000,
+      "unpledge_shares": 0,
+      "cum_shares": 105000,
+      "creditor": "彰化商業銀行股份有限公司埔心分公司",
+      "report_date": "114/11/25"
+    },
+    {
+      "identity": "G00010總經理本人",
+      "name": "黃國誌",
+      "event_date": "115/03/16",
+      "pledge_shares": 25000,
+      "unpledge_shares": 0,
+      "cum_shares": 130000,
+      "creditor": "彰化商業銀行股份有限公司埔心分公司",
+      "report_date": "115/03/17"
+    },
+    {
+      "identity": "Q00010財務部門主管本人",
+      "name": "廖婉鈴",
+      "event_date": "115/05/08",
+      "pledge_shares": 0,
+      "unpledge_shares": 100000,
+      "cum_shares": 0,
+      "creditor": "彰化商業銀行股份有限公司埔心分公司",
+      "report_date": "115/05/11"
+    },
+    {
+      "identity": "H00030副總經理本人",
+      "name": "黃國誌",
+      "event_date": "115/05/22",
+      "pledge_shares": 80000,
+      "unpledge_shares": 0,
+      "cum_shares": 210000,
+      "creditor": "彰化商業銀行股份有限公司埔心分公司",
+      "report_date": "115/05/26"
+    },
+    {
+      "identity": "D00010董事本人",
+      "name": "台欣工業股份有限公司",
+      "event_date": "115/11/10",
+      "pledge_shares": 0,
+      "unpledge_shares": 4000000,
+      "cum_shares": 0,
+      "creditor": "台新國際商業銀行台中分行",
+      "report_date": "115/11/11"
+    },
+    {
+      "identity": "D00040董事本人",
+      "name": "莊健泓",
+      "event_date": "115/12/02",
+      "pledge_shares": 0,
+      "unpledge_shares": 353010,
+      "cum_shares": 0,
+      "creditor": "京城商業銀行南崁分行",
+      "report_date": "115/12/03"
+    }
   ]
 }
