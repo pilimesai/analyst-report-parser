@@ -8501,7 +8501,28 @@ ${text.slice(0, 30000)}`;
 
             const maxTotalVal = stocks[0] ? (stocks[0].total_call_value || 1) : 1;
 
+            // 前端備援反查：若舊資料缺少股號，依公司簡稱前綴從 stockNameMap 補齊（如 創泓 -> 7714）
+            function fallbackWarrantCode(name) {
+                const u = String(name || '').replace(/\*/g, '').trim();
+                if (!u || typeof stockNameMap === 'undefined' || !stockNameMap) return '';
+                const entries = Object.entries(stockNameMap);
+                const exact = entries.find(([c, n]) => String(n).replace(/\*/g, '').trim() === u);
+                if (exact) return exact[0];
+                if (u.length >= 2) {
+                    const cands = entries.filter(([c, n]) => String(n).replace(/\*/g, '').trim().startsWith(u));
+                    if (cands.length > 0) {
+                        cands.sort((a, b) => a[1].length - b[1].length);
+                        return cands[0][0];
+                    }
+                }
+                return '';
+            }
+
             tbody.innerHTML = filtered.map((item, idx) => {
+                if (!item.code && item.name) {
+                    const resolved = fallbackWarrantCode(item.name);
+                    if (resolved) item.code = resolved;
+                }
                 const isTwse = item.market === '上市';
                 const marketBadge = isTwse
                     ? `<span style="font-size:0.68rem; padding:2px 5px; background:rgba(99,102,241,0.2); color:#a5b4fc; border:1px solid rgba(99,102,241,0.3); border-radius:4px; font-weight:600;">上市</span>`

@@ -287,11 +287,72 @@ def format_roc_date(date_str):
             pass
     return s
 
+WARRANT_ALIAS_CODES = {
+    'FH中5G': '00877',
+    '元債20': '00679B',
+    '漢測': '7856',
+    '敘豐': '3485',
+    '耀穎': '7772',
+}
+
+def supplement_live_stock_names(session, stock_names):
+    """從 TWSE / TPEx OpenAPI 動態補充近期新掛牌個股與常見 ETF 名稱（避免 stock_names.json 漏掉新股）"""
+    endpoints = [
+        ('https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes', 'SecuritiesCompanyCode', 'CompanyName'),
+        ('https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL', 'Code', 'Name'),
+    ]
+    added = 0
+    for url, k_code, k_name in endpoints:
+        try:
+            r = session.get(url, headers=HEADERS, timeout=10, verify=False)
+            if r.status_code != 200:
+                continue
+            for item in r.json():
+                c = str(item.get(k_code, '')).strip()
+                n = str(item.get(k_name, '')).strip()
+                if not c or not n:
+                    continue
+                # 排除權證 (6碼數字或帶字母的權證代號)，保留 4碼個股與 00xxx ETF
+                if (len(c) == 4 and c.isdigit()) or (c.startswith('00') and len(c) <= 6):
+                    if c not in stock_names:
+                        stock_names[c] = n
+                        added += 1
+        except Exception:
+            pass
+    if added:
+        print(f"✨ 動態補充 {added} 筆近期新上市櫃/ETF 名稱至對照表")
+    return stock_names
+
+def resolve_underlying_code(und_name, stock_names, name_to_code):
+    """依權證標的簡稱反查股票代號（支援精確比對 + 別名 + 前綴截斷比對，如『創泓』→ 7714 創泓科技）"""
+    u = str(und_name or '').strip()
+    if not u:
+        return ''
+    u_clean = u.replace('*', '')
+    # 1. 精確比對
+    code = name_to_code.get(u) or name_to_code.get(u_clean) or WARRANT_ALIAS_CODES.get(u_clean)
+    if code:
+        return code
+    # 2. 前綴比對（上櫃權證簡稱常將4字公司名截斷為2~3字，如 創泓→創泓科技、千附精→千附精密）
+    if len(u_clean) >= 2:
+        cands = [
+            (c, n) for c, n in stock_names.items()
+            if n.replace('*', '').startswith(u_clean)
+        ]
+        if len(cands) == 1:
+            return cands[0][0]
+        if len(cands) > 1:
+            # 優先 4 碼個股且名稱最短者
+            cands.sort(key=lambda x: (0 if (len(x[0]) == 4 and x[0].isdigit()) else 1, len(x[1])))
+            return cands[0][0]
+    return ''
+
 def main():
     push_to_git = '--push' in sys.argv
     print(f"=== [update_call_warrants.py] 開始統計全市場認購權證買盤 ({datetime.datetime.now(TZ_TW).strftime('%Y-%m-%d %H:%M:%S')}) ===")
 
-    stock_names = load_stock_names()
+    session = requests.Session()
+    stock_names = supplement_live_stock_names(session, load_stock_names())
     name_to_code = {}
     for code, name in stock_names.items():
         c_name = name.strip()
@@ -301,7 +362,6 @@ def main():
             name_to_code[base_name] = code
 
     cached_quotes = load_cached_quotes()
-    session = requests.Session()
 
     # ---- 優先：盤後即時端點 (TWSE MI_INDEX + TPEx stk_wn1430) ----
     twse_meta, twse_trades, tpex_trades = {}, [], []
@@ -379,9 +439,10 @@ def main():
         und_name, is_call = extract_tpex_underlying(w['name'])
         if not is_call or not und_name:
             continue
-        und_code = name_to_code.get(und_name) or name_to_code.get(und_name.replace('*', '')) or ''
-        st = underlying_stats[und_name]
-        st['name'] = und_name
+        und_code = resolve_underlying_code(und_name, stock_names, name_to_code)
+        full_name = stock_names.get(und_code) or und_name
+        st = underlying_stats[full_name]
+        st['name'] = full_name
         if not st['code']:
             st['code'] = und_code
             st['market'] = '上櫃'
@@ -411,10 +472,11 @@ def main():
             continue
 
         und_name = meta['underlying']
-        und_code = name_to_code.get(und_name) or name_to_code.get(und_name.replace('*', '')) or ''
+        und_code = resolve_underlying_code(und_name, stock_names, name_to_code)
+        full_name = stock_names.get(und_code) or und_name
 
-        st = underlying_stats[und_name]
-        st['name'] = und_name
+        st = underlying_stats[full_name]
+        st['name'] = full_name
         st['code'] = und_code
         st['market'] = '上市'
         st['total_call_value'] += val
@@ -443,9 +505,10 @@ def main():
         if not is_call or not und_name:
             continue
 
-        und_code = name_to_code.get(und_name) or name_to_code.get(und_name.replace('*', '')) or ''
-        st = underlying_stats[und_name]
-        st['name'] = und_name
+        und_code = resolve_underlying_code(und_name, stock_names, name_to_code)
+        full_name = stock_names.get(und_code) or und_name
+        st = underlying_stats[full_name]
+        st['name'] = full_name
         if not st['code']:
             st['code'] = und_code
             st['market'] = '上櫃'
