@@ -232,8 +232,69 @@ def fetch_tpex_warrants(session):
         print(f"TPEx requests warning: {e}")
         return []
 
+def fetch_tpex_warrant_meta(session):
+    """TPEx 櫃買中心上櫃權證基本資料 (mopsfin_t187ap37_O)：直接提供官方完整標的名稱、履約價與精確到期日"""
+    print("Fetching TPEx warrant basic info (mopsfin_t187ap37_O)...")
+    url = 'https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap37_O'
+    basic_data = []
+    curl_bin = shutil.which("curl") or shutil.which("curl.exe") or "curl"
+    try:
+        res = subprocess.run(
+            [curl_bin, '-s', '--http1.1', url, '-H', f"User-Agent: {UA_HEADERS['User-Agent']}"],
+            capture_output=True,
+            timeout=45
+        )
+        if res.returncode == 0 and res.stdout:
+            data = json.loads(res.stdout.decode('utf-8', errors='ignore'))
+            if isinstance(data, list):
+                basic_data = data
+    except Exception as e:
+        print(f"TPEx meta curl warning: {e}")
+
+    if not basic_data:
+        try:
+            r_basic = session.get(url, headers=UA_HEADERS, timeout=40)
+            data = r_basic.json()
+            if isinstance(data, list):
+                basic_data = data
+        except Exception as e:
+            print(f"TPEx meta requests warning: {e}")
+            return {}
+
+    tpex_meta = {}
+    for item in basic_data:
+        w_code = str(item.get('權證代號', '')).strip()
+        w_type = str(item.get('權證類型', '')).strip()
+        underlying = str(item.get('標的證券/指數', '')).strip()
+        w_name = str(item.get('權證簡稱', '')).strip()
+        strike_raw = str(item.get('最新履約價格(元)/履約指數', '')).strip()
+        # 去除多餘尾零（如 185.1700 -> 185.17, 192.0000 -> 192）
+        strike = strike_raw
+        if strike_raw:
+            try:
+                sv = float(strike_raw)
+                strike = f"{sv:.2f}".rstrip('0').rstrip('.') if sv > 0 else ''
+            except ValueError:
+                pass
+        expiry_raw = str(item.get('履約截止日', item.get('最後交易日', ''))).strip()
+        expiry = format_roc_date(expiry_raw) if expiry_raw else parse_warrant_expiry_month(w_name)
+        if w_code:
+            tpex_meta[w_code] = {
+                'type': w_type,
+                'underlying': underlying,
+                'name': w_name,
+                'strike': strike,
+                'expiry': expiry,
+                'market': '上櫃'
+            }
+    print(f"TPEx meta (mopsfin_t187ap37_O): 載入 {len(tpex_meta)} 檔上櫃權證基本資料")
+    return tpex_meta
+
 def extract_tpex_underlying(w_name):
-    m = BROKER_PATTERN.search(w_name)
+    # 優先錨定「券商名緊接權證到期年月與認購/售字樣」，避免像『久元富邦63購01』誤切到跨字的『元富』
+    m = re.search(r'(' + '|'.join(BROKERS) + r')(?=[0-9][1-9A-Da-d](?:購|售|牛|熊))', w_name)
+    if not m:
+        m = BROKER_PATTERN.search(w_name)
     if m:
         underlying = w_name[:m.start()].strip()
         is_call = '購' in w_name[m.end():] or '牛' in w_name[m.end():]
@@ -302,23 +363,33 @@ def supplement_live_stock_names(session, stock_names):
         ('https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL', 'Code', 'Name'),
     ]
     added = 0
+    curl_bin = shutil.which("curl") or shutil.which("curl.exe") or "curl"
     for url, k_code, k_name in endpoints:
+        items = None
         try:
-            r = session.get(url, headers=HEADERS, timeout=10, verify=False)
-            if r.status_code != 200:
+            if 'tpex.org.tw' in url:
+                res = subprocess.run([curl_bin, '-s', '--http1.1', url, '-H', f"User-Agent: {UA_HEADERS['User-Agent']}"], capture_output=True, timeout=20)
+                if res.returncode == 0 and res.stdout:
+                    items = json.loads(res.stdout.decode('utf-8', errors='ignore'))
+            if items is None:
+                r = session.get(url, headers=UA_HEADERS, timeout=15)
+                if r.status_code == 200:
+                    items = r.json()
+        except Exception as e:
+            print(f"supplement_live_stock_names warning ({url}): {e}")
+            continue
+        if not isinstance(items, list):
+            continue
+        for item in items:
+            c = str(item.get(k_code, '')).strip()
+            n = str(item.get(k_name, '')).strip()
+            if not c or not n:
                 continue
-            for item in r.json():
-                c = str(item.get(k_code, '')).strip()
-                n = str(item.get(k_name, '')).strip()
-                if not c or not n:
-                    continue
-                # 排除權證 (6碼數字或帶字母的權證代號)，保留 4碼個股與 00xxx ETF
-                if (len(c) == 4 and c.isdigit()) or (c.startswith('00') and len(c) <= 6):
-                    if c not in stock_names:
-                        stock_names[c] = n
-                        added += 1
-        except Exception:
-            pass
+            # 排除權證 (6碼數字或帶字母的權證代號)，保留 4碼個股與 00xxx ETF
+            if (len(c) == 4 and c.isdigit()) or (c.startswith('00') and len(c) <= 6):
+                if c not in stock_names:
+                    stock_names[c] = n
+                    added += 1
     if added:
         print(f"✨ 動態補充 {added} 筆近期新上市櫃/ETF 名稱至對照表")
     return stock_names
@@ -345,6 +416,14 @@ def resolve_underlying_code(und_name, stock_names, name_to_code):
             # 優先 4 碼個股且名稱最短者
             cands.sort(key=lambda x: (0 if (len(x[0]) == 4 and x[0].isdigit()) else 1, len(x[1])))
             return cands[0][0]
+        # 3. 反向前綴比對（官方基本資料有時為較長全名，如『博智電子』對應 stock_names 簡稱『博智 8155』）
+        rev_cands = [
+            (c, n) for c, n in stock_names.items()
+            if len(n.replace('*', '')) >= 2 and u_clean.startswith(n.replace('*', ''))
+        ]
+        if rev_cands:
+            rev_cands.sort(key=lambda x: (0 if (len(x[0]) == 4 and x[0].isdigit()) else 1, -len(x[1])))
+            return rev_cands[0][0]
     return ''
 
 def main():
@@ -364,7 +443,7 @@ def main():
     cached_quotes = load_cached_quotes()
 
     # ---- 優先：盤後即時端點 (TWSE MI_INDEX + TPEx stk_wn1430) ----
-    twse_meta, twse_trades, tpex_trades = {}, [], []
+    twse_meta, tpex_meta, twse_trades, tpex_trades = {}, {}, [], []
     twse_norm, tpex_norm = [], []
     live_date = None
     try:
@@ -380,6 +459,10 @@ def main():
             twse_meta = fetch_twse_warrant_meta(session)
         except Exception as e:
             print(f"Warning fetching TWSE warrant meta (略過履約價/到期日): {e}")
+        try:
+            tpex_meta = fetch_tpex_warrant_meta(session)
+        except Exception as e:
+            print(f"Warning fetching TPEx warrant meta (略過上櫃官方標的/履約價): {e}")
 
     # ---- 備援：OpenAPI (次日凌晨才會有前一交易日資料) ----
     if not twse_norm:
@@ -432,12 +515,21 @@ def main():
             'expiry': meta.get('expiry') or parse_warrant_expiry_month(w['name'])
         })
 
-    # 0b. 上櫃（stk_wn1430 即時資料，依權證名稱解析標的與認購）
+    # 0b. 上櫃（stk_wn1430 即時資料，優先以 mopsfin_t187ap37_O 官方標的/履約價/到期日對應，缺時退回名稱解析）
     for w in tpex_norm:
         if w['value'] <= 0:
             continue
-        und_name, is_call = extract_tpex_underlying(w['name'])
-        if not is_call or not und_name:
+        meta = tpex_meta.get(w['code'])
+        if meta:
+            is_call = ('認購' in meta['type']) or ('牛' in meta['type'])
+            if not is_call:
+                continue
+            und_name = meta['underlying']
+        else:
+            und_name, is_call = extract_tpex_underlying(w['name'])
+            if not is_call or not und_name:
+                continue
+        if not und_name:
             continue
         und_code = resolve_underlying_code(und_name, stock_names, name_to_code)
         full_name = stock_names.get(und_code) or und_name
@@ -454,8 +546,8 @@ def main():
             'name': w['name'],
             'value': w['value'],
             'volume': w['volume'],
-            'strike': '',
-            'expiry': parse_warrant_expiry_month(w['name'])
+            'strike': meta['strike'] if meta else '',
+            'expiry': (meta['expiry'] if meta and meta.get('expiry') else parse_warrant_expiry_month(w['name']))
         })
 
     # 1. 處理上市成交明細 (OpenAPI 備援)
@@ -492,6 +584,11 @@ def main():
         })
 
     # 2. 處理上櫃成交明細 (OpenAPI 備援)
+    if tpex_trades and not tpex_meta:
+        try:
+            tpex_meta = fetch_tpex_warrant_meta(session)
+        except Exception:
+            pass
     for item in tpex_trades:
         w_code = str(item.get('權證代號', '')).strip()
         w_name = str(item.get('權證名稱', '')).strip()
@@ -501,9 +598,16 @@ def main():
         if val <= 0:
             continue
 
-        und_name, is_call = extract_tpex_underlying(w_name)
-        if not is_call or not und_name:
-            continue
+        meta = tpex_meta.get(w_code)
+        if meta:
+            is_call = ('認購' in meta['type']) or ('牛' in meta['type'])
+            if not is_call:
+                continue
+            und_name = meta['underlying']
+        else:
+            und_name, is_call = extract_tpex_underlying(w_name)
+            if not is_call or not und_name:
+                continue
 
         und_code = resolve_underlying_code(und_name, stock_names, name_to_code)
         full_name = stock_names.get(und_code) or und_name
@@ -520,8 +624,8 @@ def main():
             'name': w_name,
             'value': val,
             'volume': vol,
-            'strike': '',
-            'expiry': parse_warrant_expiry_month(w_name)
+            'strike': meta['strike'] if meta else '',
+            'expiry': (meta['expiry'] if meta and meta.get('expiry') else parse_warrant_expiry_month(w_name))
         })
 
     formatted_trade_date = format_roc_date(trade_date)
