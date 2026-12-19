@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026-12-19 01:48:22",
+  "updateTime": "2026-12-19 23:40:27",
   "tradeDate": "2026-12-18",
   "totalStocks": 716,
   "totalCallValue": 2593473570,
@@ -15977,8 +15977,8 @@
       "stock_trade_value": 0
     },
     {
-      "code": "3718",
-      "name": "中光電投控",
+      "code": "5371",
+      "name": "中光電",
       "market": "上櫃",
       "total_call_value": 405780,
       "total_call_value_yi": 0.0,
@@ -18514,7 +18514,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00679B",
+      "code": "",
       "name": "元大美債20年",
       "market": "上櫃",
       "total_call_value": 416290,
@@ -28427,7 +28427,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "00877",
+      "code": "",
       "name": "復華中國5G",
       "market": "上櫃",
       "total_call_value": 59430,
