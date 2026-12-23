@@ -1,8 +1,8 @@
 {
-  "updateTime": "2026-12-23T03:32:37.983929+08:00",
-  "tradeDate": "2026-12-22",
-  "totalScanned": 290,
-  "totalMatched": 41,
+  "updateTime": "2026-12-23T23:17:22.060527+08:00",
+  "tradeDate": "2026-12-23",
+  "totalScanned": 287,
+  "totalMatched": 40,
   "criteria": [
     "[日] 股本(億)小於 20 億",
     "[季] 合約負債大於近 4 季平均",
@@ -11,7 +11,7 @@
     "[日] 成交金額(元)大於 0.5 億元"
   ],
   "summary": {
-    "avg_qoq_growth_pct": 269.4,
+    "avg_qoq_growth_pct": 277.2,
     "max_contract_liab_code": "3443",
     "max_contract_liab_name": "創意",
     "max_contract_liab_yi": 132.15
@@ -21,10 +21,10 @@
       "code": "3443",
       "name": "創意",
       "market": "twse",
-      "close": 6700.0,
-      "change": -100.0,
+      "close": 6030.0,
+      "change": -670.0,
       "capital_yi": 13.4,
-      "trade_val_yi": 134.3,
+      "trade_val_yi": 135.65,
       "latest_report_date": "2026-06-30",
       "latest_contract_liab_yi": 132.15,
       "prev_contract_liab_yi": 81.32,
@@ -87,10 +87,10 @@
       "code": "3026",
       "name": "禾伸堂",
       "market": "twse",
-      "close": 335.0,
-      "change": -8.5,
+      "close": 301.5,
+      "change": -33.5,
       "capital_yi": 16.59,
-      "trade_val_yi": 32.36,
+      "trade_val_yi": 27.65,
       "latest_report_date": "2026-06-30",
       "latest_contract_liab_yi": 1.25,
       "prev_contract_liab_yi": 0.61,
@@ -117,46 +117,13 @@
       ]
     },
     {
-      "code": "6416",
-      "name": "瑞祺電通",
-      "market": "twse",
-      "close": 168.5,
-      "change": -1.5,
-      "capital_yi": 7.33,
-      "trade_val_yi": 18.39,
-      "latest_report_date": "2026-09-30",
-      "latest_contract_liab_yi": 0.51,
-      "prev_contract_liab_yi": 0.48,
-      "avg4_contract_liab_yi": 0.25,
-      "qoq_growth_pct": 6.6,
-      "avg_growth_pct": 106.4,
-      "history_4q": [
-        {
-          "date": "2025-09-30",
-          "value_yi": 0.0
-        },
-        {
-          "date": "2025-12-31",
-          "value_yi": 0.0
-        },
-        {
-          "date": "2026-06-30",
-          "value_yi": 0.48
-        },
-        {
-          "date": "2026-09-30",
-          "value_yi": 0.51
-        }
-      ]
-    },
-    {
       "code": "6515",
       "name": "穎崴",
       "market": "twse",
-      "close": 2955.0,
-      "change": -110.0,
+      "close": 2665.0,
+      "change": -290.0,
       "capital_yi": 3.65,
-      "trade_val_yi": 16.24,
+      "trade_val_yi": 16.08,
       "latest_report_date": "2026-06-30",
       "latest_contract_liab_yi": 4.41,
       "prev_contract_liab_yi": 2.93,
@@ -179,6 +146,39 @@
         {
           "date": "2026-06-30",
           "value_yi": 4.41
+        }
+      ]
+    },
+    {
+      "code": "6416",
+      "name": "瑞祺電通",
+      "market": "twse",
+      "close": 169.5,
+      "change": 1.0,
+      "capital_yi": 7.33,
+      "trade_val_yi": 12.93,
+      "latest_report_date": "2026-09-30",
+      "latest_contract_liab_yi": 0.51,
+      "prev_contract_liab_yi": 0.48,
+      "avg4_contract_liab_yi": 0.25,
+      "qoq_growth_pct": 6.6,
+      "avg_growth_pct": 106.4,
+      "history_4q": [
+        {
+          "date": "2025-09-30",
+          "value_yi": 0.0
+        },
+        {
+          "date": "2025-12-31",
+          "value_yi": 0.0
+        },
+        {
+          "date": "2026-06-30",
+          "value_yi": 0.48
+        },
+        {
+          "date": "2026-09-30",
+          "value_yi": 0.51
         }
       ]
     },
@@ -219,10 +219,10 @@
       "code": "2465",
       "name": "麗臺",
       "market": "twse",
-      "close": 101.0,
-      "change": -8.0,
+      "close": 94.6,
+      "change": -6.4,
       "capital_yi": 10.39,
-      "trade_val_yi": 8.89,
+      "trade_val_yi": 6.69,
       "latest_report_date": "2026-06-30",
       "latest_contract_liab_yi": 3.03,
       "prev_contract_liab_yi": 1.52,
@@ -249,46 +249,13 @@
       ]
     },
     {
-      "code": "4977",
-      "name": "眾達-KY",
-      "market": "twse",
-      "close": 137.0,
-      "change": -0.5,
-      "capital_yi": 9.1,
-      "trade_val_yi": 6.58,
-      "latest_report_date": "2026-06-30",
-      "latest_contract_liab_yi": 0.11,
-      "prev_contract_liab_yi": 0.06,
-      "avg4_contract_liab_yi": 0.07,
-      "qoq_growth_pct": 74.5,
-      "avg_growth_pct": 56.7,
-      "history_4q": [
-        {
-          "date": "2025-09-30",
-          "value_yi": 0.05
-        },
-        {
-          "date": "2025-12-31",
-          "value_yi": 0.06
-        },
-        {
-          "date": "2026-03-31",
-          "value_yi": 0.06
-        },
-        {
-          "date": "2026-06-30",
-          "value_yi": 0.11
-        }
-      ]
-    },
-    {
       "code": "6919",
       "name": "康霈*",
       "market": "twse",
-      "close": 82.6,
-      "change": -1.7,
+      "close": 80.6,
+      "change": -2.0,
       "capital_yi": 7.8,
-      "trade_val_yi": 5.93,
+      "trade_val_yi": 6.29,
       "latest_report_date": "2026-06-30",
       "latest_contract_liab_yi": 0.13,
       "prev_contract_liab_yi": 0.08,
@@ -311,39 +278,6 @@
         {
           "date": "2026-06-30",
           "value_yi": 0.13
-        }
-      ]
-    },
-    {
-      "code": "4566",
-      "name": "時碩工業",
-      "market": "twse",
-      "close": 75.5,
-      "change": 1.7,
-      "capital_yi": 11.04,
-      "trade_val_yi": 4.83,
-      "latest_report_date": "2026-06-30",
-      "latest_contract_liab_yi": 0.38,
-      "prev_contract_liab_yi": 0.19,
-      "avg4_contract_liab_yi": 0.24,
-      "qoq_growth_pct": 97.2,
-      "avg_growth_pct": 55.8,
-      "history_4q": [
-        {
-          "date": "2025-09-30",
-          "value_yi": 0.24
-        },
-        {
-          "date": "2025-12-31",
-          "value_yi": 0.16
-        },
-        {
-          "date": "2026-03-31",
-          "value_yi": 0.19
-        },
-        {
-          "date": "2026-06-30",
-          "value_yi": 0.38
         }
       ]
     },
@@ -414,6 +348,39 @@
       ]
     },
     {
+      "code": "4977",
+      "name": "眾達-KY",
+      "market": "twse",
+      "close": 128.5,
+      "change": -8.5,
+      "capital_yi": 9.1,
+      "trade_val_yi": 3.59,
+      "latest_report_date": "2026-06-30",
+      "latest_contract_liab_yi": 0.11,
+      "prev_contract_liab_yi": 0.06,
+      "avg4_contract_liab_yi": 0.07,
+      "qoq_growth_pct": 74.5,
+      "avg_growth_pct": 56.7,
+      "history_4q": [
+        {
+          "date": "2025-09-30",
+          "value_yi": 0.05
+        },
+        {
+          "date": "2025-12-31",
+          "value_yi": 0.06
+        },
+        {
+          "date": "2026-03-31",
+          "value_yi": 0.06
+        },
+        {
+          "date": "2026-06-30",
+          "value_yi": 0.11
+        }
+      ]
+    },
+    {
       "code": "2221",
       "name": "大甲",
       "market": "tpex",
@@ -480,68 +447,35 @@
       ]
     },
     {
-      "code": "6715",
-      "name": "嘉基",
+      "code": "4566",
+      "name": "時碩工業",
       "market": "twse",
-      "close": 197.0,
-      "change": -8.0,
-      "capital_yi": 7.43,
-      "trade_val_yi": 2.3,
-      "latest_report_date": "2026-06-30",
-      "latest_contract_liab_yi": 0.3,
-      "prev_contract_liab_yi": 0.17,
-      "avg4_contract_liab_yi": 0.19,
-      "qoq_growth_pct": 78.9,
-      "avg_growth_pct": 59.1,
-      "history_4q": [
-        {
-          "date": "2025-09-30",
-          "value_yi": 0.14
-        },
-        {
-          "date": "2025-12-31",
-          "value_yi": 0.15
-        },
-        {
-          "date": "2026-03-31",
-          "value_yi": 0.17
-        },
-        {
-          "date": "2026-06-30",
-          "value_yi": 0.3
-        }
-      ]
-    },
-    {
-      "code": "3645",
-      "name": "達邁",
-      "market": "twse",
-      "close": 51.5,
-      "change": 3.85,
-      "capital_yi": 13.68,
+      "close": 72.1,
+      "change": -3.4,
+      "capital_yi": 11.04,
       "trade_val_yi": 2.23,
       "latest_report_date": "2026-06-30",
-      "latest_contract_liab_yi": 0.02,
-      "prev_contract_liab_yi": 0.0,
-      "avg4_contract_liab_yi": 0.01,
-      "qoq_growth_pct": 684.4,
-      "avg_growth_pct": 197.3,
+      "latest_contract_liab_yi": 0.38,
+      "prev_contract_liab_yi": 0.19,
+      "avg4_contract_liab_yi": 0.24,
+      "qoq_growth_pct": 97.2,
+      "avg_growth_pct": 55.8,
       "history_4q": [
         {
           "date": "2025-09-30",
-          "value_yi": 0.0
+          "value_yi": 0.24
         },
         {
           "date": "2025-12-31",
-          "value_yi": 0.0
+          "value_yi": 0.16
         },
         {
           "date": "2026-03-31",
-          "value_yi": 0.0
+          "value_yi": 0.19
         },
         {
           "date": "2026-06-30",
-          "value_yi": 0.02
+          "value_yi": 0.38
         }
       ]
     },
@@ -575,39 +509,6 @@
         {
           "date": "2026-06-30",
           "value_yi": 0.06
-        }
-      ]
-    },
-    {
-      "code": "5258",
-      "name": "虹堡",
-      "market": "twse",
-      "close": 56.7,
-      "change": -0.2,
-      "capital_yi": 11.04,
-      "trade_val_yi": 2.03,
-      "latest_report_date": "2026-06-30",
-      "latest_contract_liab_yi": 1.55,
-      "prev_contract_liab_yi": 0.82,
-      "avg4_contract_liab_yi": 0.98,
-      "qoq_growth_pct": 89.2,
-      "avg_growth_pct": 57.7,
-      "history_4q": [
-        {
-          "date": "2025-09-30",
-          "value_yi": 0.81
-        },
-        {
-          "date": "2025-12-31",
-          "value_yi": 0.76
-        },
-        {
-          "date": "2026-03-31",
-          "value_yi": 0.82
-        },
-        {
-          "date": "2026-06-30",
-          "value_yi": 1.55
         }
       ]
     },
@@ -678,68 +579,35 @@
       ]
     },
     {
-      "code": "4961",
-      "name": "天鈺",
+      "code": "6715",
+      "name": "嘉基",
       "market": "twse",
-      "close": 196.0,
-      "change": -2.0,
-      "capital_yi": 12.13,
-      "trade_val_yi": 1.91,
+      "close": 177.5,
+      "change": -19.5,
+      "capital_yi": 7.43,
+      "trade_val_yi": 1.82,
       "latest_report_date": "2026-06-30",
-      "latest_contract_liab_yi": 1.82,
-      "prev_contract_liab_yi": 0.63,
-      "avg4_contract_liab_yi": 0.88,
-      "qoq_growth_pct": 187.2,
-      "avg_growth_pct": 105.8,
+      "latest_contract_liab_yi": 0.3,
+      "prev_contract_liab_yi": 0.17,
+      "avg4_contract_liab_yi": 0.19,
+      "qoq_growth_pct": 78.9,
+      "avg_growth_pct": 59.1,
       "history_4q": [
         {
           "date": "2025-09-30",
-          "value_yi": 0.51
+          "value_yi": 0.14
         },
         {
           "date": "2025-12-31",
-          "value_yi": 0.57
+          "value_yi": 0.15
         },
         {
           "date": "2026-03-31",
-          "value_yi": 0.63
+          "value_yi": 0.17
         },
         {
           "date": "2026-06-30",
-          "value_yi": 1.82
-        }
-      ]
-    },
-    {
-      "code": "6152",
-      "name": "百一",
-      "market": "twse",
-      "close": 18.1,
-      "change": 0.2,
-      "capital_yi": 16.77,
-      "trade_val_yi": 1.8,
-      "latest_report_date": "2026-06-30",
-      "latest_contract_liab_yi": 4.71,
-      "prev_contract_liab_yi": 3.11,
-      "avg4_contract_liab_yi": 3.54,
-      "qoq_growth_pct": 51.5,
-      "avg_growth_pct": 33.1,
-      "history_4q": [
-        {
-          "date": "2025-09-30",
-          "value_yi": 3.06
-        },
-        {
-          "date": "2025-12-31",
-          "value_yi": 3.28
-        },
-        {
-          "date": "2026-03-31",
-          "value_yi": 3.11
-        },
-        {
-          "date": "2026-06-30",
-          "value_yi": 4.71
+          "value_yi": 0.3
         }
       ]
     },
@@ -747,10 +615,10 @@
       "code": "6933",
       "name": "AMAX-KY",
       "market": "twse",
-      "close": 267.5,
-      "change": -1.5,
+      "close": 247.0,
+      "change": -20.5,
       "capital_yi": 4.28,
-      "trade_val_yi": 1.8,
+      "trade_val_yi": 1.81,
       "latest_report_date": "2026-06-30",
       "latest_contract_liab_yi": 8.27,
       "prev_contract_liab_yi": 4.97,
@@ -810,13 +678,46 @@
       ]
     },
     {
+      "code": "4961",
+      "name": "天鈺",
+      "market": "twse",
+      "close": 189.0,
+      "change": -7.0,
+      "capital_yi": 12.13,
+      "trade_val_yi": 1.49,
+      "latest_report_date": "2026-06-30",
+      "latest_contract_liab_yi": 1.82,
+      "prev_contract_liab_yi": 0.63,
+      "avg4_contract_liab_yi": 0.88,
+      "qoq_growth_pct": 187.2,
+      "avg_growth_pct": 105.8,
+      "history_4q": [
+        {
+          "date": "2025-09-30",
+          "value_yi": 0.51
+        },
+        {
+          "date": "2025-12-31",
+          "value_yi": 0.57
+        },
+        {
+          "date": "2026-03-31",
+          "value_yi": 0.63
+        },
+        {
+          "date": "2026-06-30",
+          "value_yi": 1.82
+        }
+      ]
+    },
+    {
       "code": "8271",
       "name": "宇瞻",
       "market": "twse",
-      "close": 144.5,
-      "change": -0.5,
+      "close": 146.5,
+      "change": 2.0,
       "capital_yi": 12.96,
-      "trade_val_yi": 1.49,
+      "trade_val_yi": 1.31,
       "latest_report_date": "2026-06-30",
       "latest_contract_liab_yi": 2.74,
       "prev_contract_liab_yi": 0.82,
@@ -839,39 +740,6 @@
         {
           "date": "2026-06-30",
           "value_yi": 2.74
-        }
-      ]
-    },
-    {
-      "code": "6206",
-      "name": "飛捷",
-      "market": "twse",
-      "close": 125.5,
-      "change": -3.5,
-      "capital_yi": 14.31,
-      "trade_val_yi": 1.33,
-      "latest_report_date": "2026-06-30",
-      "latest_contract_liab_yi": 1.1,
-      "prev_contract_liab_yi": 0.58,
-      "avg4_contract_liab_yi": 0.67,
-      "qoq_growth_pct": 88.2,
-      "avg_growth_pct": 63.9,
-      "history_4q": [
-        {
-          "date": "2025-09-30",
-          "value_yi": 0.47
-        },
-        {
-          "date": "2025-12-31",
-          "value_yi": 0.53
-        },
-        {
-          "date": "2026-03-31",
-          "value_yi": 0.58
-        },
-        {
-          "date": "2026-06-30",
-          "value_yi": 1.1
         }
       ]
     },
@@ -909,6 +777,39 @@
       ]
     },
     {
+      "code": "5258",
+      "name": "虹堡",
+      "market": "twse",
+      "close": 54.2,
+      "change": -2.5,
+      "capital_yi": 11.04,
+      "trade_val_yi": 1.17,
+      "latest_report_date": "2026-06-30",
+      "latest_contract_liab_yi": 1.55,
+      "prev_contract_liab_yi": 0.82,
+      "avg4_contract_liab_yi": 0.98,
+      "qoq_growth_pct": 89.2,
+      "avg_growth_pct": 57.7,
+      "history_4q": [
+        {
+          "date": "2025-09-30",
+          "value_yi": 0.81
+        },
+        {
+          "date": "2025-12-31",
+          "value_yi": 0.76
+        },
+        {
+          "date": "2026-03-31",
+          "value_yi": 0.82
+        },
+        {
+          "date": "2026-06-30",
+          "value_yi": 1.55
+        }
+      ]
+    },
+    {
       "code": "3689",
       "name": "湧德",
       "market": "tpex",
@@ -942,6 +843,138 @@
       ]
     },
     {
+      "code": "7710",
+      "name": "東擎科技",
+      "market": "twse",
+      "close": 131.0,
+      "change": 4.5,
+      "capital_yi": 7.0,
+      "trade_val_yi": 1.15,
+      "latest_report_date": "2026-06-30",
+      "latest_contract_liab_yi": 2.02,
+      "prev_contract_liab_yi": 0.11,
+      "avg4_contract_liab_yi": 0.62,
+      "qoq_growth_pct": 1793.2,
+      "avg_growth_pct": 223.1,
+      "history_4q": [
+        {
+          "date": "2024-12-31",
+          "value_yi": 0.13
+        },
+        {
+          "date": "2025-06-30",
+          "value_yi": 0.24
+        },
+        {
+          "date": "2025-12-31",
+          "value_yi": 0.11
+        },
+        {
+          "date": "2026-06-30",
+          "value_yi": 2.02
+        }
+      ]
+    },
+    {
+      "code": "7711",
+      "name": "永擎",
+      "market": "twse",
+      "close": 333.0,
+      "change": -11.5,
+      "capital_yi": 7.17,
+      "trade_val_yi": 1.14,
+      "latest_report_date": "2026-06-30",
+      "latest_contract_liab_yi": 13.23,
+      "prev_contract_liab_yi": 4.17,
+      "avg4_contract_liab_yi": 6.14,
+      "qoq_growth_pct": 216.9,
+      "avg_growth_pct": 115.6,
+      "history_4q": [
+        {
+          "date": "2025-09-30",
+          "value_yi": 3.38
+        },
+        {
+          "date": "2025-12-31",
+          "value_yi": 3.76
+        },
+        {
+          "date": "2026-03-31",
+          "value_yi": 4.17
+        },
+        {
+          "date": "2026-06-30",
+          "value_yi": 13.23
+        }
+      ]
+    },
+    {
+      "code": "3645",
+      "name": "達邁",
+      "market": "twse",
+      "close": 47.8,
+      "change": -3.7,
+      "capital_yi": 13.68,
+      "trade_val_yi": 1.11,
+      "latest_report_date": "2026-06-30",
+      "latest_contract_liab_yi": 0.02,
+      "prev_contract_liab_yi": 0.0,
+      "avg4_contract_liab_yi": 0.01,
+      "qoq_growth_pct": 684.4,
+      "avg_growth_pct": 197.3,
+      "history_4q": [
+        {
+          "date": "2025-09-30",
+          "value_yi": 0.0
+        },
+        {
+          "date": "2025-12-31",
+          "value_yi": 0.0
+        },
+        {
+          "date": "2026-03-31",
+          "value_yi": 0.0
+        },
+        {
+          "date": "2026-06-30",
+          "value_yi": 0.02
+        }
+      ]
+    },
+    {
+      "code": "6152",
+      "name": "百一",
+      "market": "twse",
+      "close": 17.3,
+      "change": -0.8,
+      "capital_yi": 16.77,
+      "trade_val_yi": 1.11,
+      "latest_report_date": "2026-06-30",
+      "latest_contract_liab_yi": 4.71,
+      "prev_contract_liab_yi": 3.11,
+      "avg4_contract_liab_yi": 3.54,
+      "qoq_growth_pct": 51.5,
+      "avg_growth_pct": 33.1,
+      "history_4q": [
+        {
+          "date": "2025-09-30",
+          "value_yi": 3.06
+        },
+        {
+          "date": "2025-12-31",
+          "value_yi": 3.28
+        },
+        {
+          "date": "2026-03-31",
+          "value_yi": 3.11
+        },
+        {
+          "date": "2026-06-30",
+          "value_yi": 4.71
+        }
+      ]
+    },
+    {
       "code": "7819",
       "name": "精誠金融",
       "market": "tpex",
@@ -971,39 +1004,6 @@
         {
           "date": "2026-09-30",
           "value_yi": 0.08
-        }
-      ]
-    },
-    {
-      "code": "7711",
-      "name": "永擎",
-      "market": "twse",
-      "close": 344.5,
-      "change": -9.5,
-      "capital_yi": 7.17,
-      "trade_val_yi": 1.05,
-      "latest_report_date": "2026-06-30",
-      "latest_contract_liab_yi": 13.23,
-      "prev_contract_liab_yi": 4.17,
-      "avg4_contract_liab_yi": 6.14,
-      "qoq_growth_pct": 216.9,
-      "avg_growth_pct": 115.6,
-      "history_4q": [
-        {
-          "date": "2025-09-30",
-          "value_yi": 3.38
-        },
-        {
-          "date": "2025-12-31",
-          "value_yi": 3.76
-        },
-        {
-          "date": "2026-03-31",
-          "value_yi": 4.17
-        },
-        {
-          "date": "2026-06-30",
-          "value_yi": 13.23
         }
       ]
     },
@@ -1140,35 +1140,35 @@
       ]
     },
     {
-      "code": "7710",
-      "name": "東擎科技",
+      "code": "6206",
+      "name": "飛捷",
       "market": "twse",
-      "close": 126.5,
-      "change": -6.5,
-      "capital_yi": 7.0,
-      "trade_val_yi": 0.86,
+      "close": 124.5,
+      "change": -1.0,
+      "capital_yi": 14.31,
+      "trade_val_yi": 0.88,
       "latest_report_date": "2026-06-30",
-      "latest_contract_liab_yi": 2.02,
-      "prev_contract_liab_yi": 0.11,
-      "avg4_contract_liab_yi": 0.62,
-      "qoq_growth_pct": 1793.2,
-      "avg_growth_pct": 223.1,
+      "latest_contract_liab_yi": 1.1,
+      "prev_contract_liab_yi": 0.58,
+      "avg4_contract_liab_yi": 0.67,
+      "qoq_growth_pct": 88.2,
+      "avg_growth_pct": 63.9,
       "history_4q": [
         {
-          "date": "2024-12-31",
-          "value_yi": 0.13
-        },
-        {
-          "date": "2025-06-30",
-          "value_yi": 0.24
+          "date": "2025-09-30",
+          "value_yi": 0.47
         },
         {
           "date": "2025-12-31",
-          "value_yi": 0.11
+          "value_yi": 0.53
+        },
+        {
+          "date": "2026-03-31",
+          "value_yi": 0.58
         },
         {
           "date": "2026-06-30",
-          "value_yi": 2.02
+          "value_yi": 1.1
         }
       ]
     },
@@ -1206,35 +1206,35 @@
       ]
     },
     {
-      "code": "1416",
-      "name": "廣豐",
+      "code": "6438",
+      "name": "迅得",
       "market": "twse",
-      "close": 14.45,
-      "change": -0.05,
-      "capital_yi": 18.53,
-      "trade_val_yi": 0.72,
+      "close": 123.0,
+      "change": -7.0,
+      "capital_yi": 8.22,
+      "trade_val_yi": 0.76,
       "latest_report_date": "2026-06-30",
-      "latest_contract_liab_yi": 1.39,
-      "prev_contract_liab_yi": 0.91,
-      "avg4_contract_liab_yi": 0.96,
-      "qoq_growth_pct": 52.4,
-      "avg_growth_pct": 45.5,
+      "latest_contract_liab_yi": 5.86,
+      "prev_contract_liab_yi": 3.64,
+      "avg4_contract_liab_yi": 4.76,
+      "qoq_growth_pct": 61.3,
+      "avg_growth_pct": 23.2,
       "history_4q": [
         {
           "date": "2025-09-30",
-          "value_yi": 0.78
+          "value_yi": 5.7
         },
         {
           "date": "2025-12-31",
-          "value_yi": 0.74
+          "value_yi": 3.84
         },
         {
           "date": "2026-03-31",
-          "value_yi": 0.91
+          "value_yi": 3.64
         },
         {
           "date": "2026-06-30",
-          "value_yi": 1.39
+          "value_yi": 5.86
         }
       ]
     },
@@ -1272,101 +1272,68 @@
       ]
     },
     {
-      "code": "5288",
-      "name": "豐祥-KY",
+      "code": "6491",
+      "name": "晶碩",
       "market": "twse",
-      "close": 183.0,
-      "change": 1.5,
-      "capital_yi": 6.99,
+      "close": 380.5,
+      "change": 6.0,
+      "capital_yi": 7.8,
       "trade_val_yi": 0.62,
       "latest_report_date": "2026-06-30",
-      "latest_contract_liab_yi": 1.5,
-      "prev_contract_liab_yi": 1.03,
-      "avg4_contract_liab_yi": 1.0,
-      "qoq_growth_pct": 46.2,
-      "avg_growth_pct": 50.3,
+      "latest_contract_liab_yi": 2.47,
+      "prev_contract_liab_yi": 1.12,
+      "avg4_contract_liab_yi": 1.38,
+      "qoq_growth_pct": 120.5,
+      "avg_growth_pct": 79.5,
       "history_4q": [
         {
           "date": "2025-09-30",
-          "value_yi": 0.73
+          "value_yi": 0.91
         },
         {
           "date": "2025-12-31",
-          "value_yi": 0.73
+          "value_yi": 1.01
         },
         {
           "date": "2026-03-31",
-          "value_yi": 1.03
+          "value_yi": 1.12
         },
         {
           "date": "2026-06-30",
-          "value_yi": 1.5
+          "value_yi": 2.47
         }
       ]
     },
     {
-      "code": "2302",
-      "name": "麗正",
+      "code": "1416",
+      "name": "廣豐",
       "market": "twse",
-      "close": 33.2,
-      "change": 0.0,
-      "capital_yi": 16.63,
-      "trade_val_yi": 0.6,
+      "close": 13.7,
+      "change": -0.75,
+      "capital_yi": 18.53,
+      "trade_val_yi": 0.57,
       "latest_report_date": "2026-06-30",
-      "latest_contract_liab_yi": 0.01,
-      "prev_contract_liab_yi": 0.01,
-      "avg4_contract_liab_yi": 0.01,
-      "qoq_growth_pct": 92.9,
-      "avg_growth_pct": 66.3,
+      "latest_contract_liab_yi": 1.39,
+      "prev_contract_liab_yi": 0.91,
+      "avg4_contract_liab_yi": 0.96,
+      "qoq_growth_pct": 52.4,
+      "avg_growth_pct": 45.5,
       "history_4q": [
         {
           "date": "2025-09-30",
-          "value_yi": 0.0
+          "value_yi": 0.78
         },
         {
           "date": "2025-12-31",
-          "value_yi": 0.0
+          "value_yi": 0.74
         },
         {
           "date": "2026-03-31",
-          "value_yi": 0.01
+          "value_yi": 0.91
         },
         {
           "date": "2026-06-30",
-          "value_yi": 0.01
-        }
-      ]
-    },
-    {
-      "code": "4551",
-      "name": "智伸科",
-      "market": "twse",
-      "close": 131.5,
-      "change": 3.5,
-      "capital_yi": 11.52,
-      "trade_val_yi": 0.6,
-      "latest_report_date": "2026-06-30",
-      "latest_contract_liab_yi": 0.02,
-      "prev_contract_liab_yi": 0.02,
-      "avg4_contract_liab_yi": 0.01,
-      "qoq_growth_pct": 1.1,
-      "avg_growth_pct": 101.1,
-      "history_4q": [
-        {
-          "date": "2025-06-30",
-          "value_yi": 0.0
-        },
-        {
-          "date": "2025-12-31",
-          "value_yi": 0.0
-        },
-        {
-          "date": "2026-03-31",
-          "value_yi": 0.02
-        },
-        {
-          "date": "2026-06-30",
-          "value_yi": 0.02
+          "value_yi": 1.39
         }
       ]
     }
