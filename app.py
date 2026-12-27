@@ -1808,6 +1808,17 @@ if st.session_state.history:
                 except Exception:
                     pass
             
+            # 計算 CB 到期日一年內且轉換率<10% 加分 (選股積分+2分)
+            cb_near_csv_path = os.path.join(os.path.dirname(__file__), 'CB一年內到期低轉換率.csv')
+            if m_code and os.path.exists(cb_near_csv_path):
+                try:
+                    _df_cb_near = pd.read_csv(cb_near_csv_path, encoding='utf-8-sig', dtype=str)
+                    _cb_near_codes = set(_df_cb_near['股票代號'].dropna().astype(str).str.strip().tolist())
+                    if m_code.group() in _cb_near_codes:
+                        all_c.add("CB到期日一年內且轉換率<10%")
+                except Exception:
+                    pass
+
             score = len(all_c)
             if "大戶持股比例成長" in all_c or any("大戶" in str(c) for c in all_c):
                 score += 3  # 大戶選股: 總計 4 分 (基礎 1 + 額外 3 分)
@@ -1817,6 +1828,8 @@ if st.session_state.history:
                 score += 2  # 認購權證買盤: 總計 3 分 (基礎 1 + 額外 2 分)
             if any("低於轉換價" in str(c) for c in all_c):
                 score += 1  # 股價低於CB轉換價符合，積分加二 (額外加 1 分)
+            if any("CB到期日一年內且轉換率<10%" in str(c) for c in all_c):
+                score += 1  # CB一年內到期低轉換率符合，選股積分+2 (基礎1分 + 額外1分 = 2分)
             if any("大股東質設成本防守" in str(c) for c in all_c):
                 score += 1  # 大股東質設成本20%以內符合，積分加二 (基礎1分 + 額外加 1 分 = 2分)
             group_scores[stock_clean] = score
@@ -3051,6 +3064,17 @@ if st.session_state.history:
                         except Exception as e:
                             pass
                             
+                        # 條件 17: CB到期日一年內且轉換率<10% (選股積分+2分)
+                        try:
+                            cb_near_csv_path = os.path.join(os.path.dirname(__file__), 'CB一年內到期低轉換率.csv')
+                            if os.path.exists(cb_near_csv_path):
+                                _df_cb_near = pd.read_csv(cb_near_csv_path, encoding='utf-8-sig', dtype=str)
+                                _cb_near_codes = set(_df_cb_near['股票代號'].dropna().astype(str).str.strip().tolist())
+                                if stock_id in _cb_near_codes:
+                                    matched.append("CB到期日一年內且轉換率<10%")
+                        except Exception:
+                            pass
+
                         score = len(matched)
                         if "大戶持股比例成長" in matched or any("大戶" in m for m in matched):
                             score += 3  # 大戶選股: 總計 4 分 (基礎 1 + 額外 3 分)
@@ -3058,6 +3082,8 @@ if st.session_state.history:
                             score += 2  # 法說會: 總計 3 分 (基礎 1 + 額外 2 分)
                         if any("認購權證" in m for m in matched):
                             score += 2  # 認購權證買盤: 總計 3 分 (基礎 1 + 額外 2 分)
+                        if any("CB到期日一年內且轉換率<10%" in m for m in matched):
+                            score += 1  # CB一年內到期低轉換率: 總計 2 分 (基礎 1 + 額外 1 分)
                             
                         return s, score, matched
                     except Exception as e:
