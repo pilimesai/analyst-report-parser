@@ -151,8 +151,13 @@ def scrape_issued_cb_schedules():
         circulation = str(item.get('circulation', '')).strip()
         diff_pct = round(((stock_price - conv_price) / conv_price) * 100, 2) if (stock_price > 0 and conv_price > 0) else None
 
-        # 條件 1：目前股價 < CB轉換價 且 餘額 >= 70%
-        if stock_price > 0 and conv_price > 0 and stock_price < conv_price and bal_num is not None and bal_num >= 70.0:
+        # 條件 1：目前股價 < CB轉換價、折價在 -40% 以內、剩餘天數 >= 30 天、餘額 >= 70%
+        if (
+            stock_price > 0 and conv_price > 0 and stock_price < conv_price
+            and diff_pct is not None and diff_pct >= -40.0
+            and (days_left is None or days_left >= 30)
+            and bal_num is not None and bal_num >= 70.0
+        ):
             below_results.append({
                 '股票代號': stock_code,
                 'CB名稱': cb_name,
@@ -209,8 +214,8 @@ def scrape_issued_cb_schedules():
                 '狀態判讀': status_tag
             })
 
-    # 條件 1 依折價幅度由深至淺排序
-    below_results.sort(key=lambda x: float(x['折價幅度'].replace('%', '')))
+    # 條件 1 依折價幅度由淺至深排序（最接近轉換價、最容易拉過去的排最前）
+    below_results.sort(key=lambda x: float(x['折價幅度'].replace('%', '')), reverse=True)
     # 條件 2 依剩餘天數由少到多排序（最快到期排最前面）
     near_expiry_results.sort(key=lambda x: (x['剩餘天數'], float(x['轉換率(%)'].replace('%', ''))))
     print(f"  [篩選完成] 目前股價低於轉換價且未過期之 CB 共 {len(below_results)} 檔")
