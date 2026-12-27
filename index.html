@@ -2507,6 +2507,11 @@
                     <span class="tab-text">量化選股結果</span>
                     <span class="tab-badge" id="badge-quant">0</span>
                 </button>
+                <button class="tab-btn" data-tab="weekly-picks" onclick="switchActiveTab('weekly-picks')">
+                    <span class="tab-icon">⭐</span>
+                    <span class="tab-text">本週精選</span>
+                    <span class="tab-badge" id="badge-weekly-picks">6</span>
+                </button>
                 <button class="tab-btn" data-tab="active-etf" onclick="switchActiveTab('active-etf')">
                     <span class="tab-icon">🎯</span>
                     <span class="tab-text">主動型ETF篩選</span>
@@ -3374,6 +3379,32 @@
 
                 <div style="padding:0.85rem 1.4rem; border-top:1px solid rgba(255,255,255,0.1); display:flex; justify-content:flex-end;">
                     <button class="btn" onclick="toggleGhTokenModal(false)" style="background:rgba(255,255,255,0.1); color:#f8fafc; padding:0.45rem 1.2rem; border-radius:0.4rem;">關閉</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Standalone Weekly Picks View (本週精選 6 檔專屬頁面) -->
+        <div id="weekly-picks-view" style="display:none; flex-direction:column; gap:20px; padding-bottom: 40px; width: 100%; min-width: 0;">
+            <div class="reports-section" style="margin-top: 0; width: 100%;">
+                <div class="section-header" style="flex-wrap: wrap; gap: 0.75rem; align-items: center;">
+                    <div style="flex: 1; min-width: 240px;">
+                        <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap;">
+                            <h2 style="margin: 0; font-size: 1.3rem;">⭐ 本週精選潛力股（6 檔）</h2>
+                            <span id="weekly-picks-date-badge" style="font-size: 0.78rem; padding: 0.22rem 0.7rem; background: rgba(245, 158, 11, 0.16); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.4); border-radius: 9999px; font-weight: 700; white-space: nowrap;">📅 2026/12/28 ～ 12/31 封關週</span>
+                        </div>
+                        <p id="weekly-picks-note" style="font-size: 0.82rem; color: var(--text-secondary); margin-top: 6px; line-height: 1.45;"></p>
+                    </div>
+                    <div class="action-buttons" style="flex-shrink: 0;">
+                        <button class="btn" onclick="fetchWeeklyPicksFromGithub(false, true)">🔄 重新載入</button>
+                    </div>
+                </div>
+
+                <!-- 卡片式精選明細 -->
+                <div id="weekly-picks-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 1rem; margin-top: 0.75rem;">
+                </div>
+
+                <div style="margin-top: 1.25rem; font-size: 0.75rem; color: #64748b; text-align: right;">
+                    資料基準日：<span id="weekly-picks-asof">—</span> ｜ 更新時間：<span id="weekly-picks-updated">—</span>（本頁為量化與籌碼綜合整理，僅供研究參考，進出請嚴設停損）
                 </div>
             </div>
         </div>
@@ -5713,6 +5744,15 @@ JSON 欄位：
                 quantResultsView.style.display = (currentActiveTab === 'quant-results') ? 'flex' : 'none';
             }
 
+            // 3b. Toggle weekly picks view
+            const weeklyPicksView = document.getElementById('weekly-picks-view');
+            if (weeklyPicksView) {
+                weeklyPicksView.style.display = (currentActiveTab === 'weekly-picks') ? 'flex' : 'none';
+                if (currentActiveTab === 'weekly-picks') {
+                    renderWeeklyPicksView();
+                }
+            }
+
             // 4. Toggle standalone active ETF view
             const activeEtfView = document.getElementById('active-etf-view');
             if (activeEtfView) {
@@ -5775,7 +5815,7 @@ JSON 欄位：
 
             // 5. Toggle persistent tables container and sections
             const persistentContainer = document.getElementById('persistent-csv-tables');
-            const builtinTabs = ['main-reports', 'quant-results', 'active-etf', 'top-turnover', 'call-warrants', 'volume-spike', 'sector-strength', 'contract-liabilities', 'sector-capital-flow', 'stock-pledge'];
+            const builtinTabs = ['main-reports', 'quant-results', 'weekly-picks', 'active-etf', 'top-turnover', 'call-warrants', 'volume-spike', 'sector-strength', 'contract-liabilities', 'sector-capital-flow', 'stock-pledge'];
             if (persistentContainer) {
                 persistentContainer.style.display = builtinTabs.includes(currentActiveTab) ? 'none' : 'flex';
                 const sections = persistentContainer.querySelectorAll('.persistent-table-section');
@@ -5900,7 +5940,7 @@ JSON 欄位：
             const tabsContainer = document.getElementById('nav-tabs-container');
             if (tabsContainer) {
                 // Keep only main-reports, quant-results, active-etf, top-turnover, call-warrants, volume-spike, sector-strength, contract-liabilities, sector-capital-flow, stock-pledge tab buttons, remove dynamic ones
-                const dynamicTabs = tabsContainer.querySelectorAll('.tab-btn:not([data-tab="main-reports"]):not([data-tab="quant-results"]):not([data-tab="active-etf"]):not([data-tab="top-turnover"]):not([data-tab="call-warrants"]):not([data-tab="volume-spike"]):not([data-tab="sector-strength"]):not([data-tab="contract-liabilities"]):not([data-tab="sector-capital-flow"]):not([data-tab="stock-pledge"])');
+                const dynamicTabs = tabsContainer.querySelectorAll('.tab-btn:not([data-tab="main-reports"]):not([data-tab="quant-results"]):not([data-tab="weekly-picks"]):not([data-tab="active-etf"]):not([data-tab="top-turnover"]):not([data-tab="call-warrants"]):not([data-tab="volume-spike"]):not([data-tab="sector-strength"]):not([data-tab="contract-liabilities"]):not([data-tab="sector-capital-flow"]):not([data-tab="stock-pledge"])');
                 dynamicTabs.forEach(t => t.remove());
             }
 
@@ -9910,6 +9950,163 @@ ${text.slice(0, 30000)}`;
         if (pledgeSearchInput) {
             pledgeSearchInput.addEventListener('input', debounce(() => renderStockPledgeView(), 120));
         }
+
+        // ==========================================
+        // ⭐ 本週精選 6 檔專屬模組 (Weekly Picks Module)
+        // ==========================================
+        const DEFAULT_WEEKLY_PICKS = {
+            weekLabel: "2026/12/28 ～ 12/31 封關週",
+            asOfDate: "2026-12-24",
+            updateTime: "2026-12-28 00:35",
+            sourceNote: "由本週自選 11 檔（系微、新漢、精拓科、jpp-KY、東佑達、慶騰、碩禾、新唐、威強電、安勤、泓格）交叉比對技術面、官方近 3 日三大法人、11 月營收、權證與 CB 訊號精選出 6 檔。",
+            picks: [
+                {
+                    rank: 1, medal: "🥇", tier: "首選 Top 3", tierType: "top", code: "4919", name: "新唐", market: "上市",
+                    close: 121.5, change5d: "+16.8%", change20d: "+34.6%", bias20: "+18.2%", pe: "N/A",
+                    revNov: "月增 +22.5% / 年增 +44.0%", inst3d: "投信 +3,004 張 / 外資 -4,363 張",
+                    tags: ["投信作帳 +3,004張", "認購權證 #43", "量比 1.92x 站上季線", "MACD 零軸上紅柱擴大", "TPM 2.0 / PQC 驗證"],
+                    reason: "年底封關週最強「投信大買作帳＋量價齊揚」首選。近 3 日投信狂買 +3,004 張直接吃下外資調節並推升股價創波段高；認購權證買盤高居全市場第 43 名（11 檔最高）；12/24 放量 25,993 張強勢站上季線（115.1），日／周 KD 雙多且 MACD 零軸上紅柱擴大；搭配 11 月營收雙成長（年增 +44%）與台股最純正的 TPM 2.0 安全晶片／NIST 後量子（PQC）題材，距 60 日高點仍有 27% 空間。",
+                    watchPoint: "守穩季線與 5 日線（115.1～115.5）偏多續攻，逢回不破五日線可觀察。"
+                },
+                {
+                    rank: 2, medal: "🥈", tier: "首選 Top 3", tierType: "top", code: "3022", name: "威強電", market: "上市",
+                    close: 94.2, change5d: "+7.9%", change20d: "+38.9%", bias20: "+17.4%", pe: "12.1 倍",
+                    revNov: "月增 +51.8% / 年增 +98.6%", inst3d: "外資 +1,963 張 / 投信 0 張",
+                    tags: ["外資3日 +1,963張", "超低 PE 12.1倍", "11月營收年增 +98.6%", "距60日新高僅 -4.3%", "工控+網安硬體"],
+                    reason: "「外資大買＋最低本益比＋基本面爆發」最穩健突破股。近 3 日外資大舉買超 +1,963 張（全名單外資買超第一）；本益比僅 12.1 倍為多頭股中最低；11 月營收月增 +51.8%、年增近翻倍（+98.6%）、累計年增 +39.2%；均線多頭排列，12/24 量縮回測 5 日線（94.0）收紅 +2.5%，距 60 日新高僅差 4.3%，具備補量突破前高契機。",
+                    watchPoint: "觀察下週是否放量突破 60 日前高（約 98.4 元），5 日線（94.0）與 10 日線作防守。"
+                },
+                {
+                    rank: 3, medal: "🥉", tier: "首選 Top 3", tierType: "top", code: "6231", name: "系微", market: "上櫃",
+                    close: 281.0, change5d: "+19.4%", change20d: "+75.6%", bias20: "+37.9% (偏高)", pe: "37.3 倍",
+                    revNov: "月增 +56.0% / 年增 +10.6%", inst3d: "投信 +593 張 / 外資 +4 張",
+                    tags: ["投信連買 +593張", "認購權證 #52", "近期發行 CB", "11月月增 +56%", "BIOS/BMC 韌體安全"],
+                    reason: "上櫃最強勢「投信連買作帳＋CB＋權證」三共振標的。近 3 日投信連續買超 +593 張（12/24 再買 +155 張）且外資未站賣方；認購權證買盤名列第 52 名，並疊加「近期發行 CB」偏多催化；11 月營收月增 +56.0%，加上與信驊合作 BMC／BIOS 韌體安全與 PUF 題材熱度最高，強者恆強格局明確。",
+                    watchPoint: "⚠️ 20 日乖離高達 +37.9%，切忌開高硬追！建議等盤中拉回測試 5 日線（266 附近）守穩再切入。"
+                },
+                {
+                    rank: 4, medal: "🔥", tier: "低位階埋伏候補", tierType: "watch", code: "3691", name: "碩禾", market: "上櫃",
+                    close: 118.0, change5d: "+0.4%", change20d: "+13.5%", bias20: "-3.6% (低位階)", pe: "28.1 倍",
+                    revNov: "月增 +10.1% / 年增 +24.8% (累計+93%)", inst3d: "外資 -448 張 / 自營 -86 張",
+                    tags: ["20億CB放量卡位", "碩禾三轉換率0%", "累計營收年增 +93.1%", "大股東質設成本+5%", "量縮回測季線"],
+                    reason: "低位階籌碼與 CB 雙重埋伏首選。發行規模高達 20 億元的「碩禾三」一年內到期（剩 245 天）目前轉換率 0%，股價剛站上轉換價 113 元附近且 CB 近 5 日均量達 39 張、溢價率高達 +15.2%，顯示資金正積極收 CB 卡位而非轉換出貨；今年累計營收年增 +93.1%，股價又緊貼大股東質設成本（+5.1%）與季線（117.5），12/24 量縮至 0.51x 洗盤。",
+                    watchPoint: "下週若帶量重新站回月線（122.4）即為轉強起漲訊號，季線（117.5）與 CB 轉換價（113）作重要防守。"
+                },
+                {
+                    rank: 5, medal: "✅", tier: "穩健補漲候補", tierType: "watch", code: "3479", name: "安勤", market: "上櫃",
+                    close: 113.5, change5d: "+3.7%", change20d: "+18.4%", bias20: "+7.7% (溫和)", pe: "15.4 倍",
+                    revNov: "月增 +9.6% / 年增 +53.4%", inst3d: "外資 +70 張 / 自營 -73 張",
+                    tags: ["PE 僅 15.4倍", "11月營收年增 +53.4%", "近期發行 CB", "工業邊緣網安", "季線支撐穩健"],
+                    reason: "進可攻、退可守的穩健補漲股。本益比僅 15.4 倍，11 月營收月增 +9.6%、年增 +53.4% 展現強勁成長動能；具備工業電腦／邊緣網安閘道器（歐美 CRA 資安合規）題材，同時具備「近期發行 CB」與「安勤三」最後到期催化；目前月線乖離僅 +7.7%、量縮整理守在季線（112.8）之上，下檔風險有限。",
+                    watchPoint: "季線（112.8）支撐力道明確，下週觀察補量突破 5 日線（115.3）轉強。"
+                },
+                {
+                    rank: 6, medal: "⚡", tier: "短線動能候補", tierType: "momentum", code: "4534", name: "慶騰", market: "上櫃",
+                    close: 31.7, change5d: "+29.4%", change20d: "+46.8%", bias20: "+26.8% (偏高)", pe: "49.5 倍",
+                    revNov: "月增 +29.8% / 年增 +83.8%", inst3d: "外資 -957 張 / 投信 0 張",
+                    tags: ["12/24漲停 +9.9%", "量比 2.96x 破季線", "11月營收年增 +83.8%", "MACD 紅柱擴大", "半導體設備題材"],
+                    reason: "短線慣性與量能最強的動能衝刺股。12/24 強勢鎖漲停（+9.9%）並爆出 2.96 倍大量一舉突破季線（30.1），MACD 零軸上紅柱持續擴大；11 月營收月增 +29.8%、年增 +83.8%、累計年增 +39.2%，搭配粉末冶金切入半導體設備供應鏈題材，下週開盤仍具短線續衝慣性。",
+                    watchPoint: "⚠️ 近 3 日外資逢高調節 -957 張且 PE 達 49.5 倍，屬內資主力短打盤，嚴守 5 日線（29.5）不破續抱、跌破果斷停利。"
+                }
+            ]
+        };
+
+        let weeklyPicksData = DEFAULT_WEEKLY_PICKS;
+
+        async function fetchWeeklyPicksFromGithub(silent = true, preferCloud = false) {
+            try {
+                const urls = getDataSourceUrls("weekly_picks.json", preferCloud);
+                for (const u of urls) {
+                    try {
+                        const r = await fetch(u, { cache: preferCloud ? 'no-store' : 'default' });
+                        if (r.ok) {
+                            const data = await r.json();
+                            if (data && Array.isArray(data.picks) && data.picks.length > 0) {
+                                weeklyPicksData = data;
+                                renderWeeklyPicksView();
+                                if (!silent) showToast(`✅ 已更新「本週精選」共 ${data.picks.length} 檔標的！`);
+                                return;
+                            }
+                        }
+                    } catch (e) {}
+                }
+            } catch (e) {}
+            renderWeeklyPicksView();
+        }
+
+        function renderWeeklyPicksView() {
+            const data = weeklyPicksData || DEFAULT_WEEKLY_PICKS;
+            const picks = data.picks || [];
+            const grid = document.getElementById('weekly-picks-grid');
+            const badge = document.getElementById('badge-weekly-picks');
+            const dateBadge = document.getElementById('weekly-picks-date-badge');
+            const noteEl = document.getElementById('weekly-picks-note');
+            const asofEl = document.getElementById('weekly-picks-asof');
+            const updEl = document.getElementById('weekly-picks-updated');
+
+            if (badge) badge.innerText = String(picks.length);
+            if (dateBadge) dateBadge.innerText = `📅 ${data.weekLabel || '本週精選'}`;
+            if (noteEl) noteEl.innerText = data.sourceNote || '';
+            if (asofEl) asofEl.innerText = data.asOfDate || '—';
+            if (updEl) updEl.innerText = data.updateTime || '—';
+            if (!grid) return;
+
+            grid.innerHTML = picks.map(p => {
+                const isTop = p.tierType === 'top';
+                const borderCol = isTop ? 'rgba(245, 158, 11, 0.42)' : (p.tierType === 'momentum' ? 'rgba(239, 68, 68, 0.35)' : 'rgba(56, 189, 248, 0.32)');
+                const tierBg = isTop ? 'rgba(245, 158, 11, 0.16)' : (p.tierType === 'momentum' ? 'rgba(239, 68, 68, 0.16)' : 'rgba(56, 189, 248, 0.15)');
+                const tierColor = isTop ? '#fbbf24' : (p.tierType === 'momentum' ? '#f87171' : '#38bdf8');
+                const mktBg = p.market === '上市' ? 'rgba(99, 102, 241, 0.2)' : 'rgba(16, 185, 129, 0.2)';
+                const mktColor = p.market === '上市' ? '#a5b4fc' : '#34d399';
+                const tagsHtml = (p.tags || []).map(t => `<span style="font-size:0.72rem; padding:2px 8px; border-radius:9999px; background:rgba(148,163,184,0.12); color:#e2e8f0; border:1px solid rgba(148,163,184,0.22); white-space:nowrap;">${t}</span>`).join('');
+
+                return `
+                <div style="background: rgba(15, 23, 42, 0.72); border: 1px solid ${borderCol}; border-radius: 0.9rem; padding: 1.1rem; display: flex; flex-direction: column; gap: 0.75rem; box-shadow: 0 4px 16px rgba(0,0,0,0.22);">
+                    <!-- 卡片頂部：排名 + 股號名稱 + 收盤價 -->
+                    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:0.5rem;">
+                        <div>
+                            <div style="display:flex; align-items:center; gap:0.45rem; flex-wrap:wrap;">
+                                <span style="font-size:1.25rem;">${p.medal || '⭐'}</span>
+                                <a href="https://tw.stock.yahoo.com/quote/${p.code}" target="_blank" style="font-size:1.15rem; font-weight:800; color:#38bdf8; text-decoration:none; font-family:monospace;">${p.code}</a>
+                                <span style="font-size:1.12rem; font-weight:700; color:#f8fafc;">${p.name}</span>
+                                <span style="font-size:0.68rem; padding:2px 6px; border-radius:4px; background:${mktBg}; color:${mktColor}; font-weight:600;">${p.market}</span>
+                                <span style="font-size:0.7rem; padding:2px 8px; border-radius:9999px; background:${tierBg}; color:${tierColor}; font-weight:700;">${p.tier}</span>
+                            </div>
+                        </div>
+                        <div style="text-align:right; flex-shrink:0;">
+                            <div style="font-size:1.2rem; font-weight:800; color:#f8fafc; font-family:monospace;">${Number(p.close).toFixed(2)}</div>
+                            <div style="font-size:0.72rem; color:#34d399; font-weight:600;">5日 ${p.change5d}</div>
+                        </div>
+                    </div>
+
+                    <!-- 核心數據 4 格 -->
+                    <div style="display:grid; grid-template-columns: repeat(2, 1fr); gap:0.45rem; background:rgba(30,41,59,0.55); border-radius:0.6rem; padding:0.6rem 0.7rem; font-size:0.76rem;">
+                        <div><span style="color:#94a3b8;">本益比：</span><strong style="color:#f8fafc;">${p.pe}</strong></div>
+                        <div><span style="color:#94a3b8;">20日乖離：</span><strong style="color:${String(p.bias20).includes('偏高') ? '#f87171' : '#38bdf8'};">${p.bias20}</strong></div>
+                        <div style="grid-column: span 2;"><span style="color:#94a3b8;">11月營收：</span><strong style="color:#34d399;">${p.revNov}</strong></div>
+                        <div style="grid-column: span 2;"><span style="color:#94a3b8;">近3日法人：</span><strong style="color:#fbbf24;">${p.inst3d}</strong></div>
+                    </div>
+
+                    <!-- 亮點標籤 -->
+                    <div style="display:flex; flex-wrap:wrap; gap:0.35rem;">${tagsHtml}</div>
+
+                    <!-- 選股理由 -->
+                    <div style="font-size:0.84rem; color:#cbd5e1; line-height:1.58; background:rgba(255,255,255,0.02); border-left:3px solid ${tierColor}; padding:0.55rem 0.75rem; border-radius:0 0.45rem 0.45rem 0;">
+                        <div style="font-size:0.76rem; font-weight:700; color:${tierColor}; margin-bottom:4px;">📌 選股理由</div>
+                        ${p.reason}
+                    </div>
+
+                    <!-- 操作與關鍵價 -->
+                    <div style="font-size:0.8rem; color:#e2e8f0; background:rgba(56, 189, 248, 0.08); border:1px dashed rgba(56, 189, 248, 0.3); border-radius:0.5rem; padding:0.5rem 0.7rem; line-height:1.45;">
+                        <strong style="color:#38bdf8;">🎯 觀察與防守：</strong>${p.watchPoint}
+                    </div>
+                </div>`;
+            }).join('');
+        }
+
+        // 初始化載入本週精選
+        renderWeeklyPicksView();
+        setTimeout(() => { fetchWeeklyPicksFromGithub(true, false); }, 500);
 
         // Stock Pledge - load from cache on startup
         (() => {
