@@ -165,23 +165,33 @@ def scrape_issued_cb_schedules():
                 '發行規模(億)': circulation
             })
 
-        # 條件 2：防失真篩選 —— 到期日 30~365 天內、轉換率 < 10% (餘額 > 90%)、折價在 -30% 以內 (排除深價外躺平還本股)
+        # 條件 2：防失真篩選 —— 到期日 30~365 天內、轉換率 < 10% (餘額 > 90%)、折溢價落在 -30% ~ +30%
+        # (< -30% 為深價外躺平還本；>= +30% 已觸及積極轉換/強贖警戒區，未滿 +30% 即使 CB 爆量也不屬積極轉換)
         if (
             days_left is not None and 30 <= days_left <= 365
             and bal_num is not None and bal_num > 90.0
-            and diff_pct is not None and diff_pct >= -30.0
+            and diff_pct is not None and -30.0 <= diff_pct < 30.0
         ):
             conv_rate = round(max(0.0, 100.0 - bal_num), 2)
             raw_prem = str(item.get('premium_rate', '')).strip()
             try:
-                prem_str = f"{float(raw_prem):+.2f}%"
+                prem_num = float(raw_prem)
+                prem_str = f"{prem_num:+.2f}%"
             except Exception:
+                prem_num = None
                 prem_str = ""
             raw_vol5 = str(item.get('average_daily_volume_of_convertible_bonds_5d', '')).strip()
             try:
                 vol5_val = round(float(raw_vol5), 1)
             except Exception:
                 vol5_val = ""
+            # 狀態標籤：未逾轉換價 +30% 時，CB 放量且維持正溢價多屬籌碼卡位而非積極轉換
+            if isinstance(vol5_val, float) and vol5_val >= 20.0 and (prem_num is None or prem_num > 0):
+                status_tag = "🔥CB放量卡位"
+            elif diff_pct >= 0:
+                status_tag = "✅剛站上轉換價"
+            else:
+                status_tag = "📌價外蓄勢"
             near_expiry_results.append({
                 '股票代號': stock_code,
                 'CB名稱': cb_name,
@@ -195,7 +205,8 @@ def scrape_issued_cb_schedules():
                 '剩餘天數': days_left,
                 '轉換率(%)': f"{conv_rate:.2f}%",
                 '餘額比例(%)': f"{bal_num:.2f}%",
-                '發行規模(億)': circulation
+                '發行規模(億)': circulation,
+                '狀態判讀': status_tag
             })
 
     # 條件 1 依折價幅度由深至淺排序
@@ -237,7 +248,7 @@ def main():
                                columns=['股票代號', 'CB名稱', 'CB代號', '目前股價',
                                         'CB轉換價', '折溢價(%)', '溢價率(%)', 'CB5日均量',
                                         '到期日', '剩餘天數', '轉換率(%)', '餘額比例(%)',
-                                        '發行規模(億)'])
+                                        '發行規模(億)', '狀態判讀'])
         out_path3 = os.path.join(repo_dir, "CB一年內到期低轉換率.csv")
         df_near.to_csv(out_path3, index=False, encoding="utf-8-sig")
         print(f"[OK] 已儲存CB一年內到期低轉換率至 {out_path3}")
