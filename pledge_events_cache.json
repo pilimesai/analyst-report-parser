@@ -34923,6 +34923,26 @@
       "cum_shares": 8800000,
       "creditor": "上海商業儲蓄銀行北三重分行",
       "report_date": "115/09/03"
+    },
+    {
+      "identity": "A00012董事長配偶",
+      "name": "徐蘭英",
+      "event_date": "115/12/16",
+      "pledge_shares": 0,
+      "unpledge_shares": 170000,
+      "cum_shares": 0,
+      "creditor": "合作金庫商業銀行(股)公司南桃園分公司",
+      "report_date": "115/12/17"
+    },
+    {
+      "identity": "A00010董事長本人",
+      "name": "李慶柏",
+      "event_date": "115/12/16",
+      "pledge_shares": 0,
+      "unpledge_shares": 503000,
+      "cum_shares": 0,
+      "creditor": "合作金庫商業銀行(股)公司南桃園分公司",
+      "report_date": "115/12/17"
     }
   ],
   "2211": [
@@ -51377,6 +51397,26 @@
       "cum_shares": 74357000,
       "creditor": "華南商業銀行建成分行",
       "report_date": "115/12/08"
+    },
+    {
+      "identity": "L00020大股東本人",
+      "name": "南冠輪胎股份有限公司",
+      "event_date": "115/12/16",
+      "pledge_shares": 1360000,
+      "unpledge_shares": 0,
+      "cum_shares": 75717000,
+      "creditor": "萬通票券金融股份有限公司-總公司",
+      "report_date": "115/12/17"
+    },
+    {
+      "identity": "L00020大股東本人",
+      "name": "南冠輪胎股份有限公司",
+      "event_date": "115/12/23",
+      "pledge_shares": 0,
+      "unpledge_shares": 3337000,
+      "cum_shares": 72380000,
+      "creditor": "大中票券金融股份有限公司",
+      "report_date": "115/12/24"
     }
   ],
   "2543": [
@@ -71593,6 +71633,16 @@
       "cum_shares": 1000000,
       "creditor": "中信商銀東高雄分行設質專戶",
       "report_date": "115/12/10"
+    },
+    {
+      "identity": "A00020董事長本人",
+      "name": "麒威投資有限公司",
+      "event_date": "115/12/14",
+      "pledge_shares": 880000,
+      "unpledge_shares": 0,
+      "cum_shares": 1880000,
+      "creditor": "中信商銀東高雄分行設質專戶",
+      "report_date": "115/12/15"
     }
   ],
   "7610": [
@@ -97227,6 +97277,16 @@
       "cum_shares": 58800000,
       "creditor": "安泰商業銀行股份有限公司",
       "report_date": "115/12/10"
+    },
+    {
+      "identity": "H00020副總經理本人",
+      "name": "楊貽婷",
+      "event_date": "115/12/17",
+      "pledge_shares": 0,
+      "unpledge_shares": 100000,
+      "cum_shares": 1170000,
+      "creditor": "遠東國際商業銀行新竹科學園區分行",
+      "report_date": "115/12/18"
     }
   ],
   "6877": [
@@ -104893,6 +104953,26 @@
       "cum_shares": 230000,
       "creditor": "聯邦銀行股份有限公司松江分行",
       "report_date": "115/10/13"
+    },
+    {
+      "identity": "H00010副總經理本人",
+      "name": "陳慧玲",
+      "event_date": "115/12/08",
+      "pledge_shares": 0,
+      "unpledge_shares": 100000,
+      "cum_shares": 130000,
+      "creditor": "國泰世華銀行",
+      "report_date": "115/12/09"
+    },
+    {
+      "identity": "H00010副總經理本人",
+      "name": "陳慧玲",
+      "event_date": "115/12/10",
+      "pledge_shares": 60000,
+      "unpledge_shares": 0,
+      "cum_shares": 190000,
+      "creditor": "聯邦銀行股份有限公司松江分行",
+      "report_date": "115/12/11"
     }
   ],
   "6221": [
@@ -132135,6 +132215,16 @@
       "cum_shares": 300000,
       "creditor": "元大商業銀行股份有限公司",
       "report_date": "115/11/26"
+    },
+    {
+      "identity": "A00034董事長利用他人名義持有者",
+      "name": "吉悅投資有限公司",
+      "event_date": "115/12/22",
+      "pledge_shares": 0,
+      "unpledge_shares": 1000000,
+      "cum_shares": 2700000,
+      "creditor": "元大商業銀行股份有限公司",
+      "report_date": "115/12/23"
     }
   ],
   "2530": [
@@ -159331,6 +159421,26 @@
       "cum_shares": 14006000,
       "creditor": "中信商銀新竹分行",
       "report_date": "115/11/12"
+    },
+    {
+      "identity": "D00030董事本人",
+      "name": "信音企業股份有限公司",
+      "event_date": "115/12/15",
+      "pledge_shares": 0,
+      "unpledge_shares": 2000000,
+      "cum_shares": 12006000,
+      "creditor": "中信商銀新竹分行",
+      "report_date": "115/12/16"
+    },
+    {
+      "identity": "D00030董事本人",
+      "name": "信音企業股份有限公司",
+      "event_date": "115/12/16",
+      "pledge_shares": 2000000,
+      "unpledge_shares": 0,
+      "cum_shares": 14006000,
+      "creditor": "中信商銀新竹分行",
+      "report_date": "115/12/17"
     }
   ],
   "8476": [
@@ -159989,6 +160099,16 @@
       "cum_shares": 2100000,
       "creditor": "第一商業銀行股份有限公司桃園分公司",
       "report_date": "115/11/09"
+    },
+    {
+      "identity": "D00040董事本人",
+      "name": "賴惠華",
+      "event_date": "115/12/21",
+      "pledge_shares": 600000,
+      "unpledge_shares": 0,
+      "cum_shares": 600000,
+      "creditor": "京城商業銀行南崁分行",
+      "report_date": "115/12/22"
     }
   ],
   "1614": [
@@ -181135,6 +181255,66 @@
       "cum_shares": 0,
       "creditor": "蕭家松",
       "report_date": "115/12/03"
+    },
+    {
+      "identity": "A00014董事長利用他人名義持有者",
+      "name": "奕勝投資有限公司",
+      "event_date": "115/12/11",
+      "pledge_shares": 0,
+      "unpledge_shares": 1244000,
+      "cum_shares": 125000,
+      "creditor": "台中銀租賃事業股份有限公司",
+      "report_date": "115/12/14"
+    },
+    {
+      "identity": "A00014董事長利用他人名義持有者",
+      "name": "奕勝投資有限公司",
+      "event_date": "115/12/11",
+      "pledge_shares": 0,
+      "unpledge_shares": 125000,
+      "cum_shares": 0,
+      "creditor": "中國信託綜合證券股份有限公司",
+      "report_date": "115/12/14"
+    },
+    {
+      "identity": "A00012董事長配偶",
+      "name": "許庭",
+      "event_date": "115/12/11",
+      "pledge_shares": 0,
+      "unpledge_shares": 240000,
+      "cum_shares": 980000,
+      "creditor": "中國信託綜合證券股份有限公司",
+      "report_date": "115/12/14"
+    },
+    {
+      "identity": "A00010董事長本人",
+      "name": "吳柏樺",
+      "event_date": "115/12/11",
+      "pledge_shares": 0,
+      "unpledge_shares": 240000,
+      "cum_shares": 470000,
+      "creditor": "中國信託綜合證券股份有限公司",
+      "report_date": "115/12/14"
+    },
+    {
+      "identity": "A00010董事長本人",
+      "name": "吳柏樺",
+      "event_date": "115/12/18",
+      "pledge_shares": 0,
+      "unpledge_shares": 470000,
+      "cum_shares": 0,
+      "creditor": "陽信商業銀行股份有限公司蘭雅分公司",
+      "report_date": "115/12/21"
+    },
+    {
+      "identity": "A00012董事長配偶",
+      "name": "許庭",
+      "event_date": "115/12/18",
+      "pledge_shares": 0,
+      "unpledge_shares": 980000,
+      "cum_shares": 0,
+      "creditor": "陽信商業銀行股份有限公司蘭雅分公司",
+      "report_date": "115/12/21"
     }
   ],
   "1718": [
@@ -185625,6 +185805,16 @@
       "cum_shares": 39500000,
       "creditor": "中華票券金融股份有限公司台南分公司",
       "report_date": "115/11/26"
+    },
+    {
+      "identity": "L00010大股東本人",
+      "name": "惠淳投資股份有限公司",
+      "event_date": "115/12/14",
+      "pledge_shares": 1100000,
+      "unpledge_shares": 0,
+      "cum_shares": 40600000,
+      "creditor": "兆豐票券金融股份有限公司台南分公司",
+      "report_date": "115/12/15"
     }
   ],
   "8905": [
@@ -202067,6 +202257,16 @@
       "cum_shares": 3000000,
       "creditor": "華南商業銀行敦和分行",
       "report_date": "115/12/11"
+    },
+    {
+      "identity": "A00015董事長之代表人配偶",
+      "name": "鄭文蓉",
+      "event_date": "115/12/18",
+      "pledge_shares": 500000,
+      "unpledge_shares": 0,
+      "cum_shares": 1700000,
+      "creditor": "華南商業銀行敦和分行",
+      "report_date": "115/12/21"
     }
   ],
   "2433": [
@@ -219435,6 +219635,26 @@
       "cum_shares": 29261043,
       "creditor": "安泰商業銀行股份有限公司",
       "report_date": "114/10/29"
+    },
+    {
+      "identity": "L00010大股東本人",
+      "name": "昌吉營造股份有限公司",
+      "event_date": "115/12/22",
+      "pledge_shares": 0,
+      "unpledge_shares": 1300000,
+      "cum_shares": 27961043,
+      "creditor": "安泰商業銀行股份有限公司",
+      "report_date": "115/12/23"
+    },
+    {
+      "identity": "L00010大股東本人",
+      "name": "昌吉營造股份有限公司",
+      "event_date": "115/12/23",
+      "pledge_shares": 1290000,
+      "unpledge_shares": 0,
+      "cum_shares": 29251043,
+      "creditor": "上海商業儲蓄銀行北新莊分公司",
+      "report_date": "115/12/24"
     }
   ],
   "6640": [
@@ -254967,6 +255187,26 @@
       "cum_shares": 100000,
       "creditor": "元大證券股份有限公司",
       "report_date": "114/04/09"
+    },
+    {
+      "identity": "H00250副總經理本人",
+      "name": "方淑華",
+      "event_date": "115/12/22",
+      "pledge_shares": 0,
+      "unpledge_shares": 100000,
+      "cum_shares": 50000,
+      "creditor": "元大證券股份有限公司",
+      "report_date": "115/12/23"
+    },
+    {
+      "identity": "H00250副總經理本人",
+      "name": "方淑華",
+      "event_date": "115/12/22",
+      "pledge_shares": 50000,
+      "unpledge_shares": 0,
+      "cum_shares": 50000,
+      "creditor": "元大商業銀行股份有限公司",
+      "report_date": "115/12/23"
     }
   ],
   "4502": [
@@ -295659,6 +295899,16 @@
       "cum_shares": 2338048,
       "creditor": "凱基證券股份有限公司不限用途款項借貸擔保品設質專戶",
       "report_date": "115/11/23"
+    },
+    {
+      "identity": "D00040董事本人",
+      "name": "王滋林",
+      "event_date": "115/12/23",
+      "pledge_shares": 278000,
+      "unpledge_shares": 0,
+      "cum_shares": 2616048,
+      "creditor": "聯邦商業銀行板橋分行",
+      "report_date": "115/12/24"
     }
   ],
   "1110": [
@@ -450803,6 +451053,16 @@
       "cum_shares": 200000,
       "creditor": "國際票券金融股份有限公司中山分公司",
       "report_date": "107/10/08"
+    },
+    {
+      "identity": "D00020董事本人",
+      "name": "余明長",
+      "event_date": "115/12/14",
+      "pledge_shares": 580000,
+      "unpledge_shares": 0,
+      "cum_shares": 580000,
+      "creditor": "玉山商業銀行股份有限公司新竹分公司",
+      "report_date": "115/12/15"
     }
   ],
   "3622": [
@@ -586845,6 +587105,40 @@
       "cum_shares": 0,
       "creditor": "上海商業儲蓄銀行股份有限公司觀音分公司",
       "report_date": "114/10/16"
+    }
+  ],
+  "6712": [
+    {
+      "identity": "D00020董事本人",
+      "name": "安基生醫股份有限公司",
+      "event_date": "115/11/25",
+      "pledge_shares": 2000000,
+      "unpledge_shares": 0,
+      "cum_shares": 2000000,
+      "creditor": "元大商業銀行股份有限公司",
+      "report_date": "115/11/26"
+    }
+  ],
+  "6725": [
+    {
+      "identity": "D00054董事利用他人名義持有者",
+      "name": "三裕投資有限公司",
+      "event_date": "115/12/17",
+      "pledge_shares": 450000,
+      "unpledge_shares": 0,
+      "cum_shares": 450000,
+      "creditor": "華南商業銀行二重分行",
+      "report_date": "115/12/18"
+    },
+    {
+      "identity": "D00052董事配偶",
+      "name": "陳玲雪",
+      "event_date": "115/12/22",
+      "pledge_shares": 400000,
+      "unpledge_shares": 0,
+      "cum_shares": 400000,
+      "creditor": "玉山商業銀行股份有限公司",
+      "report_date": "115/12/23"
     }
   ]
 }
