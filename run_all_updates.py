@@ -183,7 +183,7 @@ def main():
         print("\n📤 準備推送所有產出資料至 GitHub...")
         try:
             files_to_add = [item["json"] for item in SCRIPTS if os.path.exists(os.path.join(REPO_DIR, item["json"]))]
-            for extra in ["目前股價低於CB轉換價.csv", "pledge_events_cache.json", "pledge_candidates_cache.json"]:
+            for extra in ["目前股價低於CB轉換價.csv", "CB一年內到期低轉換率.csv", "pledge_events_cache.json", "pledge_candidates_cache.json"]:
                 if os.path.exists(os.path.join(REPO_DIR, extra)) and extra not in files_to_add:
                     files_to_add.append(extra)
             subprocess.run(["git", "add"] + files_to_add, cwd=REPO_DIR, check=True)

@@ -4064,6 +4064,7 @@
             setTimeout(() => {
                 fetchCBFromGithub(true);
                 fetchCbBelowConvFromGithub(true);
+                fetchCbNearExpiryFromGithub(true);
                 fetchEarningsCallFromGithub(true);
                 fetchSettingsFromCloud();
             }, 120);
@@ -4106,7 +4107,8 @@
             'R': '大股東質設成本防守 (跌破加權質押成本20%以內)',
             'S': '入選認購權證買盤TOP10',
             'T': 'MACD黃金交叉',
-            'U': 'MACD零軸上黃金交叉'
+            'U': 'MACD零軸上黃金交叉',
+            'V': 'CB到期日一年內且轉換率<10%'
         };
 
         function expandCriteria(criteriaArr) {
@@ -4437,7 +4439,8 @@
                             fetchStockPledgeFromGithub(true, true),
                             fetchEarningsCallFromGithub(true, true),
                             fetchCBFromGithub(true, true),
-                            fetchCbBelowConvFromGithub(true, true)
+                            fetchCbBelowConvFromGithub(true, true),
+                            fetchCbNearExpiryFromGithub(true, true)
                         ]);
                     } catch(e) {}
                     throw new Error('雲端電腦仍在背景處理中（無須重複點擊），已先為您載入已完成的最新數據，稍候 1~2 分鐘後重新整理網頁即可查看完整資料');
@@ -4458,6 +4461,7 @@
                     fetchEarningsCallFromGithub(true, true),
                     fetchCBFromGithub(true, true),
                     fetchCbBelowConvFromGithub(true, true),
+                    fetchCbNearExpiryFromGithub(true, true),
                     (async () => { try { await fetchGoalStarActiveFunds(true); await loadStockCapitals(true); await
                             loadQuantResultsFromCloud(true, true); } catch(e) {} })(),
                     loadQuantResultsFromCloud(true, true)
@@ -4528,6 +4532,26 @@
 
                 parseAndSyncCsv(text, "AI自動獲取", "目前股價低於CB轉換價", false, !silent);
                 if (!silent) showToast("✅ 已成功載入「目前股價低於CB轉換價」名單！");
+            } catch (e) {
+                if (!silent) showToast("獲取失敗: " + e.message, true);
+            }
+        }
+
+        async function fetchCbNearExpiryFromGithub(silent = false, preferCloud = false) {
+            try {
+                if (!silent) showToast("正在從資料庫獲取「CB到期日一年內且轉換率<10%」名單...");
+                const urls = getDataSourceUrls("CB一年內到期低轉換率.csv", preferCloud);
+                let text = null;
+                for (const u of urls) {
+                    try {
+                        const res = await fetch(u, { cache: preferCloud ? 'no-store' : 'default' });
+                        if (res.ok) { text = await res.text(); if (text && text.length > 50) break; }
+                    } catch(e) {}
+                }
+                if (!text) throw new Error("無法獲取資料");
+
+                parseAndSyncCsv(text, "AI自動獲取", "CB一年內到期低轉換率", false, !silent);
+                if (!silent) showToast("✅ 已成功載入「CB一年內到期低轉換率」名單！");
             } catch (e) {
                 if (!silent) showToast("獲取失敗: " + e.message, true);
             }
@@ -5890,7 +5914,7 @@ JSON 欄位：
 
             // 定義要顯示的順序或白名單（如果不在此清單中，就接在後面顯示）
             const preferredOrder = [
-                '大戶持股', '近期發行CB', '目前股價低於CB轉換價', '毛利三季成長', '營收條件', '法說會', '合約負債條件'
+                '大戶持股', '近期發行CB', '目前股價低於CB轉換價', 'CB一年內到期低轉換率', '毛利三季成長', '營收條件', '法說會', '合約負債條件'
             ];
             sheetsToRender.sort((a, b) => {
                 let idxA = preferredOrder.findIndex(p => a === p || a.includes(p) || (p === '法說會' && a.includes('法說')));
@@ -5907,7 +5931,7 @@ JSON 欄位：
 
                 const isCbSheet = (sheetName === '近期發行CB' || sheetName.includes('發行CB') || (sheetName.includes('CB') && !sheetName.includes('低於')));
                 const isEarningsSheet = (sheetName.includes('法說') || sheetName.includes('法人說明會'));
-                const isCbBelowSheet = (sheetName === '目前股價低於CB轉換價' || sheetName.includes('股價低於CB轉換價') || sheetName.includes('低於轉換價'));
+                const isCbBelowSheet = (sheetName === '目前股價低於CB轉換價' || sheetName.includes('股價低於CB轉換價') || sheetName.includes('低於轉換價') || sheetName === 'CB一年內到期低轉換率' || sheetName.includes('一年內到期'));
                 const isDahuSheet = (sheetName === '大戶持股' || sheetName.includes('大戶'));
                 const icon = getSheetIcon(sheetName);
 
@@ -6323,6 +6347,9 @@ JSON 欄位：
             const cbBelowStocks = extractCodesFromTableData('目前股價低於CB轉換價');
             cbBelowStocks.forEach(sid => { if (!validStocks.includes(sid)) validStocks.push(sid); });
 
+            const cbNearExpiryStocks = extractCodesFromTableData('CB一年內到期低轉換率');
+            cbNearExpiryStocks.forEach(sid => { if (!validStocks.includes(sid)) validStocks.push(sid); });
+
             const grossMarginStocks = extractCodesFromTableData('毛利三季成長');
             grossMarginStocks.forEach(sid => { if (!validStocks.includes(sid)) validStocks.push(sid); });
 
@@ -6524,6 +6551,9 @@ JSON 欄位：
                         if (cbBelowStocks.includes(stockId) && !matched.includes("若已有發行的CB,且股價低於轉換價,並且轉換比例<10%")) {
                             matched.push("若已有發行的CB,且股價低於轉換價,並且轉換比例<10%");
                         }
+                        if (cbNearExpiryStocks.includes(stockId) && !matched.includes("CB到期日一年內且轉換率<10%")) {
+                            matched.push("CB到期日一年內且轉換率<10%");
+                        }
                         // 所在族群為多方族群 (MA20站上>=50%) -> 加一分
                         if (stockToBullishSectors[stockId] && stockToBullishSectors[stockId].length > 0) {
                             const secNames = stockToBullishSectors[stockId].join(' / ');
@@ -6551,6 +6581,7 @@ JSON 欄位：
                         if (matched.some(m => m.includes("入選2周內會有法說會") || m.includes("法說會"))) score += 2; // 基礎1分 + 額外2分 = 3分
                         if (matched.some(m => m.includes("認購權證"))) score += 2; // 基礎1分 + 額外2分 = 3分
                         if (matched.some(m => m.includes("低於轉換價"))) score += 1;
+                        if (matched.some(m => m.includes("CB到期日一年內且轉換率<10%"))) score += 1;
                         if (matched.some(m => m.includes("大股東質設成本防守"))) score += 1;
 
                         liveScores[stockId] = score;

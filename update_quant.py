@@ -181,6 +181,7 @@ def main():
 
     cb_issued_codes = load_csv_codes("近期發行CB.csv")
     cb_below_codes = load_csv_codes("目前股價低於CB轉換價.csv")
+    cb_near_expiry_codes = load_csv_codes("CB一年內到期低轉換率.csv")
     earnings_call_codes = load_csv_codes("近期法說會.csv")
 
     # 2. 建立股票所屬市場與多方族群對照表
@@ -255,6 +256,7 @@ def main():
     candidate_stocks.update(earnings_call_codes)
     candidate_stocks.update(cb_issued_codes)
     candidate_stocks.update(cb_below_codes)
+    candidate_stocks.update(cb_near_expiry_codes)
 
     # 質設股票若在成本線 20% 以內亦納入候選池
     for sc, p_info in pledge_map.items():
@@ -402,6 +404,9 @@ def main():
         if stock_id in cb_below_codes:
             matched_criteria.append("若已有發行的CB,且股價低於轉換價,並且轉換比例<10%")
 
+        if stock_id in cb_near_expiry_codes:
+            matched_criteria.append("CB到期日一年內且轉換率<10%")
+
         if stock_id in call_warrants_top10_codes:
             matched_criteria.append("入選認購權證買盤TOP10")
 
@@ -442,6 +447,8 @@ def main():
             score += 2  # 認購權證買盤: 總計 3 分 (基礎 1 + 額外 2)
         if any("低於轉換價" in m for m in matched_criteria):
             score += 1
+        if any("CB到期日一年內且轉換率<10%" in m for m in matched_criteria):
+            score += 1  # CB一年內到期低轉換率: 總計 2 分 (基礎 1 + 額外 1)
         if any("大股東質設成本防守" in m for m in matched_criteria):
             score += 1
         if any("主動型ETF獨家持股" in m for m in matched_criteria):

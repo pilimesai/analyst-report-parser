@@ -91,8 +91,11 @@ def scrape_expected_cb():
     return output_rows
 
 
-def scrape_issued_cb_below_conv():
-    """從已發行專區 API 獲取全市場所有已發行 CB，並篩選股價低於轉換價且未過期之標的"""
+def scrape_issued_cb_schedules():
+    """從已發行專區 API 獲取全市場所有已發行 CB，同時篩選：
+    1. 股價低於轉換價且未過期、餘額 >= 70% 之標的 -> 目前股價低於CB轉換價.csv
+    2. 到期日一年內 (0~365天) 且轉換率 < 10% (餘額比例 > 90%) 之標的 -> CB一年內到期低轉換率.csv
+    """
     print("\n正在獲取全市場已發行 CB 名單 (GetIssuedCBSchedule)...")
     headers = {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36',
@@ -104,15 +107,16 @@ def scrape_issued_cb_below_conv():
         r = requests.get(url, headers=headers, verify=False, timeout=20)
         if r.status_code != 200:
             print(f"[ERR] 獲取已發行 CB 失敗，狀態碼: {r.status_code}")
-            return []
+            return [], []
         items = r.json().get('result', [])
         print(f"  [成功獲取] 全市場已發行 CB 共 {len(items)} 檔")
     except Exception as e:
         print(f"[ERR] 連線失敗: {e}")
-        return []
+        return [], []
 
     today = datetime.date.today()
-    results = []
+    below_results = []
+    near_expiry_results = []
 
     for item in items:
         stock_code = str(item.get('convert_target_code', '')).strip()
@@ -126,33 +130,30 @@ def scrape_issued_cb_below_conv():
             continue
 
         expiry_str = str(item.get('expiry_date', '')).strip()
-        # 檢查到期日是否已經過期
+        days_left = None
         if expiry_str:
             try:
                 parts = expiry_str.replace('-', '/').split('/')
                 if len(parts) == 3:
                     exp_date = datetime.date(int(parts[0]), int(parts[1]), int(parts[2]))
-                    if exp_date < today:
+                    days_left = (exp_date - today).days
+                    if days_left < 0:
                         continue  # 到期日已過期，略過
             except:
                 pass
 
-        # 只要目前股價 < CB轉換價
-        if stock_price > 0 and conv_price > 0 and stock_price < conv_price:
-            balance_ratio = str(item.get('balance_ratio', '')).strip()
-            try:
-                bal_num = float(balance_ratio.replace('%', '').strip())
-            except:
-                bal_num = 0.0
+        balance_ratio = str(item.get('balance_ratio', '')).strip()
+        try:
+            bal_num = float(balance_ratio.replace('%', '').strip())
+        except:
+            bal_num = None
 
-            # 若餘額低於 70% 就不採納 (餘額需 >= 70%)
-            if bal_num < 70.0:
-                continue
+        circulation = str(item.get('circulation', '')).strip()
+        diff_pct = round(((stock_price - conv_price) / conv_price) * 100, 2) if (stock_price > 0 and conv_price > 0) else None
 
-            diff_pct = round(((stock_price - conv_price) / conv_price) * 100, 2)
-            circulation = str(item.get('circulation', '')).strip()
-
-            results.append({
+        # 條件 1：目前股價 < CB轉換價 且 餘額 >= 70%
+        if stock_price > 0 and conv_price > 0 and stock_price < conv_price and bal_num is not None and bal_num >= 70.0:
+            below_results.append({
                 '股票代號': stock_code,
                 'CB名稱': cb_name,
                 'CB代號': cb_code,
@@ -164,10 +165,30 @@ def scrape_issued_cb_below_conv():
                 '發行規模(億)': circulation
             })
 
-    # 依照折價幅度由深至淺排序（折價最多排在最前）
-    results.sort(key=lambda x: float(x['折價幅度'].replace('%', '')))
-    print(f"  [篩選完成] 目前股價低於轉換價且未過期之 CB 共 {len(results)} 檔")
-    return results
+        # 條件 2：到期日一年內 (0 <= 剩餘天數 <= 365) 且 轉換率 < 10% (即餘額比例 > 90%)
+        if days_left is not None and 0 <= days_left <= 365 and bal_num is not None and bal_num > 90.0:
+            conv_rate = round(max(0.0, 100.0 - bal_num), 2)
+            near_expiry_results.append({
+                '股票代號': stock_code,
+                'CB名稱': cb_name,
+                'CB代號': cb_code,
+                '目前股價': stock_price if stock_price > 0 else "",
+                'CB轉換價': conv_price if conv_price > 0 else "",
+                '折溢價(%)': f"{diff_pct:+.2f}%" if diff_pct is not None else "",
+                '到期日': expiry_str,
+                '剩餘天數': days_left,
+                '轉換率(%)': f"{conv_rate:.2f}%",
+                '餘額比例(%)': f"{bal_num:.2f}%",
+                '發行規模(億)': circulation
+            })
+
+    # 條件 1 依折價幅度由深至淺排序
+    below_results.sort(key=lambda x: float(x['折價幅度'].replace('%', '')))
+    # 條件 2 依剩餘天數由少到多排序（最快到期排最前面）
+    near_expiry_results.sort(key=lambda x: (x['剩餘天數'], float(x['轉換率(%)'].replace('%', ''))))
+    print(f"  [篩選完成] 目前股價低於轉換價且未過期之 CB 共 {len(below_results)} 檔")
+    print(f"  [篩選完成] 一年內到期且轉換率<10% 之 CB 共 {len(near_expiry_results)} 檔")
+    return below_results, near_expiry_results
 
 
 def main():
@@ -184,8 +205,8 @@ def main():
         df_expected.to_csv(out_path1, index=False, encoding="utf-8-sig")
         print(f"[OK] 已儲存近期發行CB至 {out_path1}")
 
-    # 2. 抓取目前股價低於轉換價之全市場 CB
-    below_rows = scrape_issued_cb_below_conv()
+    # 2. 抓取目前股價低於轉換價 & 一年內到期且轉換率<10% 之全市場 CB
+    below_rows, near_expiry_rows = scrape_issued_cb_schedules()
     if below_rows:
         df_below = pd.DataFrame(below_rows,
                                 columns=['股票代號', 'CB名稱', 'CB代號', '目前股價',
@@ -195,16 +216,26 @@ def main():
         df_below.to_csv(out_path2, index=False, encoding="utf-8-sig")
         print(f"[OK] 已儲存目前股價低於CB轉換價至 {out_path2}")
 
+    if near_expiry_rows is not None:
+        df_near = pd.DataFrame(near_expiry_rows,
+                               columns=['股票代號', 'CB名稱', 'CB代號', '目前股價',
+                                        'CB轉換價', '折溢價(%)', '到期日', '剩餘天數',
+                                        '轉換率(%)', '餘額比例(%)', '發行規模(億)'])
+        out_path3 = os.path.join(repo_dir, "CB一年內到期低轉換率.csv")
+        df_near.to_csv(out_path3, index=False, encoding="utf-8-sig")
+        print(f"[OK] 已儲存CB一年內到期低轉換率至 {out_path3}")
+
     # 3. 推送到 GitHub
     print("\n正在推送到 GitHub...")
     try:
-        subprocess.check_call(["git", "add", "近期發行CB.csv", "目前股價低於CB轉換價.csv"], cwd=repo_dir)
+        cb_files = ["近期發行CB.csv", "目前股價低於CB轉換價.csv", "CB一年內到期低轉換率.csv"]
+        subprocess.check_call(["git", "add"] + cb_files, cwd=repo_dir)
         status = subprocess.check_output(
             ["git", "status", "--porcelain"], cwd=repo_dir
         ).decode("utf-8")
-        if "近期發行CB.csv" in status or "目前股價低於CB轉換價.csv" in status:
+        if any(f in status for f in cb_files):
             subprocess.check_call(
-                ["git", "commit", "-m", "auto: update upcoming CB list and CBs below conversion price"],
+                ["git", "commit", "-m", "auto: update CB lists (upcoming, below conv, near-expiry low-conv)"],
                 cwd=repo_dir
             )
             subprocess.check_call(["git", "push"], cwd=repo_dir)
