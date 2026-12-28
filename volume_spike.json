@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026-12-28T23:13:35.605996+08:00",
+  "updateTime": "2026-12-29T06:50:14.966308+08:00",
   "tradeDate": "2026-12-28",
   "totalCount": 10,
   "conditions": [
@@ -23,11 +23,11 @@
       "change": 0.9,
       "transaction": 1875,
       "date": "2026-12-28",
-      "today_vol_lots": 2150,
+      "today_vol_lots": 2133,
       "ma10_vol_lots": 142,
       "ma10w_vol_lots": 162,
-      "vol_multiple": 15.1,
-      "vol_week_multiple": 13.25,
+      "vol_multiple": 14.99,
+      "vol_week_multiple": 13.14,
       "rank": 2
     },
     {
@@ -43,11 +43,11 @@
       "change": 4.6,
       "transaction": 1859,
       "date": "2026-12-28",
-      "today_vol_lots": 2224,
+      "today_vol_lots": 2204,
       "ma10_vol_lots": 331,
       "ma10w_vol_lots": 212,
-      "vol_multiple": 6.71,
-      "vol_week_multiple": 10.46,
+      "vol_multiple": 6.65,
+      "vol_week_multiple": 10.37,
       "rank": 4
     },
     {
@@ -63,11 +63,11 @@
       "change": 0.7,
       "transaction": 9568,
       "date": "2026-12-28",
-      "today_vol_lots": 13699,
+      "today_vol_lots": 13647,
       "ma10_vol_lots": 2276,
       "ma10w_vol_lots": 3639,
-      "vol_multiple": 6.02,
-      "vol_week_multiple": 3.76,
+      "vol_multiple": 6.0,
+      "vol_week_multiple": 3.75,
       "rank": 5
     },
     {
@@ -83,11 +83,11 @@
       "change": 3.45,
       "transaction": 1562,
       "date": "2026-12-28",
-      "today_vol_lots": 2721,
+      "today_vol_lots": 2711,
       "ma10_vol_lots": 470,
       "ma10w_vol_lots": 1121,
-      "vol_multiple": 5.78,
-      "vol_week_multiple": 2.43,
+      "vol_multiple": 5.76,
+      "vol_week_multiple": 2.42,
       "rank": 6
     },
     {
@@ -103,11 +103,11 @@
       "change": 3.8,
       "transaction": 29228,
       "date": "2026-12-28",
-      "today_vol_lots": 41571,
+      "today_vol_lots": 41475,
       "ma10_vol_lots": 10202,
       "ma10w_vol_lots": 3673,
       "vol_multiple": 4.07,
-      "vol_week_multiple": 11.32,
+      "vol_week_multiple": 11.29,
       "rank": 9
     }
   ],
@@ -125,11 +125,11 @@
       "change": 4.9,
       "transaction": 2060,
       "date": "2026-12-28",
-      "today_vol_lots": 3929,
+      "today_vol_lots": 3886,
       "ma10_vol_lots": 161,
       "ma10w_vol_lots": 64,
-      "vol_multiple": 24.38,
-      "vol_week_multiple": 60.49,
+      "vol_multiple": 24.12,
+      "vol_week_multiple": 59.83,
       "rank": 1
     },
     {
@@ -145,11 +145,11 @@
       "change": 3.45,
       "transaction": 2607,
       "date": "2026-12-28",
-      "today_vol_lots": 8001,
+      "today_vol_lots": 7985,
       "ma10_vol_lots": 889,
       "ma10w_vol_lots": 223,
-      "vol_multiple": 8.99,
-      "vol_week_multiple": 35.87,
+      "vol_multiple": 8.98,
+      "vol_week_multiple": 35.8,
       "rank": 3
     },
     {
@@ -165,11 +165,11 @@
       "change": 1.1,
       "transaction": 10751,
       "date": "2026-12-28",
-      "today_vol_lots": 16412,
+      "today_vol_lots": 16382,
       "ma10_vol_lots": 2871,
       "ma10w_vol_lots": 1142,
-      "vol_multiple": 5.71,
-      "vol_week_multiple": 14.36,
+      "vol_multiple": 5.7,
+      "vol_week_multiple": 14.33,
       "rank": 7
     },
     {
@@ -185,11 +185,11 @@
       "change": 3.1,
       "transaction": 1401,
       "date": "2026-12-28",
-      "today_vol_lots": 2130,
+      "today_vol_lots": 2121,
       "ma10_vol_lots": 500,
       "ma10w_vol_lots": 788,
-      "vol_multiple": 4.26,
-      "vol_week_multiple": 2.7,
+      "vol_multiple": 4.24,
+      "vol_week_multiple": 2.69,
       "rank": 8
     },
     {
@@ -205,11 +205,11 @@
       "change": 38.0,
       "transaction": 1585,
       "date": "2026-12-28",
-      "today_vol_lots": 2429,
+      "today_vol_lots": 2350,
       "ma10_vol_lots": 753,
       "ma10w_vol_lots": 745,
-      "vol_multiple": 3.23,
-      "vol_week_multiple": 3.26,
+      "vol_multiple": 3.12,
+      "vol_week_multiple": 3.15,
       "rank": 10
     }
   ],
@@ -227,11 +227,11 @@
       "change": 4.9,
       "transaction": 2060,
       "date": "2026-12-28",
-      "today_vol_lots": 3929,
+      "today_vol_lots": 3886,
       "ma10_vol_lots": 161,
       "ma10w_vol_lots": 64,
-      "vol_multiple": 24.38,
-      "vol_week_multiple": 60.49,
+      "vol_multiple": 24.12,
+      "vol_week_multiple": 59.83,
       "rank": 1
     },
     {
@@ -247,11 +247,11 @@
       "change": 0.9,
       "transaction": 1875,
       "date": "2026-12-28",
-      "today_vol_lots": 2150,
+      "today_vol_lots": 2133,
       "ma10_vol_lots": 142,
       "ma10w_vol_lots": 162,
-      "vol_multiple": 15.1,
-      "vol_week_multiple": 13.25,
+      "vol_multiple": 14.99,
+      "vol_week_multiple": 13.14,
       "rank": 2
     },
     {
@@ -267,11 +267,11 @@
       "change": 3.45,
       "transaction": 2607,
       "date": "2026-12-28",
-      "today_vol_lots": 8001,
+      "today_vol_lots": 7985,
       "ma10_vol_lots": 889,
       "ma10w_vol_lots": 223,
-      "vol_multiple": 8.99,
-      "vol_week_multiple": 35.87,
+      "vol_multiple": 8.98,
+      "vol_week_multiple": 35.8,
       "rank": 3
     },
     {
@@ -287,11 +287,11 @@
       "change": 4.6,
       "transaction": 1859,
       "date": "2026-12-28",
-      "today_vol_lots": 2224,
+      "today_vol_lots": 2204,
       "ma10_vol_lots": 331,
       "ma10w_vol_lots": 212,
-      "vol_multiple": 6.71,
-      "vol_week_multiple": 10.46,
+      "vol_multiple": 6.65,
+      "vol_week_multiple": 10.37,
       "rank": 4
     },
     {
@@ -307,11 +307,11 @@
       "change": 0.7,
       "transaction": 9568,
       "date": "2026-12-28",
-      "today_vol_lots": 13699,
+      "today_vol_lots": 13647,
       "ma10_vol_lots": 2276,
       "ma10w_vol_lots": 3639,
-      "vol_multiple": 6.02,
-      "vol_week_multiple": 3.76,
+      "vol_multiple": 6.0,
+      "vol_week_multiple": 3.75,
       "rank": 5
     },
     {
@@ -327,11 +327,11 @@
       "change": 3.45,
       "transaction": 1562,
       "date": "2026-12-28",
-      "today_vol_lots": 2721,
+      "today_vol_lots": 2711,
       "ma10_vol_lots": 470,
       "ma10w_vol_lots": 1121,
-      "vol_multiple": 5.78,
-      "vol_week_multiple": 2.43,
+      "vol_multiple": 5.76,
+      "vol_week_multiple": 2.42,
       "rank": 6
     },
     {
@@ -347,11 +347,11 @@
       "change": 1.1,
       "transaction": 10751,
       "date": "2026-12-28",
-      "today_vol_lots": 16412,
+      "today_vol_lots": 16382,
       "ma10_vol_lots": 2871,
       "ma10w_vol_lots": 1142,
-      "vol_multiple": 5.71,
-      "vol_week_multiple": 14.36,
+      "vol_multiple": 5.7,
+      "vol_week_multiple": 14.33,
       "rank": 7
     },
     {
@@ -367,11 +367,11 @@
       "change": 3.1,
       "transaction": 1401,
       "date": "2026-12-28",
-      "today_vol_lots": 2130,
+      "today_vol_lots": 2121,
       "ma10_vol_lots": 500,
       "ma10w_vol_lots": 788,
-      "vol_multiple": 4.26,
-      "vol_week_multiple": 2.7,
+      "vol_multiple": 4.24,
+      "vol_week_multiple": 2.69,
       "rank": 8
     },
     {
@@ -387,11 +387,11 @@
       "change": 3.8,
       "transaction": 29228,
       "date": "2026-12-28",
-      "today_vol_lots": 41571,
+      "today_vol_lots": 41475,
       "ma10_vol_lots": 10202,
       "ma10w_vol_lots": 3673,
       "vol_multiple": 4.07,
-      "vol_week_multiple": 11.32,
+      "vol_week_multiple": 11.29,
       "rank": 9
     },
     {
@@ -407,11 +407,11 @@
       "change": 38.0,
       "transaction": 1585,
       "date": "2026-12-28",
-      "today_vol_lots": 2429,
+      "today_vol_lots": 2350,
       "ma10_vol_lots": 753,
       "ma10w_vol_lots": 745,
-      "vol_multiple": 3.23,
-      "vol_week_multiple": 3.26,
+      "vol_multiple": 3.12,
+      "vol_week_multiple": 3.15,
       "rank": 10
     }
   ]
