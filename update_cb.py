@@ -91,10 +91,11 @@ def scrape_expected_cb():
     return output_rows
 
 
-def scrape_issued_cb_schedules():
+def scrape_issued_cb_schedules(expected_rows=None):
     """從已發行專區 API 獲取全市場所有已發行 CB，同時篩選：
     1. 股價低於轉換價且未過期、餘額 >= 70% 之標的 -> 目前股價低於CB轉換價.csv
-    2. 到期日一年內 (0~365天) 且轉換率 < 10% (餘額比例 > 90%) 之標的 -> CB一年內到期低轉換率.csv
+    2. 到期日一年內 (30~365天) 且轉換率 < 10% (餘額比例 > 90%) 之標的 -> CB一年內到期低轉換率.csv
+       （並自動排除同股號已有「近期發行新 CB」或「其他到期日 > 1 年之較新 CB」的疑似借新還舊標的）
     """
     print("\n正在獲取全市場已發行 CB 名單 (GetIssuedCBSchedule)...")
     headers = {
@@ -115,6 +116,33 @@ def scrape_issued_cb_schedules():
         return [], []
 
     today = datetime.date.today()
+
+    # 建立「疑似借新還舊」對照表：
+    # 1) 同股號出現在預計發行 CB 名單（董事會決議／申報生效／近期掛牌），如安勤三＋安勤四
+    expected_cb_map = {}
+    for row in (expected_rows or []):
+        sc = str(row.get("股票代號", "")).strip()
+        cname = str(row.get("CB名稱", "")).strip()
+        if sc:
+            expected_cb_map.setdefault(sc, []).append(cname or "新發行CB")
+
+    # 2) 同股號已存在另一檔到期日 > 365 天之較新未到期 CB，如正德七＋正德八
+    later_issued_cb_map = {}
+    for item in items:
+        sc = str(item.get('convert_target_code', '')).strip()
+        cname = str(item.get('underlying_bond', '')).strip()
+        exp_str = str(item.get('expiry_date', '')).strip()
+        if not sc or not exp_str:
+            continue
+        try:
+            parts = exp_str.replace('-', '/').split('/')
+            if len(parts) == 3:
+                exp_d = datetime.date(int(parts[0]), int(parts[1]), int(parts[2]))
+                if (exp_d - today).days > 365:
+                    later_issued_cb_map.setdefault(sc, []).append(cname or exp_str)
+        except Exception:
+            pass
+
     below_results = []
     near_expiry_results = []
 
@@ -158,6 +186,7 @@ def scrape_issued_cb_schedules():
             and (days_left is None or days_left >= 30)
             and bal_num is not None and bal_num >= 70.0
         ):
+            conv_rate_below = round(max(0.0, 100.0 - bal_num), 2)
             below_results.append({
                 '股票代號': stock_code,
                 'CB名稱': cb_name,
@@ -166,17 +195,29 @@ def scrape_issued_cb_schedules():
                 'CB轉換價': conv_price,
                 '折價幅度': f"{diff_pct}%",
                 '到期日': expiry_str,
+                '目前轉換率(%)': f"{conv_rate_below:.2f}%",
                 '餘額比例(%)': f"{balance_ratio}%" if balance_ratio else "",
                 '發行規模(億)': circulation
             })
 
         # 條件 2：防失真篩選 —— 到期日 30~365 天內、轉換率 < 10% (餘額 > 90%)、折溢價落在 -30% ~ +30%
         # (< -30% 為深價外躺平還本；>= +30% 已觸及積極轉換/強贖警戒區，未滿 +30% 即使 CB 爆量也不屬積極轉換)
+        # 並排除同股號已有籌備中或較新發行之 CB（類借新還舊，舊債到期逼拉邏輯失效）
         if (
             days_left is not None and 30 <= days_left <= 365
             and bal_num is not None and bal_num > 90.0
             and diff_pct is not None and -30.0 <= diff_pct < 30.0
         ):
+            refinancing_cbs = []
+            if stock_code in expected_cb_map:
+                refinancing_cbs.extend(expected_cb_map[stock_code])
+            for newer_cb in later_issued_cb_map.get(stock_code, []):
+                if newer_cb != cb_name and newer_cb not in refinancing_cbs:
+                    refinancing_cbs.append(newer_cb)
+            if refinancing_cbs:
+                print(f"  [排除疑似借新還舊] {stock_code} {cb_name} (另有新債/較新CB: {', '.join(refinancing_cbs)})")
+                continue
+
             conv_rate = round(max(0.0, 100.0 - bal_num), 2)
             raw_prem = str(item.get('premium_rate', '')).strip()
             try:
@@ -208,7 +249,7 @@ def scrape_issued_cb_schedules():
                 'CB5日均量': vol5_val,
                 '到期日': expiry_str,
                 '剩餘天數': days_left,
-                '轉換率(%)': f"{conv_rate:.2f}%",
+                '目前轉換率(%)': f"{conv_rate:.2f}%",
                 '餘額比例(%)': f"{bal_num:.2f}%",
                 '發行規模(億)': circulation,
                 '狀態判讀': status_tag
@@ -217,7 +258,7 @@ def scrape_issued_cb_schedules():
     # 條件 1 依折價幅度由淺至深排序（最接近轉換價、最容易拉過去的排最前）
     below_results.sort(key=lambda x: float(x['折價幅度'].replace('%', '')), reverse=True)
     # 條件 2 依剩餘天數由少到多排序（最快到期排最前面）
-    near_expiry_results.sort(key=lambda x: (x['剩餘天數'], float(x['轉換率(%)'].replace('%', ''))))
+    near_expiry_results.sort(key=lambda x: (x['剩餘天數'], float(x['目前轉換率(%)'].replace('%', ''))))
     print(f"  [篩選完成] 目前股價低於轉換價且未過期之 CB 共 {len(below_results)} 檔")
     print(f"  [篩選完成] 一年內到期且轉換率<10% 之 CB 共 {len(near_expiry_results)} 檔")
     return below_results, near_expiry_results
@@ -237,13 +278,13 @@ def main():
         df_expected.to_csv(out_path1, index=False, encoding="utf-8-sig")
         print(f"[OK] 已儲存近期發行CB至 {out_path1}")
 
-    # 2. 抓取目前股價低於轉換價 & 一年內到期且轉換率<10% 之全市場 CB
-    below_rows, near_expiry_rows = scrape_issued_cb_schedules()
+    # 2. 抓取目前股價低於轉換價 & 一年內到期且轉換率<10% 之全市場 CB（傳入近期發行CB排除借新還舊）
+    below_rows, near_expiry_rows = scrape_issued_cb_schedules(expected_rows)
     if below_rows:
         df_below = pd.DataFrame(below_rows,
                                 columns=['股票代號', 'CB名稱', 'CB代號', '目前股價',
                                          'CB轉換價', '折價幅度', '到期日',
-                                         '餘額比例(%)', '發行規模(億)'])
+                                         '目前轉換率(%)', '餘額比例(%)', '發行規模(億)'])
         out_path2 = os.path.join(repo_dir, "目前股價低於CB轉換價.csv")
         df_below.to_csv(out_path2, index=False, encoding="utf-8-sig")
         print(f"[OK] 已儲存目前股價低於CB轉換價至 {out_path2}")
@@ -252,7 +293,7 @@ def main():
         df_near = pd.DataFrame(near_expiry_rows,
                                columns=['股票代號', 'CB名稱', 'CB代號', '目前股價',
                                         'CB轉換價', '折溢價(%)', '溢價率(%)', 'CB5日均量',
-                                        '到期日', '剩餘天數', '轉換率(%)', '餘額比例(%)',
+                                        '到期日', '剩餘天數', '目前轉換率(%)', '餘額比例(%)',
                                         '發行規模(億)', '狀態判讀'])
         out_path3 = os.path.join(repo_dir, "CB一年內到期低轉換率.csv")
         df_near.to_csv(out_path3, index=False, encoding="utf-8-sig")
