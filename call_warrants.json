@@ -1,5 +1,5 @@
 {
-  "updateTime": "2027-01-01 04:04:08",
+  "updateTime": "2027-01-02 03:02:48",
   "tradeDate": "2026-12-31",
   "totalStocks": 701,
   "totalCallValue": 2349103210,
@@ -13339,7 +13339,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "",
+      "code": "00411A",
       "name": "主動統一前沿科技",
       "market": "上櫃",
       "total_call_value": 496200,
@@ -19156,7 +19156,7 @@
       "max_single_warrant_wan": 24.1,
       "max_single_warrant_name": "台收益永豐66購01",
       "max_single_warrant_code": "045418",
-      "max_single_warrant_strike": "8.0000",
+      "max_single_warrant_strike": "7.8200",
       "max_single_warrant_expiry": "2027-06-07",
       "top_warrants": [
         {
@@ -19164,7 +19164,7 @@
           "name": "台收益永豐66購01",
           "value": 240700,
           "volume": 230000,
-          "strike": "8.0000",
+          "strike": "7.8200",
           "expiry": "2027-06-07"
         },
         {
@@ -19172,7 +19172,7 @@
           "name": "台收益台新66購01",
           "value": 115720,
           "volume": 136000,
-          "strike": "7.5000",
+          "strike": "7.3300",
           "expiry": "2027-06-21"
         },
         {
@@ -19180,7 +19180,7 @@
           "name": "台收益群益68購01",
           "value": 10410,
           "volume": 5000,
-          "strike": "9.7000",
+          "strike": "9.4900",
           "expiry": "2027-08-23"
         },
         {
@@ -19188,7 +19188,7 @@
           "name": "台收益凱基66購01",
           "value": 2610,
           "volume": 9000,
-          "strike": "10.3000",
+          "strike": "10.0700",
           "expiry": "2027-06-08"
         },
         {
@@ -19196,7 +19196,7 @@
           "name": "台收益凱基65購01",
           "value": 360,
           "volume": 1000,
-          "strike": "8.3400",
+          "strike": "8.1600",
           "expiry": "2027-05-10"
         }
       ],
@@ -29142,8 +29142,8 @@
       "stock_trade_value": 0
     },
     {
-      "code": "5371",
-      "name": "中光電",
+      "code": "3718",
+      "name": "中光電投控",
       "market": "上櫃",
       "total_call_value": 97290,
       "total_call_value_yi": 0.0,
@@ -31834,7 +31834,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "",
+      "code": "00679B",
       "name": "元大美債20年",
       "market": "上櫃",
       "total_call_value": 30190,
@@ -32415,7 +32415,7 @@
       "stock_trade_value": 0
     },
     {
-      "code": "",
+      "code": "00877",
       "name": "復華中國5G",
       "market": "上櫃",
       "total_call_value": 15810,
